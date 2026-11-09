@@ -6,7 +6,7 @@
     "brands"
   ],
   "series": "ICS-ER",
-  "version": "1.0",
+  "version": "1.0.1",
   "datePublished": "2026-11-09",
   "evidenceCutoff": "2026-11-09",
   "abstract": [
@@ -476,7 +476,8 @@
           "text": "TECRID’s public offer describes a free core across roles, with optional paid implementation support. Production laboratory issuance is gated by identity and authority, competence evidence, approved scope, key control and signing conformance. The inspected public offering is not evidence that a particular laboratory has completed enrollment or that an end-to-end production exchange has been demonstrated. A brand should confirm those operational facts for its own proposed use before presenting the workflow to a buyer.",
           "citations": [
             "eco-tecrid-join",
-            "eco-tecrid-labs"
+            "eco-tecrid-labs",
+            "eco-tecrid-faq"
           ]
         },
         {
@@ -805,6 +806,7 @@
     "eco-tecrid-privacy",
     "eco-tecrid-join",
     "eco-tecrid-labs",
+    "eco-tecrid-faq",
     "eco-vle-how",
     "eco-hmtc-standards",
     "eco-hmtc-verify",
@@ -816,5 +818,6 @@
     "ingredient-suppliers-evidence-ready",
     "tecrid-verifiable-laboratory-evidence",
     "vle-ingredient-sourcing"
-  ]
+  ],
+  "revisionDescription": "Canonical ICS styling correction and live-domain documentation recheck. TECRID signing sequence and pricing citations corrected where applicable; VLE public-observation scope clarified."
 }

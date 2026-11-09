@@ -7,5 +7,14 @@
     "published": "2026-11-09",
     "sourceChecksum": "fafbbaa903f5423d63b11fe6be054eda2f0234c831ad85fba96bc70abc0a2e53",
     "version": "1.0"
+  },
+  {
+    "description": "Canonical ICS styling correction and live-domain documentation recheck. TECRID signing sequence and pricing citations corrected where applicable; VLE public-observation scope clarified.",
+    "evidenceCutoff": "2026-11-09",
+    "pdfHref": "/reports/retailers-contaminant-assurance/1.0.1.pdf",
+    "pdfSha256": "4d50da5d5d43674d8ce8cb57a272acd5a3661193fe7a940e16b53cb1f5aae7ec",
+    "published": "2026-11-09",
+    "sourceChecksum": "a04dcf0ed4aff9237c087bc3f43a4d2399d6b32f8898761589074fd790a88f4c",
+    "version": "1.0.1"
   }
 ]

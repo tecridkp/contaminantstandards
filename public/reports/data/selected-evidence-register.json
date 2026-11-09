@@ -2022,6 +2022,17 @@
     },
     {
       "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "TECRID frequently asked questions"
+      },
+      "href": "https://tecrid.com/faq",
+      "id": "eco-tecrid-faq",
+      "label": "Institute of Contaminant Standards. (n.d.). TECRID frequently asked questions."
+    },
+    {
+      "apa": {
         "authors": "U.S. Food and Drug Administration",
         "date": "2024, March 6",
         "italicTitle": true,

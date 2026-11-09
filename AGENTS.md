@@ -1,3 +1,17 @@
+# Live publication identity (owner correction, 9 November 2026)
+
+Use the actual custom domains as the current product references:
+`contaminantstandards.com`, `vle.exchange`, and `tecrid.com`. Confirm the
+repository and deployment that serve the custom domain; legacy Sites metadata
+or a separate hosted copy is not proof of the production baseline.
+
+ICS report pages, figures and PDFs use the canonical institutional identity:
+navy and marigold from `app/institute.css`, the shared typography from
+`app/typography.css` and `docs/article-authoring.md`, and the existing ICS logo.
+Keep `reports/design.json` aligned with those sources. VLE and TECRID retain
+their own product identities; ICS-authored companions use the ICS publication
+identity.
+
 # Article defaults (owner instruction, 22 October 2026)
 
 Every new or revised article must use the approved article typography, light

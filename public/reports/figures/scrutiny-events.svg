@@ -10,20 +10,20 @@
 	</clipPath>
 	<g id="group" transform="scale(1,-1) translate(0,-280)" style="clip-path: url(#clip)">
 		<g transform="">
-			<text x="20" y="255" style="font-family: Arial; font-size: 13px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,510) scale(1,-1)">Selected documented developments, matched year-to-date</text>
-			<rect x="60" y="60" width="60" height="71.11111111111111" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(58%,35%,23%); fill-rule: evenodd;"/>
-			<text x="86.6630859375" y="136.11111111111111" style="font-family: Arial; font-size: 12px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,272) scale(1,-1)">4</text>
-			<text x="77.7646484375" y="40" style="font-family: Arial; font-size: 11px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,80) scale(1,-1)">2023</text>
-			<rect x="172" y="60" width="60" height="160.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(58%,35%,23%); fill-rule: evenodd;"/>
-			<text x="198.6630859375" y="225.0" style="font-family: Arial; font-size: 12px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,450) scale(1,-1)">9</text>
-			<text x="189.7646484375" y="40" style="font-family: Arial; font-size: 11px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,80) scale(1,-1)">2024</text>
-			<rect x="284" y="60" width="60" height="142.22222222222223" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(58%,35%,23%); fill-rule: evenodd;"/>
-			<text x="310.6630859375" y="207.22222222222223" style="font-family: Arial; font-size: 12px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,414) scale(1,-1)">8</text>
-			<text x="301.7646484375" y="40" style="font-family: Arial; font-size: 11px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,80) scale(1,-1)">2025</text>
-			<rect x="396" y="60" width="60" height="106.66666666666669" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(58%,35%,23%); fill-rule: evenodd;"/>
-			<text x="422.6630859375" y="171.66666666666669" style="font-family: Arial; font-size: 12px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,343) scale(1,-1)">6</text>
-			<text x="413.7646484375" y="40" style="font-family: Arial; font-size: 11px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,80) scale(1,-1)">2026</text>
-			<text x="20" y="18" style="font-family: Arial; font-size: 9px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,36) scale(1,-1)">Jan 1-Nov 9 each year. Selected register; counts reflect search coverage, not prevalence.</text>
+			<text x="20" y="255" style="font-family: Arial; font-size: 13px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,510) scale(1,-1)">Selected documented developments, matched year-to-date</text>
+			<rect x="60" y="60" width="60" height="71.11111111111111" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,63%,12%); fill-rule: evenodd;"/>
+			<text x="86.6630859375" y="136.11111111111111" style="font-family: Arial; font-size: 12px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,272) scale(1,-1)">4</text>
+			<text x="77.7646484375" y="40" style="font-family: Arial; font-size: 11px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">2023</text>
+			<rect x="172" y="60" width="60" height="160.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,63%,12%); fill-rule: evenodd;"/>
+			<text x="198.6630859375" y="225.0" style="font-family: Arial; font-size: 12px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,450) scale(1,-1)">9</text>
+			<text x="189.7646484375" y="40" style="font-family: Arial; font-size: 11px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">2024</text>
+			<rect x="284" y="60" width="60" height="142.22222222222223" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,63%,12%); fill-rule: evenodd;"/>
+			<text x="310.6630859375" y="207.22222222222223" style="font-family: Arial; font-size: 12px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,414) scale(1,-1)">8</text>
+			<text x="301.7646484375" y="40" style="font-family: Arial; font-size: 11px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">2025</text>
+			<rect x="396" y="60" width="60" height="106.66666666666669" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,63%,12%); fill-rule: evenodd;"/>
+			<text x="422.6630859375" y="171.66666666666669" style="font-family: Arial; font-size: 12px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,343) scale(1,-1)">6</text>
+			<text x="413.7646484375" y="40" style="font-family: Arial; font-size: 11px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,80) scale(1,-1)">2026</text>
+			<text x="20" y="18" style="font-family: Arial; font-size: 9px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,36) scale(1,-1)">Jan 1-Nov 9 each year. Selected register; counts reflect search coverage, not prevalence.</text>
 		</g>
 	</g>
 </svg>

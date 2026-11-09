@@ -9,7 +9,7 @@
     "ingredient suppliers"
   ],
   "series": "ICS-IA",
-  "version": "1.0",
+  "version": "1.0.1",
   "datePublished": "2026-11-09",
   "evidenceCutoff": "2026-11-09",
   "abstract": [
@@ -137,7 +137,8 @@
           "type": "paragraph",
           "text": "The commercial entry is unusually clear: the core registry is offered without a subscription to laboratories, brands, suppliers, certifiers, retailers and government programs. Optional paid implementation support helps configure a workflow; it cannot purchase issuer approval, a different verification result or a stronger evidence record. An adoption team should choose its support level separately from its evidence acceptance rules.",
           "citations": [
-            "eco-tecrid-join"
+            "eco-tecrid-join",
+            "eco-tecrid-faq"
           ]
         },
         {
@@ -158,10 +159,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "TECRID describes five separately reviewed production gates: legal identity and authority, competence evidence, approved scope, key control and signing conformance. A laboratory workspace does not itself confer production issuance authority. The published laboratory workflow reserves an identifier, prepares the canonical record, obtains the laboratory signature, fingerprints the final document and finalizes issuance. Accreditation evidence and method scope remain distinct from the registry’s own authentication function.",
+          "text": "TECRID describes five separately reviewed production gates: legal identity and authority, competence evidence, approved scope, key control and signing conformance. A laboratory workspace does not itself confer production issuance authority. The published laboratory workflow reserves an identifier, renders it in the final report, fingerprints that completed document, prepares and signs the canonical record, and finalizes issuance. Accreditation evidence and method scope remain distinct from the registry’s own authentication function. The current FAQ describes ISO/IEC 17025 accreditation with relevant scope and commercial approval before production, while the developer page also refers to comparable competence evidence. A laboratory should confirm its applicable admission conditions with the registry before planning production issuance.",
           "citations": [
             "eco-tecrid-labs",
-            "eco-tecrid-api"
+            "eco-tecrid-api",
+            "eco-tecrid-faq"
           ]
         },
         {
@@ -445,10 +447,12 @@
     "eco-tecrid-labs",
     "eco-tecrid-brands",
     "eco-tecrid-join",
+    "eco-tecrid-faq",
     "eco-ics-governance",
     "eco-hmi-about"
   ],
   "relatedSlugs": [
     "vle-ingredient-sourcing"
-  ]
+  ],
+  "revisionDescription": "Canonical ICS styling correction and live-domain documentation recheck. TECRID signing sequence and pricing citations corrected where applicable; VLE public-observation scope clarified."
 }

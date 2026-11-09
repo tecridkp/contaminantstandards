@@ -34,6 +34,16 @@ const UNRELEASED_COPY = /\b(?:TODO|TBD|lorem ipsum|working draft|draft report|no
 const PRIVATE_SOURCE = /(?:^|[_ -])(?:private|confidential|internal|proprietary)(?:$|[_ -])/i;
 const SECRET_KEYS = /^(?:patientName|patientId|customerEmail|apiKey|accessToken|rawPrivateData|privateSamples)$/i;
 const STRUCTURAL_ACCESS_KEYS = /^(?:visibility|accessLevel|confidentiality|sourceAccess|sourceType)$/i;
+export const REPORT_VERSION_PATTERN = /^(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)(?:\.(?:0|[1-9]\d*))?$/;
+// Published 1.0 bytes, independently checked against the committed artifacts.
+// A corrected edition gets a new URL; updating its history must not permit an overwrite.
+export const INITIAL_PDF_SHA256 = Object.freeze({
+  'retailers-contaminant-assurance': 'f2bd7e7e48bd652c7efb0920e827f9ea9ba1f54996759eea056108bf4e5bba97',
+  'brands-heavy-metals-competitive-proof': 'a7ef7f03633c3c569c62b1a45395dfb5ac25b794348d137538dcbf7ee8912f24',
+  'ingredient-suppliers-evidence-ready': 'cacf2d4f9511adab452f971769e34e29644363b59eece8817d060d6acb3772a5',
+  'vle-ingredient-sourcing': 'e47bee7d1d8a1ee16fdadcf25e3b4b6812a455e3dc7feae5b8ee2070425896f8',
+  'tecrid-verifiable-laboratory-evidence': '18053bae565f8d544f1e70a7e25de3346ac435b5cf44420495c3b705da5d876b',
+});
 const execFileAsync = promisify(execFile);
 
 export const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
@@ -104,7 +114,7 @@ export function assertMeasurementFirewall(report) {
 export function validateReport(report, references) {
   assert.ok(REPORT_SLUGS.includes(report.slug), `Unexpected public report: ${report.slug}`);
   for (const field of ['title', 'subtitle', 'version', 'datePublished', 'evidenceCutoff']) nonempty(report[field], `${report.slug}: missing ${field}`);
-  assert.match(report.version, /^\d+\.\d+(?:\.\d+)?$/, `${report.slug}: invalid version`);
+  assert.match(report.version, REPORT_VERSION_PATTERN, `${report.slug}: invalid version`);
   assert.match(report.datePublished, /^\d{4}-\d{2}-\d{2}$/);
   assert.match(report.evidenceCutoff, /^\d{4}-\d{2}-\d{2}$/);
   assert.ok(['ICS-ER', 'ICS-IA'].includes(report.series), `${report.slug}: invalid series`);
@@ -192,7 +202,7 @@ export function parseGeneratedRegistry(source) {
   return records.filter((record) => REPORT_SLUGS.includes(record.slug));
 }
 
-async function packageChecksum(reportPath, referencePath, chartPath, identifier) {
+export async function packageChecksum(reportPath, referencePath, chartPath, identifier, profilePath) {
   // Match the generator's documented serialization exactly, including Python's
   // float formatting; JS JSON.stringify would change e.g. 3.0 into 3.
   const script = [
@@ -200,11 +210,40 @@ async function packageChecksum(reportPath, referencePath, chartPath, identifier)
     'r=json.loads(pathlib.Path(sys.argv[1]).read_text());r["identifier"]=sys.argv[4]',
     'refs=json.loads(pathlib.Path(sys.argv[2]).read_text())',
     'data=json.loads(pathlib.Path(sys.argv[3]).read_text())',
-    's=json.dumps({"report":r,"references":refs,"chartdata":data},ensure_ascii=False,sort_keys=True,indent=2)+"\\n"',
+    'profile=json.loads(pathlib.Path(sys.argv[5]).read_text())',
+    's=json.dumps({"report":r,"references":refs,"chartdata":data,"renderProfile":profile},ensure_ascii=False,sort_keys=True,indent=2)+"\\n"',
     'print(hashlib.sha256(s.encode()).hexdigest())',
   ].join('\n');
-  const { stdout } = await execFileAsync(process.env.REPORT_CHECKS_PYTHON || 'python3', ['-c', script, reportPath, referencePath, chartPath, identifier], { maxBuffer: 1024 * 1024 });
+  const { stdout } = await execFileAsync(process.env.REPORT_CHECKS_PYTHON || 'python3', ['-c', script, reportPath, referencePath, chartPath, identifier, profilePath], { maxBuffer: 1024 * 1024 });
   return stdout.trim();
+}
+
+export function validateRevisionHistory(report, build, revisions, publicHistory) {
+  const { slug } = report;
+  assert.ok(Array.isArray(revisions) && revisions.length, `${slug}: revision history required`);
+  assert.deepEqual(publicHistory, revisions, `${slug}: public/canonical revision history drift`);
+  assert.equal(new Set(revisions.map((entry) => entry.version)).size, revisions.length, `${slug}: duplicate revision version`);
+  assertPublicStructure(revisions, `${slug}: revision history`);
+  for (const entry of revisions) {
+    assert.match(entry.version, REPORT_VERSION_PATTERN, `${slug}: invalid historical version`);
+    assert.equal(entry.pdfHref, `/reports/${slug}/${entry.version}.pdf`, `${slug}: unsafe historical PDF path`);
+    assert.match(entry.pdfSha256, /^[a-f0-9]{64}$/, `${slug}: invalid historical PDF hash`);
+    assert.match(entry.sourceChecksum, /^[a-f0-9]{64}$/, `${slug}: invalid historical source checksum`);
+    assert.match(entry.published, /^\d{4}-\d{2}-\d{2}$/, `${slug}: missing historical publication date`);
+    assert.match(entry.evidenceCutoff, /^\d{4}-\d{2}-\d{2}$/, `${slug}: missing historical evidence cutoff`);
+    nonempty(entry.description, `${slug}: missing revision description`);
+  }
+  const initial = revisions.find((entry) => entry.version === '1.0');
+  assert.ok(initial, `${slug}: published 1.0 must be retained`);
+  assert.equal(initial.pdfSha256, INITIAL_PDF_SHA256[slug], `${slug}: published 1.0 hash changed`);
+  const current = revisions.find((entry) => entry.version === report.version);
+  assert.ok(current, `${slug}: current version missing from revision history`);
+  assert.equal(current.pdfSha256, build.pdfSha256, `${slug}: current revision PDF hash mismatch`);
+  assert.equal(current.sourceChecksum, build.sourceChecksum, `${slug}: current revision source checksum mismatch`);
+  assert.equal(current.published, report.datePublished, `${slug}: current revision date mismatch`);
+  assert.equal(current.evidenceCutoff, report.evidenceCutoff, `${slug}: current revision cutoff mismatch`);
+  assert.equal(current.description, report.revisionDescription ?? 'Initial public edition.', `${slug}: current revision description mismatch`);
+  return revisions;
 }
 
 export async function loadProgram(root = PROJECT_ROOT) {
@@ -268,6 +307,9 @@ export async function checkArtifacts(program) {
   assert.deepEqual(registry.map((r) => r.slug).sort(), [...REPORT_SLUGS].sort(), 'Registry must contain all five reports exactly once');
   const registryBySlug = new Map(registry.map((record) => [record.slug, record]));
   const chartPath = path.join(root, 'public/reports/data/selected-evidence-register.json');
+  const profilePath = path.join(root, 'reports/design.json');
+  const renderProfile = await readJson(profilePath);
+  assertPublicStructure(renderProfile, 'render profile');
   const chartData = await readJson(chartPath);
   assertPublicStructure(chartData, 'public chart data');
   assert.deepEqual(chartData.measurements, packs.flatMap((pack) => pack.measurements ?? []), 'Public measurement export differs from canonical public research');
@@ -300,7 +342,15 @@ export async function checkArtifacts(program) {
     assert.equal(build.references, expectedRefs.length, `${slug}: reference count mismatch`);
     assert.match(build.sourceChecksum, /^[a-f0-9]{64}$/);
     assert.equal(record.sourceChecksum, build.sourceChecksum, `${slug}: registry/build checksum mismatch`);
-    assert.equal(await packageChecksum(path.join(root, 'reports', slug, 'report.json'), referencePath, chartPath, record.identifier), build.sourceChecksum, `${slug}: canonical publication checksum drift`);
+    assert.equal(await packageChecksum(path.join(root, 'reports', slug, 'report.json'), referencePath, chartPath, record.identifier, profilePath), build.sourceChecksum, `${slug}: canonical publication checksum drift`);
+    const revisions = validateRevisionHistory(report, build,
+      await readJson(path.join(root, 'reports', slug, 'revisions.json')),
+      await readJson(path.join(root, 'public/reports', slug, 'history.json')));
+    for (const revision of revisions) {
+      const retained = await readFile(path.join(root, 'public', revision.pdfHref));
+      assert.equal(retained.subarray(0, 5).toString(), '%PDF-', `${slug}: invalid retained ${revision.version} PDF`);
+      assert.equal(sha256(retained), revision.pdfSha256, `${slug}: retained ${revision.version} PDF changed`);
+    }
     const pdf = await readFile(path.join(root, 'public', record.pdfHref));
     assert.equal(pdf.subarray(0, 5).toString(), '%PDF-', `${slug}: invalid PDF signature`);
     assert.equal(sha256(pdf), build.pdfSha256, `${slug}: PDF hash differs from build record`);
@@ -316,7 +366,7 @@ export async function checkArtifacts(program) {
       assert.match(figure, /<svg\b/, `${slug}: missing/invalid ${block.figureId} SVG`);
     }
   }
-  return { ...program, registry, chartData };
+  return { ...program, registry, chartData, renderProfile };
 }
 
 export async function checkReportProgram({ root = PROJECT_ROOT } = {}) {

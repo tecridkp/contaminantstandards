@@ -8,7 +8,7 @@ const references: PublicationReference[] = referenceData;
 const Cite = createCite(references);
 const article = publications.find(p => p.slug === "ingredient-suppliers-evidence-ready")!;
 export async function generateMetadata() { return publicationMetadata(article); }
-export default function ReportPage() { return <SiteFrame><main className="publication-page" data-report-version="1.0">
+export default function ReportPage() { return <SiteFrame><main className="publication-page" data-report-version="1.0.1">
 <ReportTracking reportSlug="ingredient-suppliers-evidence-ready" />
 <PublicationJsonLd record={article} keywords={["heavy metals", "special report", "ingredient suppliers"]} />
 <PublicationHeader record={article} dek="A practical contaminant-evidence guide for ingredient suppliers, technical sales teams, and procurement partners" />

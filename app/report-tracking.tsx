@@ -3,7 +3,18 @@
 import { useEffect } from "react";
 import { publications } from "./site-data";
 
-const reportSlugs = new Set(publications.filter((publication) => publication.reportVersion).map((publication) => publication.slug));
+// Only exact, current registry PDF paths qualify; no guessed version or URL data
+// is included in the beacon. Historical PDFs remain directly downloadable.
+const reportPdfs = new Map<string, string>();
+for (const publication of publications) {
+  const version = publication.reportVersion;
+  if (version && /^(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)(?:\.(?:0|[1-9]\d*))?$/.test(version)
+    && /^[a-z0-9-]+$/.test(publication.slug)
+    && publication.pdfHref === `/reports/${publication.slug}/${version}.pdf`) {
+    reportPdfs.set(publication.pdfHref, publication.slug);
+  }
+}
+const reportSlugs = new Set(reportPdfs.values());
 const ecosystemHosts = new Set([
   "contaminantstandards.com",
   "heavymetalindex.com",
@@ -24,11 +35,11 @@ export function ReportTracking({ reportSlug }: { reportSlug?: string }) {
       let destination: URL;
       try { destination = new URL(anchor.href, window.location.href); } catch { return; }
 
-      const pdfMatch = destination.pathname.match(/^\/reports\/([^/]+)\/1\.0\.pdf$/);
+      const pdfSlug = reportPdfs.get(destination.pathname);
       const sameOrigin = destination.origin === window.location.origin;
       let payload: { event: "pdf_click" | "ecosystem_click"; reportSlug: string | null; destinationHost: string };
-      if (sameOrigin && pdfMatch && reportSlugs.has(pdfMatch[1])) {
-        payload = { event: "pdf_click", reportSlug: pdfMatch[1], destinationHost: destination.hostname };
+      if (sameOrigin && pdfSlug) {
+        payload = { event: "pdf_click", reportSlug: pdfSlug, destinationHost: destination.hostname };
       } else if (!sameOrigin && destination.protocol === "https:" && ecosystemHosts.has(destination.hostname)) {
         payload = { event: "ecosystem_click", reportSlug: reportSlug && reportSlugs.has(reportSlug) ? reportSlug : null, destinationHost: destination.hostname };
       } else {

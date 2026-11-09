@@ -1,0 +1,62 @@
+{
+  "version": "1.0.1",
+  "date": "2026-11-09",
+  "scope": [
+    "Canonical live ICS logo, navy/marigold, Arial/Georgia typography across PDF/figures/callouts",
+    "Live-domain product audit of VLE and TECRID; no private account actions",
+    "TECRID signing-sequence correction, refreshed pricing citation and qualified issuer-admission wording",
+    "VLE public-observation and controller-approval scope clarified"
+  ],
+  "sourceCount": 77,
+  "reviewBoundary": "Automated agent evidence and visual review; no independent security audit, human peer review or legal signoff claimed. Original evidence review limitations remain recorded.",
+  "checks": [
+    "Generator byte drift pass",
+    "Citation, firewall, crosslink, Next build/TypeScript pass",
+    "14 existing application/firewall tests pass",
+    "18 report/event tests passed against local production build; final live check follows deployment"
+  ],
+  "visualReview": "All 86 pages reviewed after canonical design changes, with the final retailer methods/reference pages rechecked after removing a stale narrative version literal.",
+  "reports": [
+    {
+      "pages": 22,
+      "pdfSha256": "87629129b48d5972984222e9c20643d204e5adbd3c5877c5e7201631cc4b73b0",
+      "references": 50,
+      "slug": "brands-heavy-metals-competitive-proof",
+      "sourceChecksum": "f52fb857f1f87cc39dd3603cd61e13da753e3f9f05f11a1468e7e70f891ed2eb",
+      "words": 6331
+    },
+    {
+      "pages": 11,
+      "pdfSha256": "f3524545423fea1b1479660f3863f2f66428be55ce6ffb83ddd2f15f01d18139",
+      "references": 12,
+      "slug": "vle-ingredient-sourcing",
+      "sourceChecksum": "647ac421388e906fc19f209a344929cdcec182c92a6e87f883095834f24b2c33",
+      "words": 3037
+    },
+    {
+      "pages": 22,
+      "pdfSha256": "4d50da5d5d43674d8ce8cb57a272acd5a3661193fe7a940e16b53cb1f5aae7ec",
+      "references": 50,
+      "slug": "retailers-contaminant-assurance",
+      "sourceChecksum": "a04dcf0ed4aff9237c087bc3f43a4d2399d6b32f8898761589074fd790a88f4c",
+      "words": 6442
+    },
+    {
+      "pages": 11,
+      "pdfSha256": "b10f0a20d88f805a0320b3886bedddc5996a909b168f074f6222d61d300bc785",
+      "references": 12,
+      "slug": "tecrid-verifiable-laboratory-evidence",
+      "sourceChecksum": "dc91757dbf2a4f2c52cc8f22e2ec21e23dc33f526cba451e083f7a1f899213e8",
+      "words": 3134
+    },
+    {
+      "pages": 20,
+      "pdfSha256": "43ac6e10901f73928fc1257227f4f17338beede6593592dd212c790ed22afed7",
+      "references": 34,
+      "slug": "ingredient-suppliers-evidence-ready",
+      "sourceChecksum": "6262eee12206df18329d0047841822f1a8a327fcf6008e86c33c20e76a909a93",
+      "words": 6900
+    }
+  ],
+  "history": "All five original 1.0 PDFs retained and hash-pinned; current 1.0.1 entries in public history files."
+}

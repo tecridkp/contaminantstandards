@@ -7,5 +7,14 @@
     "published": "2026-11-09",
     "sourceChecksum": "c0cf9881c8262b42cc5712501f43042d5c3f083dee11a0a96af33653b3b5beb9",
     "version": "1.0"
+  },
+  {
+    "description": "Canonical ICS styling correction and live-domain documentation recheck. TECRID signing sequence and pricing citations corrected where applicable; VLE public-observation scope clarified.",
+    "evidenceCutoff": "2026-11-09",
+    "pdfHref": "/reports/ingredient-suppliers-evidence-ready/1.0.1.pdf",
+    "pdfSha256": "43ac6e10901f73928fc1257227f4f17338beede6593592dd212c790ed22afed7",
+    "published": "2026-11-09",
+    "sourceChecksum": "6262eee12206df18329d0047841822f1a8a327fcf6008e86c33c20e76a909a93",
+    "version": "1.0.1"
   }
 ]

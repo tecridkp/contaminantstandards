@@ -11,24 +11,24 @@
 	<g id="group" transform="scale(1,-1) translate(0,-280)" style="clip-path: url(#clip)">
 		<g transform="">
 			<rect x="0" y="0" width="512" height="280" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
-			<text x="20" y="252" style="font-family: Arial; font-size: 15px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,504) scale(1,-1)">Evidence to action: distinct responsibilities</text>
-			<rect x="20" y="142" width="230" height="80" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,93%,89%); fill-rule: evenodd;"/>
-			<text x="32" y="197" style="font-family: Arial; font-size: 15px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,394) scale(1,-1)">HMI</text>
-			<text x="32" y="177" style="font-family: Arial; font-size: 11px;fill: rgb(58%,35%,23%); stroke:none;" transform="translate(0,354) scale(1,-1)">Public literature</text>
-			<text x="32" y="158" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,316) scale(1,-1)">What has been measured?</text>
-			<rect x="266" y="142" width="230" height="80" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,93%,89%); fill-rule: evenodd;"/>
-			<text x="278" y="197" style="font-family: Arial; font-size: 15px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,394) scale(1,-1)">TECRiD</text>
-			<text x="278" y="177" style="font-family: Arial; font-size: 11px;fill: rgb(58%,35%,23%); stroke:none;" transform="translate(0,354) scale(1,-1)">Evidence integrity</text>
-			<text x="278" y="158" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,316) scale(1,-1)">Who issued this record?</text>
-			<rect x="20" y="48" width="230" height="80" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,93%,89%); fill-rule: evenodd;"/>
-			<text x="32" y="103" style="font-family: Arial; font-size: 15px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,206) scale(1,-1)">VLE</text>
-			<text x="32" y="83" style="font-family: Arial; font-size: 11px;fill: rgb(58%,35%,23%); stroke:none;" transform="translate(0,166) scale(1,-1)">Ingredient sourcing</text>
-			<text x="32" y="64" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,128) scale(1,-1)">Which lot fits this brief?</text>
-			<rect x="266" y="48" width="230" height="80" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,93%,89%); fill-rule: evenodd;"/>
-			<text x="278" y="103" style="font-family: Arial; font-size: 15px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,206) scale(1,-1)">HMTc</text>
-			<text x="278" y="83" style="font-family: Arial; font-size: 11px;fill: rgb(58%,35%,23%); stroke:none;" transform="translate(0,166) scale(1,-1)">Product certification</text>
-			<text x="278" y="64" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,128) scale(1,-1)">Does this scope qualify?</text>
-			<text x="20" y="20" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,40) scale(1,-1)">ICS: governance, institutional accountability and disclosed relationships</text>
+			<text x="20" y="252" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,504) scale(1,-1)">Evidence to action: distinct responsibilities</text>
+			<rect x="20" y="142" width="230" height="80" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="32" y="197" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,394) scale(1,-1)">HMI</text>
+			<text x="32" y="177" style="font-family: Arial; font-size: 11px;fill: rgb(16%,29%,41%); stroke:none;" transform="translate(0,354) scale(1,-1)">Public literature</text>
+			<text x="32" y="158" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,316) scale(1,-1)">What has been measured?</text>
+			<rect x="266" y="142" width="230" height="80" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="278" y="197" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,394) scale(1,-1)">TECRiD</text>
+			<text x="278" y="177" style="font-family: Arial; font-size: 11px;fill: rgb(16%,29%,41%); stroke:none;" transform="translate(0,354) scale(1,-1)">Evidence integrity</text>
+			<text x="278" y="158" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,316) scale(1,-1)">Who issued this record?</text>
+			<rect x="20" y="48" width="230" height="80" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="32" y="103" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,206) scale(1,-1)">VLE</text>
+			<text x="32" y="83" style="font-family: Arial; font-size: 11px;fill: rgb(16%,29%,41%); stroke:none;" transform="translate(0,166) scale(1,-1)">Ingredient sourcing</text>
+			<text x="32" y="64" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,128) scale(1,-1)">Which lot fits this brief?</text>
+			<rect x="266" y="48" width="230" height="80" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="278" y="103" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,206) scale(1,-1)">HMTc</text>
+			<text x="278" y="83" style="font-family: Arial; font-size: 11px;fill: rgb(16%,29%,41%); stroke:none;" transform="translate(0,166) scale(1,-1)">Product certification</text>
+			<text x="278" y="64" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,128) scale(1,-1)">Does this scope qualify?</text>
+			<text x="20" y="20" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,40) scale(1,-1)">ICS: governance, institutional accountability and disclosed relationships</text>
 		</g>
 	</g>
 </svg>

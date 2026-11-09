@@ -6,7 +6,7 @@
     "retailers"
   ],
   "series": "ICS-ER",
-  "version": "1.0",
+  "version": "1.0.1",
   "datePublished": "2026-11-09",
   "evidenceCutoff": "2026-11-09",
   "abstract": [
@@ -677,7 +677,8 @@
           "text": "TECRiD addresses provenance, integrity, versions and controlled evidence access. Its core is offered free, with optional paid implementation support. That removes a published core software price barrier, but it does not make sampling, laboratory analysis, staff time or integration free. A retailer evaluating total participation cost should distinguish those components. Production laboratory authority and suitable scope remain requirements even when the account or registry function has no core fee.",
           "citations": [
             "eco-tecrid-join",
-            "eco-tecrid-labs"
+            "eco-tecrid-labs",
+            "eco-tecrid-faq"
           ]
         },
         {
@@ -933,7 +934,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Publication version 1.0 is generated from one canonical narrative, reference list and figure dataset for both HTML and PDF. The package fingerprint identifies the source state. Corrections should describe the affected claim, source and interpretation rather than silently replacing a material finding. The free online edition is the starting point for locating a later version. Readers can use the tools directly while retaining the limitations and source scope that make them meaningful.",
+          "text": "Each publication version is generated from one canonical narrative, reference list and figure dataset for both HTML and PDF. The package fingerprint identifies the source state. Corrections should describe the affected claim, source and interpretation rather than silently replacing a material finding. The free online edition is the starting point for locating a later version. Readers can use the tools directly while retaining the limitations and source scope that make them meaningful.",
           "citations": []
         },
         {
@@ -986,6 +987,7 @@
     "eco-tecrid-explained",
     "eco-ics-governance",
     "eco-tecrid-labs",
+    "eco-tecrid-faq",
     "eco-hmtc-verify",
     "publix-greenwise-recall-2025",
     "reg-fda-pfas",
@@ -1000,5 +1002,6 @@
     "brands-heavy-metals-competitive-proof",
     "ingredient-suppliers-evidence-ready",
     "vle-ingredient-sourcing"
-  ]
+  ],
+  "revisionDescription": "Canonical ICS styling correction and live-domain documentation recheck. TECRID signing sequence and pricing citations corrected where applicable; VLE public-observation scope clarified."
 }

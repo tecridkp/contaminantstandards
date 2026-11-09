@@ -10,38 +10,38 @@
 	</clipPath>
 	<g id="group" transform="scale(1,-1) translate(0,-345)" style="clip-path: url(#clip)">
 		<g transform="">
-			<text x="20" y="322" style="font-family: Arial; font-size: 14px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,644) scale(1,-1)">Selected regulatory milestones: legal status matters</text>
-			<path d="M 90,290 L 90,251 Z" style="stroke: rgb(78%,75%,71%); stroke-linecap: butt; stroke-width: 1;"/>
-			<rect x="86" y="276" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(58%,35%,23%); fill-rule: evenodd;"/>
-			<text x="20" y="278" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,556) scale(1,-1)">2023-06</text>
-			<text x="112" y="281" style="font-family: Arial; font-size: 11px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,562) scale(1,-1)">FDA apple-juice arsenic</text>
-			<text x="112" y="266" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,532) scale(1,-1)">Final guidance</text>
-			<path d="M 90,247 L 90,208 Z" style="stroke: rgb(78%,75%,71%); stroke-linecap: butt; stroke-width: 1;"/>
-			<rect x="86" y="233" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(58%,35%,23%); fill-rule: evenodd;"/>
-			<text x="20" y="235" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,470) scale(1,-1)">2024-01</text>
-			<text x="112" y="238" style="font-family: Arial; font-size: 11px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,476) scale(1,-1)">California AB 899 testing</text>
-			<text x="112" y="223" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,446) scale(1,-1)">Statutory duty</text>
-			<path d="M 90,204 L 90,165 Z" style="stroke: rgb(78%,75%,71%); stroke-linecap: butt; stroke-width: 1;"/>
-			<rect x="86" y="190" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(58%,35%,23%); fill-rule: evenodd;"/>
-			<text x="20" y="192" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,384) scale(1,-1)">2025-01</text>
-			<text x="112" y="195" style="font-family: Arial; font-size: 11px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,390) scale(1,-1)">FDA baby-food lead</text>
-			<text x="112" y="180" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,360) scale(1,-1)">Final guidance</text>
-			<path d="M 90,161 L 90,122 Z" style="stroke: rgb(78%,75%,71%); stroke-linecap: butt; stroke-width: 1;"/>
-			<rect x="86" y="147" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(58%,35%,23%); fill-rule: evenodd;"/>
-			<text x="20" y="149" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,298) scale(1,-1)">2025-07</text>
-			<text x="112" y="152" style="font-family: Arial; font-size: 11px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,304) scale(1,-1)">EU nickel: most categories</text>
-			<text x="112" y="137" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,274) scale(1,-1)">Maximum levels apply</text>
-			<path d="M 90,118 L 90,79 Z" style="stroke: rgb(78%,75%,71%); stroke-linecap: butt; stroke-width: 1;"/>
-			<rect x="86" y="104" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(58%,35%,23%); fill-rule: evenodd;"/>
-			<text x="20" y="106" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,212) scale(1,-1)">2026-07</text>
-			<text x="112" y="109" style="font-family: Arial; font-size: 11px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,218) scale(1,-1)">EU nickel: specified cereals</text>
-			<text x="112" y="94" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,188) scale(1,-1)">Maximum levels apply</text>
-			<path d="M 90,75 L 90,36 Z" style="stroke: rgb(78%,75%,71%); stroke-linecap: butt; stroke-width: 1;"/>
-			<rect x="86" y="61" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(58%,35%,23%); fill-rule: evenodd;"/>
-			<text x="20" y="63" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,126) scale(1,-1)">2026-10</text>
-			<text x="112" y="66" style="font-family: Arial; font-size: 11px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,132) scale(1,-1)">FDA baby-food cadmium</text>
-			<text x="112" y="51" style="font-family: Arial; font-size: 10px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,102) scale(1,-1)">Draft guidance</text>
-			<text x="20" y="12" style="font-family: Arial; font-size: 9px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,24) scale(1,-1)">Illustrative milestones through 9 November 2026; check scope and current primary text.</text>
+			<text x="20" y="322" style="font-family: Arial; font-size: 14px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,644) scale(1,-1)">Selected regulatory milestones: legal status matters</text>
+			<path d="M 90,290 L 90,251 Z" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="86" y="276" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,63%,12%); fill-rule: evenodd;"/>
+			<text x="20" y="278" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,556) scale(1,-1)">2023-06</text>
+			<text x="112" y="281" style="font-family: Arial; font-size: 11px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,562) scale(1,-1)">FDA apple-juice arsenic</text>
+			<text x="112" y="266" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,532) scale(1,-1)">Final guidance</text>
+			<path d="M 90,247 L 90,208 Z" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="86" y="233" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,63%,12%); fill-rule: evenodd;"/>
+			<text x="20" y="235" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,470) scale(1,-1)">2024-01</text>
+			<text x="112" y="238" style="font-family: Arial; font-size: 11px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,476) scale(1,-1)">California AB 899 testing</text>
+			<text x="112" y="223" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,446) scale(1,-1)">Statutory duty</text>
+			<path d="M 90,204 L 90,165 Z" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="86" y="190" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,63%,12%); fill-rule: evenodd;"/>
+			<text x="20" y="192" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,384) scale(1,-1)">2025-01</text>
+			<text x="112" y="195" style="font-family: Arial; font-size: 11px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,390) scale(1,-1)">FDA baby-food lead</text>
+			<text x="112" y="180" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,360) scale(1,-1)">Final guidance</text>
+			<path d="M 90,161 L 90,122 Z" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="86" y="147" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,63%,12%); fill-rule: evenodd;"/>
+			<text x="20" y="149" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,298) scale(1,-1)">2025-07</text>
+			<text x="112" y="152" style="font-family: Arial; font-size: 11px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,304) scale(1,-1)">EU nickel: most categories</text>
+			<text x="112" y="137" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,274) scale(1,-1)">Maximum levels apply</text>
+			<path d="M 90,118 L 90,79 Z" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="86" y="104" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,63%,12%); fill-rule: evenodd;"/>
+			<text x="20" y="106" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,212) scale(1,-1)">2026-07</text>
+			<text x="112" y="109" style="font-family: Arial; font-size: 11px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,218) scale(1,-1)">EU nickel: specified cereals</text>
+			<text x="112" y="94" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,188) scale(1,-1)">Maximum levels apply</text>
+			<path d="M 90,75 L 90,36 Z" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="86" y="61" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,63%,12%); fill-rule: evenodd;"/>
+			<text x="20" y="63" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,126) scale(1,-1)">2026-10</text>
+			<text x="112" y="66" style="font-family: Arial; font-size: 11px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,132) scale(1,-1)">FDA baby-food cadmium</text>
+			<text x="112" y="51" style="font-family: Arial; font-size: 10px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,102) scale(1,-1)">Draft guidance</text>
+			<text x="20" y="12" style="font-family: Arial; font-size: 9px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,24) scale(1,-1)">Illustrative milestones through 9 November 2026; check scope and current primary text.</text>
 		</g>
 	</g>
 </svg>

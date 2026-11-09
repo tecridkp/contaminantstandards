@@ -6,7 +6,7 @@
     "ingredient suppliers"
   ],
   "series": "ICS-ER",
-  "version": "1.0",
+  "version": "1.0.1",
   "datePublished": "2026-11-09",
   "evidenceCutoff": "2026-11-09",
   "abstract": [
@@ -674,5 +674,6 @@
     "reg-fda-don-2010",
     "eco-ics-governance"
   ],
-  "relatedSlugs": []
+  "relatedSlugs": [],
+  "revisionDescription": "Canonical ICS styling correction and live-domain documentation recheck. TECRID signing sequence and pricing citations corrected where applicable; VLE public-observation scope clarified."
 }

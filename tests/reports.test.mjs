@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import {
@@ -13,6 +14,9 @@ import {
   sha256,
   parsePublicationRegistry,
   parseGeneratedRegistry,
+  INITIAL_PDF_SHA256,
+  packageChecksum,
+  validateRevisionHistory,
 } from '../tools/report-checks.mjs';
 
 const programPromise = checkReportProgram();
@@ -93,6 +97,45 @@ test('public-data guard rejects private provenance without rejecting privacy dis
   assert.doesNotThrow(() => assertPublicStructure({ text: 'Private COAs require permission; hypothetical examples are labeled.' }));
 });
 
+test('presentation revisions retain immutable 1.0 PDFs and reject unsafe version paths', () => {
+  const slug = 'brands-heavy-metals-competitive-proof';
+  const report = { slug, version: '1.0.1', datePublished: '2026-11-09', evidenceCutoff: '2026-11-09', revisionDescription: 'Presentation correction.' };
+  const build = { pdfSha256: 'b'.repeat(64), sourceChecksum: 'c'.repeat(64) };
+  const history = [
+    { version: '1.0', published: report.datePublished, evidenceCutoff: report.evidenceCutoff, description: 'Initial public edition.', sourceChecksum: 'a'.repeat(64), pdfSha256: INITIAL_PDF_SHA256[slug], pdfHref: `/reports/${slug}/1.0.pdf` },
+    { version: report.version, published: report.datePublished, evidenceCutoff: report.evidenceCutoff, description: report.revisionDescription, ...build, pdfHref: `/reports/${slug}/${report.version}.pdf` },
+  ];
+  assert.doesNotThrow(() => validateRevisionHistory(report, build, history, structuredClone(history)));
+  assert.doesNotThrow(() => validateRevisionHistory({ ...report, version: '1.0', revisionDescription: undefined }, history[0], history.slice(0, 1), history.slice(0, 1)));
+  assert.throws(() => validateRevisionHistory(report, build, history.slice(1), history.slice(1)), /1.0 must be retained/);
+  const overwritten = structuredClone(history);
+  overwritten[0].pdfSha256 = 'd'.repeat(64);
+  assert.throws(() => validateRevisionHistory(report, build, overwritten, overwritten), /1.0 hash changed/);
+  for (const version of ['../1.0', '1.0/other', '1.0?email=x', '01.0', '1.00.1', '1.0.1-extra', '1.0.1.pdf']) {
+    const unsafe = structuredClone(history);
+    unsafe[1].version = version;
+    unsafe[1].pdfHref = `/reports/${slug}/${version}.pdf`;
+    assert.throws(() => validateRevisionHistory({ ...report, version }, build, unsafe, unsafe), /invalid historical version/);
+  }
+  const redirected = structuredClone(history);
+  redirected[1].pdfHref = 'https://unrelated.example/report.pdf';
+  assert.throws(() => validateRevisionHistory(report, build, redirected, redirected), /unsafe historical PDF path/);
+  assert.throws(() => validateRevisionHistory(report, build, history, history.slice(1)), /public\/canonical revision history drift/);
+});
+
+test('independent package fingerprint changes when only the render profile changes', async () => {
+  const folder = await mkdtemp(path.join(os.tmpdir(), 'ics-profile-check-'));
+  try {
+    const files = ['report.json', 'references.json', 'chartdata.json', 'design.json'].map((name) => path.join(folder, name));
+    await Promise.all(files.map((file, index) => writeFile(file, JSON.stringify([{}, [], {}, { colors: { navy: '#182a3c' } }][index]))));
+    const first = await packageChecksum(files[0], files[1], files[2], 'ICS-TEST', files[3]);
+    await writeFile(files[3], JSON.stringify({ colors: { navy: '#16232f' } }));
+    const second = await packageChecksum(files[0], files[1], files[2], 'ICS-TEST', files[3]);
+    assert.match(first, /^[a-f0-9]{64}$/);
+    assert.notEqual(first, second, 'A presentation-only correction must change the package fingerprint');
+  } finally { await rm(folder, { recursive: true, force: true }); }
+});
+
 for (const slug of REPORT_SLUGS) {
   test(`HTTP report renders with corporate metadata and matching citations: ${slug}`, httpOptions, async () => {
     const program = await programPromise;
@@ -170,15 +213,19 @@ test('HTTP publication library and report hub list all five dated corporate repo
   }
 });
 
-test('HTTP versioned PDFs match canonical public artifacts', httpOptions, async () => {
+test('HTTP current and retained versioned PDFs match canonical public artifacts', httpOptions, async () => {
   const program = await programPromise;
   for (const record of program.registry) {
-    const response = await render(record.pdfHref, 'application/pdf');
-    assert.equal(response.status, 200, record.pdfHref);
-    assert.match(response.headers.get('content-type') ?? '', /^application\/pdf\b/);
-    const bytes = Buffer.from(await response.arrayBuffer());
-    assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
-    const local = await readFile(path.join(PROJECT_ROOT, 'public', record.pdfHref));
-    assert.equal(sha256(bytes), sha256(local), `${record.slug}: HTTP/local PDF mismatch`);
+    const history = JSON.parse(await readFile(path.join(PROJECT_ROOT, 'reports', record.slug, 'revisions.json'), 'utf8'));
+    for (const revision of history) {
+      const response = await render(revision.pdfHref, 'application/pdf');
+      assert.equal(response.status, 200, revision.pdfHref);
+      assert.match(response.headers.get('content-type') ?? '', /^application\/pdf\b/);
+      const bytes = Buffer.from(await response.arrayBuffer());
+      assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
+      const local = await readFile(path.join(PROJECT_ROOT, 'public', revision.pdfHref));
+      assert.equal(sha256(bytes), sha256(local), `${record.slug}: HTTP/local ${revision.version} PDF mismatch`);
+      assert.equal(sha256(bytes), revision.pdfSha256, `${record.slug}: HTTP ${revision.version} PDF/history mismatch`);
+    }
   }
 });

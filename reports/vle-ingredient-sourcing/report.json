@@ -7,12 +7,12 @@
     "ingredient suppliers"
   ],
   "series": "ICS-IA",
-  "version": "1.0",
+  "version": "1.0.1",
   "datePublished": "2026-11-09",
   "evidenceCutoff": "2026-11-09",
   "abstract": [
     {
-      "text": "Lot-level sourcing works best when the physical offer, its evidence and the buyer’s decision rule stay connected. Current VLE provides public discovery and a described buyer/supplier workflow; production TECRID authentication and laboratory ordering are explicitly not connected. This companion distinguishes that current state from an ICS proposed pilot method. It provides buyer and supplier review tools, a fictional cocoa example, an integration acceptance checklist and measures for testing potential operational value. It reports no completed purchasing outcome, measured time saving or contamination reduction.",
+      "text": "Lot-level sourcing works best when the physical offer, its evidence and the buyer’s decision rule stay connected. Current VLE provides public discovery and a described buyer/supplier workflow; the public workflow states that production TECRID authentication and laboratory ordering are not connected. This companion distinguishes that current state from an ICS proposed pilot method. It provides buyer and supplier review tools, a fictional cocoa example, an integration acceptance checklist and measures for testing potential operational value. It reports no completed purchasing outcome, measured time saving or contamination reduction.",
       "citations": [
         "eco-vle-home",
         "eco-vle-how"
@@ -31,7 +31,7 @@
         },
         {
           "type": "paragraph",
-          "text": "VLE’s present proposition is to bring documented lots and supplier conversations together. The public site allows discovery of a first supplier and explains a buyer/supplier workflow. It should presently be considered a sourcing and evidence-review entry point. Its public boundaries explicitly distinguish original reports, supplier assertions, buyer evaluations, test credentials and certification. Production laboratory authentication and ordering are not yet connected. These boundaries determine what an adoption pilot can responsibly promise.",
+          "text": "VLE’s present proposition is to bring documented lots and supplier conversations together. The public site allows discovery of a first supplier and explains a buyer/supplier workflow. It should presently be considered a sourcing and evidence-review entry point. Its public boundaries explicitly distinguish original reports, supplier assertions, buyer evaluations, test credentials and certification. The current public workflow states that production laboratory authentication and ordering are not yet connected. These boundaries determine what an adoption pilot can responsibly promise.",
           "citations": [
             "eco-vle-home",
             "eco-vle-how"
@@ -60,7 +60,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "This report uses a read-only inspection on November 9, 2026. Current VLE public pages were inspected directly in a browser because the general web reader did not retrieve the site. The current homepage presents Kasandrinos as the first supplier and six documented lots. Observed production proof walls say that no TECRID is yet attached. Those observations establish a public discovery surface; they do not establish a completed purchase or an authenticated production evidence exchange.",
+          "text": "This report uses a read-only inspection on November 9, 2026 of the live VLE domain, delivered public workflow modules and anonymous catalogue data. The public catalogue presents Kasandrinos and six documented lots. Its anonymous production-proof projection displays no attached production TECRID; the test references are explicitly sandbox records. These observations establish a public discovery surface. They do not establish a completed purchase or authenticated production exchange, rule out private credentials, or test protected integrations.",
           "citations": [
             "eco-vle-home"
           ]
@@ -80,12 +80,12 @@
             ],
             [
               "Buyer and supplier desks",
-              "Published private-need and conversation workflow; sign-in required for account work",
+              "Published private-need and conversation workflow; account sign-in required, with controller approval additionally required for original reports",
               "Evaluate with authorized accounts before promising completed operational service."
             ],
             [
               "Laboratory authentication and ordering",
-              "Explicitly not connected in production",
+              "Public workflow states that production authentication and ordering are not connected",
               "Keep test credentials and production evidence separate."
             ],
             [
@@ -267,7 +267,7 @@
         {
           "type": "figure",
           "figureId": "evidence-chain",
-          "caption": "Proposed evidence chain for a sourcing decision: exact sample and lot identity, issuing laboratory, current evidence version, explicit recipient permission, buyer review and recorded decision. Current VLE production authentication is not connected; the chain depicts the required controls for a future authorized implementation.",
+          "caption": "Proposed evidence chain for a sourcing decision: exact sample and lot identity, issuing laboratory, current evidence version, explicit recipient permission, buyer review and recorded decision. The public VLE workflow states that production authentication is not connected; the chain depicts the required controls for a future authorized implementation.",
           "citations": [
             "eco-tecrid-recipients",
             "eco-vle-how"
@@ -457,5 +457,6 @@
   ],
   "relatedSlugs": [
     "tecrid-verifiable-laboratory-evidence"
-  ]
+  ],
+  "revisionDescription": "Canonical ICS styling correction and live-domain documentation recheck. TECRID signing sequence and pricing citations corrected where applicable; VLE public-observation scope clarified."
 }

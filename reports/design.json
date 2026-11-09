@@ -1,0 +1,26 @@
+{
+  "id": "ics-canonical-2026-11",
+  "sourceFiles": [
+    "app/institute.css",
+    "app/typography.css",
+    "docs/article-authoring.md"
+  ],
+  "colors": {
+    "navy": "#182a3c",
+    "navyDeep": "#16232f",
+    "marigold": "#eaa221",
+    "link": "#294b6b",
+    "muted": "#565c64",
+    "paper": "#f7f8fa",
+    "line": "#d7dfe7",
+    "body": "#202c3c",
+    "paperDeep": "#e7ecf2"
+  },
+  "fonts": {
+    "heading": "Arial",
+    "body": "Georgia",
+    "accent": "Georgia Italic"
+  },
+  "logo": "public/ics-logo-transparent.png",
+  "logoSha256": "73485b1922ba2cadf582a266362b5e106611f938a86616d88c89f54dc57c752e"
+}

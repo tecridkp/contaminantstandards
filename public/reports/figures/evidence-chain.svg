@@ -10,32 +10,32 @@
 	</clipPath>
 	<g id="group" transform="scale(1,-1) translate(0,-260)" style="clip-path: url(#clip)">
 		<g transform="">
-			<text x="15" y="235" style="font-family: Arial; font-size: 14px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,470) scale(1,-1)">A result becomes useful through a complete control chain</text>
-			<rect x="15" y="135" width="150" height="76" style="stroke: rgb(82%,79%,74%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,93%,89%); fill-rule: evenodd;"/>
-			<text x="25" y="187" style="font-family: Arial; font-size: 11px;fill: rgb(58%,35%,23%); stroke:none;" transform="translate(0,374) scale(1,-1)">01</text>
-			<text x="25" y="167" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,334) scale(1,-1)">Define the lot</text>
-			<text x="25" y="151" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,302) scale(1,-1)">and decision</text>
-			<rect x="181" y="135" width="150" height="76" style="stroke: rgb(82%,79%,74%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,93%,89%); fill-rule: evenodd;"/>
-			<text x="191" y="187" style="font-family: Arial; font-size: 11px;fill: rgb(58%,35%,23%); stroke:none;" transform="translate(0,374) scale(1,-1)">02</text>
-			<text x="191" y="167" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,334) scale(1,-1)">Select a defensible</text>
-			<text x="191" y="151" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,302) scale(1,-1)">sampling plan</text>
-			<rect x="347" y="135" width="150" height="76" style="stroke: rgb(82%,79%,74%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,93%,89%); fill-rule: evenodd;"/>
-			<text x="357" y="187" style="font-family: Arial; font-size: 11px;fill: rgb(58%,35%,23%); stroke:none;" transform="translate(0,374) scale(1,-1)">03</text>
-			<text x="357" y="167" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,334) scale(1,-1)">Use a suitable</text>
-			<text x="357" y="151" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,302) scale(1,-1)">laboratory method</text>
-			<rect x="15" y="35" width="150" height="76" style="stroke: rgb(82%,79%,74%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,93%,89%); fill-rule: evenodd;"/>
-			<text x="25" y="87" style="font-family: Arial; font-size: 11px;fill: rgb(58%,35%,23%); stroke:none;" transform="translate(0,174) scale(1,-1)">04</text>
-			<text x="25" y="67" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,134) scale(1,-1)">Authenticate</text>
-			<text x="25" y="51" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,102) scale(1,-1)">the issued record</text>
-			<rect x="181" y="35" width="150" height="76" style="stroke: rgb(82%,79%,74%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,93%,89%); fill-rule: evenodd;"/>
-			<text x="191" y="87" style="font-family: Arial; font-size: 11px;fill: rgb(58%,35%,23%); stroke:none;" transform="translate(0,174) scale(1,-1)">05</text>
-			<text x="191" y="67" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,134) scale(1,-1)">Share within</text>
-			<text x="191" y="51" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,102) scale(1,-1)">the agreed scope</text>
-			<rect x="347" y="35" width="150" height="76" style="stroke: rgb(82%,79%,74%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,93%,89%); fill-rule: evenodd;"/>
-			<text x="357" y="87" style="font-family: Arial; font-size: 11px;fill: rgb(58%,35%,23%); stroke:none;" transform="translate(0,174) scale(1,-1)">06</text>
-			<text x="357" y="67" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,134) scale(1,-1)">Review, act</text>
-			<text x="357" y="51" style="font-family: Arial; font-size: 10px;fill: rgb(12%,20%,18%); stroke:none;" transform="translate(0,102) scale(1,-1)">and verify change</text>
-			<text x="15" y="10" style="font-family: Arial; font-size: 9px;fill: rgb(32%,38%,36%); stroke:none;" transform="translate(0,20) scale(1,-1)">ICS proposed operational workflow; authentication alone does not establish safety.</text>
+			<text x="15" y="235" style="font-family: Arial; font-size: 14px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,470) scale(1,-1)">A result becomes useful through a complete control chain</text>
+			<rect x="15" y="135" width="150" height="76" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="25" y="187" style="font-family: Arial; font-size: 11px;fill: rgb(91%,63%,12%); stroke:none;" transform="translate(0,374) scale(1,-1)">01</text>
+			<text x="25" y="167" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,334) scale(1,-1)">Define the lot</text>
+			<text x="25" y="151" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,302) scale(1,-1)">and decision</text>
+			<rect x="181" y="135" width="150" height="76" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="191" y="187" style="font-family: Arial; font-size: 11px;fill: rgb(91%,63%,12%); stroke:none;" transform="translate(0,374) scale(1,-1)">02</text>
+			<text x="191" y="167" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,334) scale(1,-1)">Select a defensible</text>
+			<text x="191" y="151" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,302) scale(1,-1)">sampling plan</text>
+			<rect x="347" y="135" width="150" height="76" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="357" y="187" style="font-family: Arial; font-size: 11px;fill: rgb(91%,63%,12%); stroke:none;" transform="translate(0,374) scale(1,-1)">03</text>
+			<text x="357" y="167" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,334) scale(1,-1)">Use a suitable</text>
+			<text x="357" y="151" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,302) scale(1,-1)">laboratory method</text>
+			<rect x="15" y="35" width="150" height="76" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="25" y="87" style="font-family: Arial; font-size: 11px;fill: rgb(91%,63%,12%); stroke:none;" transform="translate(0,174) scale(1,-1)">04</text>
+			<text x="25" y="67" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,134) scale(1,-1)">Authenticate</text>
+			<text x="25" y="51" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">the issued record</text>
+			<rect x="181" y="35" width="150" height="76" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="191" y="87" style="font-family: Arial; font-size: 11px;fill: rgb(91%,63%,12%); stroke:none;" transform="translate(0,174) scale(1,-1)">05</text>
+			<text x="191" y="67" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,134) scale(1,-1)">Share within</text>
+			<text x="191" y="51" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">the agreed scope</text>
+			<rect x="347" y="35" width="150" height="76" style="stroke: rgb(84%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<text x="357" y="87" style="font-family: Arial; font-size: 11px;fill: rgb(91%,63%,12%); stroke:none;" transform="translate(0,174) scale(1,-1)">06</text>
+			<text x="357" y="67" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,134) scale(1,-1)">Review, act</text>
+			<text x="357" y="51" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,23%); stroke:none;" transform="translate(0,102) scale(1,-1)">and verify change</text>
+			<text x="15" y="10" style="font-family: Arial; font-size: 9px;fill: rgb(33%,36%,39%); stroke:none;" transform="translate(0,20) scale(1,-1)">ICS proposed operational workflow; authentication alone does not establish safety.</text>
 		</g>
 	</g>
 </svg>

@@ -10,9 +10,11 @@ const siteSource = await readFile(new URL("../app/site-data.ts", import.meta.url
 // Resolve the production registry's real identity dependency, without mocking it
 // or importing framework-only Next.js modules into these pure route tests.
 const siteModule = toModuleUrl(siteSource.replace('"./people-data"', JSON.stringify(peopleModule)));
+const { publications } = await import(siteModule);
 const routeSource = await readFile(new URL("../app/api/report-events/route.ts", import.meta.url), "utf8");
 const { POST } = await import(toModuleUrl(routeSource.replace('"../../site-data"', JSON.stringify(siteModule))));
 const slug = "tecrid-verifiable-laboratory-evidence";
+const currentPdfHref = publications.find((publication) => publication.slug === slug).pdfHref;
 const base = { event: "pdf_click", reportSlug: slug, destinationHost: "contaminantstandards.com" };
 const request = (value, headers = {}) => new Request("https://contaminantstandards.com/api/report-events", { method: "POST", headers: { "content-type": "application/json", origin: "https://contaminantstandards.com", ...headers }, body: JSON.stringify(value) });
 
@@ -79,10 +81,13 @@ test("delegated listener sends click-only beacons, strips URL details and leaves
     const { ReportTracking } = await import(toModuleUrl(source.replace('"./site-data"', JSON.stringify(siteModule)).replace('"react"', JSON.stringify(reactMock))));
     ReportTracking({ reportSlug: slug });
     const click = (href, extra = {}) => listeners.get("click")({ target: new FakeElement(href), button: 0, defaultPrevented: false, preventDefault() { throw new Error("Navigation intercepted"); }, ...extra });
-    click(`https://contaminantstandards.com/reports/${slug}/1.0.pdf?email=private#page=2`);
+    click(`https://contaminantstandards.com${currentPdfHref}?email=private#page=2`);
     click("https://tecrid.com/join?email=private#account");
     click("https://unrelated.example/path");
     click("https://contaminantstandards.com/reports/not-known/1.0.pdf");
+    click(`https://contaminantstandards.com/reports/${slug}/9.9.9.pdf?email=private`);
+    click(`https://contaminantstandards.com/reports/${slug}/${currentPdfHref.endsWith('/1.0.pdf') ? '1.0.1' : '1.0'}.pdf`);
+    click(`https://unrelated.example${currentPdfHref}`);
     click("https://tecrid.com/join", { defaultPrevented: true });
     assert.equal(beacons.length, 2);
     assert.deepEqual(JSON.parse(await beacons[0].data.text()), base);

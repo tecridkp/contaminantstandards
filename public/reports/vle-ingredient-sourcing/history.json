@@ -7,5 +7,14 @@
     "published": "2026-11-09",
     "sourceChecksum": "38711915ac6dadee8ce6bc307413dcc2233a62052c945e10d870d7fa8191f8a0",
     "version": "1.0"
+  },
+  {
+    "description": "Canonical ICS styling correction and live-domain documentation recheck. TECRID signing sequence and pricing citations corrected where applicable; VLE public-observation scope clarified.",
+    "evidenceCutoff": "2026-11-09",
+    "pdfHref": "/reports/vle-ingredient-sourcing/1.0.1.pdf",
+    "pdfSha256": "f3524545423fea1b1479660f3863f2f66428be55ce6ffb83ddd2f15f01d18139",
+    "published": "2026-11-09",
+    "sourceChecksum": "647ac421388e906fc19f209a344929cdcec182c92a6e87f883095834f24b2c33",
+    "version": "1.0.1"
   }
 ]

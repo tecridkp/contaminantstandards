@@ -236,7 +236,7 @@
       },
       "checkedDate": "2026-11-09",
       "sourceType": "operator_public_document",
-      "notes": "Free core across roles. Optional Founding Organization implementation shown at $2,500/year on checked date; price is not needed for reports and should be rechecked before a purchase. Payment cannot change authority, verification, safety or VLE qualification."
+      "notes": "Live /join on 9 November 2026 is a free email sign-in entry. Pricing and optional implementation descriptions are supported by /faq, not this form."
     },
     {
       "id": "eco-tecrid-privacy",
@@ -264,7 +264,7 @@
       },
       "checkedDate": "2026-11-09",
       "sourceType": "operator_public_live_ui",
-      "notes": "Live browser verified; public active Sites v31 updated 2026-11-07 confirmed by read-only Sites metadata. Six Kasandrinos lots display No TECRID yet. Original reports, supplier declarations, test credentials and certification remain separate. No transaction executed."
+      "notes": "Direct actual-domain read-only audit 9 November 2026 11:17–11:19 UTC: delivered homepage/workflow modules and anonymous /api/bootstrap. Six Kasandrinos lots, nine lot-linked report-metadata entries and eight TECRID test references. All eight marked sandbox with productionAuthority false, productionTecrid null and confirmation pending. Anonymous production-proof projection empty. This observation does not exclude private credentials or test protected integrations. The delivered public access module, https://vle.exchange/information.js, additionally states that original reports require controller approval; private reports were not opened."
     },
     {
       "id": "eco-vle-how",
@@ -278,7 +278,21 @@
       },
       "checkedDate": "2026-11-09",
       "sourceType": "operator_public_live_ui",
-      "notes": "Live browser verified. Buyer/supplier desks, private target and shared brief, quote/sample/evaluation/soft-hold pathway described. Production authentication and lab ordering expressly not connected. Contracts/payment off-platform."
+      "notes": "Direct actual-domain read-only audit on 9 November 2026, 11:17–11:19 UTC, including the delivered https://vle.exchange/how-it-works.js module. Buyer/supplier desks, private target and shared brief, and quote/sample/evaluation/soft-hold pathway are described. The public workflow states that production laboratory authentication and ordering are not connected. Protected integrations were not tested. Contracts/payment remain described as off-platform."
+    },
+    {
+      "id": "eco-tecrid-faq",
+      "label": "Institute of Contaminant Standards. (n.d.). TECRID frequently asked questions.",
+      "href": "https://tecrid.com/faq",
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "title": "TECRID frequently asked questions",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Direct live-domain HTML inspection on 9 November 2026. Supports free core, optional implementation support and no paid issuer credibility; current FAQ describes ISO/IEC 17025 accreditation with relevant scope and commercial approval before production. Developer documentation also refers to comparable competence evidence, so laboratories must confirm the currently applicable admission conditions."
     }
   ],
   "claims": [
@@ -434,7 +448,7 @@
       "sourceIds": [
         "eco-vle-home"
       ],
-      "limitations": "All displayed lots observed had No TECRID yet. Documentation is not authenticated production proof or VLE lot qualification."
+      "limitations": "The anonymous public catalogue/proof projection displayed no attached production TECRID; linked test references were explicitly sandbox. This does not exclude private credentials or establish authenticated production exchange or VLE lot qualification."
     },
     {
       "id": "eco-vle-workflow",
@@ -442,7 +456,7 @@
       "sourceIds": [
         "eco-vle-how"
       ],
-      "limitations": "Pages were read without signing in or sending an inquiry. Commercial workflow completion and actual time savings were not measured."
+      "limitations": "Public pages and delivered workflow modules were read without signing in or sending an inquiry. Original-report access additionally requires controller approval. Commercial workflow completion and actual time savings were not measured."
     },
     {
       "id": "eco-vle-no-production-auth",
@@ -451,7 +465,7 @@
         "eco-vle-home",
         "eco-vle-how"
       ],
-      "limitations": "An integration proposal, local receiver code or test fixture must never be described as live production exchange."
+      "limitations": "This is a statement in the directly delivered public workflow; protected production integrations were not tested. An integration proposal, historical local receiver code or test fixture is not evidence of a live production exchange."
     },
     {
       "id": "eco-vle-contract-boundary",
@@ -595,17 +609,17 @@
       "service": "VLE",
       "capability": "Public supplier/lot discovery",
       "status": "observed_live_public_ui",
-      "evidence": "First supplier, six documented lots and source/evidence labels seen live on v31.",
+      "evidence": "Six Kasandrinos lots and source/evidence labels verified from actual-domain public modules and anonymous catalogue data on 9 November 2026, 11:17–11:19 UTC.",
       "sourceIds": [
         "eco-vle-home"
       ],
-      "limitations": "No TECRID yet on observed production proof walls; source documents do not establish qualification."
+      "limitations": "Anonymous production-proof projection empty; linked test references explicitly sandbox. No private credentials or protected integrations were inspected. Source documents do not establish qualification."
     },
     {
       "service": "VLE",
       "capability": "Buyer/supplier sourcing desks",
       "status": "published_workflow_not_exercised",
-      "evidence": "Public explanation and links for buyer desk, supplier desk, sign-in and account teams.",
+      "evidence": "Directly delivered public explanation and links for buyer desk, supplier desk, sign-in and account teams; original-report access additionally requires controller approval.",
       "sourceIds": [
         "eco-vle-how"
       ],
@@ -615,12 +629,12 @@
       "service": "VLE",
       "capability": "Production laboratory ordering / TECRID exchange",
       "status": "not_connected_publicly_disclosed",
-      "evidence": "Public workflow explicitly says production authentication and ordering not connected.",
+      "evidence": "The actual-domain public workflow module states on 9 November 2026 that production laboratory authentication and ordering are not connected.",
       "sourceIds": [
         "eco-vle-home",
         "eco-vle-how"
       ],
-      "limitations": "Local native receiver docs separately say receiver remains OFF; local tests are not production proof."
+      "limitations": "Protected production integrations were not tested. Historical local receiver-OFF documentation and synthetic tests are implementation history, not current deployment evidence."
     },
     {
       "service": "VLE",
@@ -747,10 +761,10 @@
   "researchNotes": [
     "Observation cutoff 2026-11-09. Read-only public browsing, web-source inspection and local source review. No account enrollment, report upload, issuer approval, record issuance, grant, inquiry, notification, purchase or deployment performed.",
     "Public availability, operator assertions, local code and verified end-to-end production operation are different evidence levels. This pack deliberately does not infer the last from the first three.",
-    "Read-only Sites metadata confirms VLE project appgprj_6ad8ba39b064819196d9fa3c08644d57 active/public, latest version 31, updated 2026-11-07, current live URL https://vle.exchange. Old description field still says owner-private prototype, but current access policy is public. Do not use stale description as current access state.",
-    "Internal implementation context only, never public evidence of production readiness: /Users/kmfp/Documents/ChatGPT/TECRID/scale-onboard-20261106/vle/docs/PROOF-EXCHANGE.md and docs/NATIVE-PROOF-STREAM.md say native receiver remains OFF, synthetic local tests, review/mapping/consent/deployment prerequisites. Do not publish private account data or source-document content.",
+    "Current VLE state is based on direct actual-domain HTTP reads on 9 November 2026, 11:17–11:19 UTC: https://vle.exchange/, https://vle.exchange/how-it-works, delivered public client modules and the anonymous https://vle.exchange/api/bootstrap response. Six Kasandrinos lots, nine lot-linked report-metadata entries and eight explicitly sandbox test references were observed; the anonymous production-proof projection was empty. Sites account metadata and version numbers are not used as current-domain evidence. Protected integrations and private credentials were not tested.",
+    "Historical internal implementation context only: /Users/kmfp/Documents/ChatGPT/TECRID/scale-onboard-20261106/vle/docs/PROOF-EXCHANGE.md and docs/NATIVE-PROOF-STREAM.md described a native receiver left OFF, synthetic local tests and review/mapping/consent/deployment prerequisites. Those local documents do not establish the current production deployment state. Do not publish private account data or source-document content.",
     "Internal source context: /Users/kmfp/Documents/ChatGPT/TECRID/site/README.md, lib/tec.ts, lib/sharing.ts, lib/evidence-routing.ts, app/for-brands/page.tsx, app/for-certifiers-retailers/page.tsx match documented authority, signatures and grant semantics. Code existence is not live functional proof.",
-    "Local VLE proof-exchange documentation explicitly derives from live Sites v27, not old Next.js/Clerk/Postgres GitHub main. Current observed Sites deployment is v31. The older /Users/kmfp/Documents/ChatGPT/VLE.Exchange repository is not authoritative for current behavior.",
+    "Historical source provenance: local VLE proof-exchange documentation derived from Sites v27 rather than the older Next.js/Clerk/Postgres GitHub main; historical Sites account metadata later reported v31. Neither local checkout nor account version metadata is used to establish current-domain behavior. Current capability statements rely on the direct-domain audit and retain the distinction between public observations and untested protected integrations.",
     "Live browser HMTc structure has four current statuses and equal no-overage gates; web cached structure returned superseded A–E/150% prose. Current standard register/nav/global counts are not fully synchronized. Publish only category/version-specific requirements and flag unresolved conflict rather than normalizing it silently.",
     "Live HMTc verification page is currently disabled pending first issuance. Its specimen certificate and surveillance rows cannot support a real certification claim. Standards publication/readiness offering and production certificate issuance are separate states.",
     "TECRID public descriptions use Ed25519 signatures, SHA-256 fingerprints and append-only history. No blockchain claim is supported or needed.",
@@ -758,6 +772,11 @@
     "Reusable figure topic ecosystem-map: public literature context → separately governed product standard; laboratory-signed record → controller grant → buyer/recipient; HMI is outside the private evidence path and no arrow should imply a product safety guarantee.",
     "Reusable figure topic evidence-chain: physical sample identity/method → laboratory result/signature → versioned TECRID → authorized scoped package/receipt → recipient criteria → documented decision; show correction/status feedback and inability to recall received copies.",
     "Additional useful figure topics for later design: current vs proposed capability ladder; a buyer lot/evidence/decision three-way match; separate public/controlled/private lanes; four-status HMTc decision with only Certified marked; evidence-package completeness checklist; pilot baseline versus intervention measures.",
-    "CTA validation means the public route or published link was observed on 2026-11-09, not that account creation, delivery or enrollment was completed. Use role explainer routes where an unauthenticated reader needs context. Check prices and production state again before live activation."
+    "CTA validation means the public route or published link was observed on 2026-11-09, not that account creation, delivery or enrollment was completed. Use role explainer routes where an unauthenticated reader needs context. Check prices and production state again before live activation.",
+    {
+      "date": "2026-11-09",
+      "method": "Live custom-domain recheck after stale Sites hosting metadata was identified",
+      "finding": "For VLE use actual delivered public client modules and anonymous API, not a Sites version, as current-state evidence. VLE public workflow says production laboratory authentication and ordering are not connected; protected integrations were not tested. Original-report access additionally needs controller approval. TECRID FAQ and developers inspected directly; no account actions or production credentials issued."
+    }
   ]
 }

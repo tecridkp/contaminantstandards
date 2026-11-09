@@ -7,5 +7,14 @@
     "published": "2026-11-09",
     "sourceChecksum": "f0056ecf4d3ad7415539041530cc8575e56dd558c1b914c0717833bb810b899e",
     "version": "1.0"
+  },
+  {
+    "description": "Canonical ICS styling correction and live-domain documentation recheck. TECRID signing sequence and pricing citations corrected where applicable; VLE public-observation scope clarified.",
+    "evidenceCutoff": "2026-11-09",
+    "pdfHref": "/reports/brands-heavy-metals-competitive-proof/1.0.1.pdf",
+    "pdfSha256": "87629129b48d5972984222e9c20643d204e5adbd3c5877c5e7201631cc4b73b0",
+    "published": "2026-11-09",
+    "sourceChecksum": "f52fb857f1f87cc39dd3603cd61e13da753e3f9f05f11a1468e7e70f891ed2eb",
+    "version": "1.0.1"
   }
 ]
