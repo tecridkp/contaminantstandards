@@ -2,19 +2,23 @@
   "name": "contaminantstandards",
   "version": "0.1.0",
   "private": true,
-  "description": "The Institute of Contaminant Standards (ICS) — parent authority site: network hub, master registry, certificate verification, governance, apply hub. Separate deploy from the per-vertical index and cert sites (firewall invariant).",
+  "description": "The Institute of Contaminant Standards (ICS) \u2014 parent authority site: network hub, master registry, certificate verification, governance, apply hub. Separate deploy from the per-vertical index and cert sites (firewall invariant).",
   "type": "module",
   "scripts": {
     "dev": "next dev",
     "feeds": "node tools/build-data-feeds.mjs",
-    "prebuild": "node tools/firewall-parent-lint.mjs && node tools/crosslink-lint.mjs && npm run lint:article-citations",
+    "prebuild": "node tools/firewall-parent-lint.mjs && node tools/crosslink-lint.mjs && npm run lint:article-citations && npm run reports:check",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
     "lint:firewall": "node tools/firewall-parent-lint.mjs",
     "lint:crosslink": "node tools/crosslink-lint.mjs",
     "lint:article-citations": "node --import tsx --test tools/references/*.test.mjs",
-    "test": "node --import tsx --test lib/**/*.test.ts tools/firewall-parent-lint.test.mjs"
+    "test": "node --import tsx --test lib/**/*.test.ts tools/firewall-parent-lint.test.mjs",
+    "reports:build": "node tools/reports-cli.mjs",
+    "reports:check": "node tools/report-checks.mjs",
+    "reports:drift": "node tools/reports-cli.mjs --check",
+    "test:reports": "node --import tsx --test tests/reports.test.mjs tests/report-events.test.mjs"
   },
   "dependencies": {
     "d3-geo": "^3.1.1",

@@ -12,7 +12,7 @@ import {
   publicationMetadata,
 } from "../article-tools";
 
-const article = publications[2];
+const article = publications.find((publication) => publication.slug === "standards-as-living-records")!;
 
 const references: PublicationReference[] = referenceData;
 const Cite = createCite(references);

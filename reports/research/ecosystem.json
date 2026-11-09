@@ -1,0 +1,763 @@
+{
+  "references": [
+    {
+      "id": "eco-ics-home",
+      "label": "Institute of Contaminant Standards. (n.d.). Institute of Contaminant Standards.",
+      "href": "https://contaminantstandards.com/",
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "title": "Institute of Contaminant Standards",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Public network directory and institutional role. Heavy metals is the established program; PFAS and microplastics are in development. Homepage research counts are an August snapshot, not current HMI corpus counts."
+    },
+    {
+      "id": "eco-ics-governance",
+      "label": "Institute of Contaminant Standards. (n.d.). Governance.",
+      "href": "https://contaminantstandards.com/governance",
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "title": "Governance",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Discloses common ownership, role/data separation, committee being constituted, and ISO/IEC 17065 accreditation in pursuit. Those last two are objectives, not granted credentials."
+    },
+    {
+      "id": "eco-hmi-about",
+      "label": "Pendergrass, K.. (2026, April 24). About.",
+      "href": "https://heavymetalindex.com/about",
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "2026, April 24",
+        "title": "About",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Public literature reference, ICS/Paleo Certified, Inc. relationship and editorial separation. Independence is structural/editorial, not separate ownership."
+    },
+    {
+      "id": "eco-hmi-methodology",
+      "label": "Pendergrass, K.. (2026, April 24). Methodology.",
+      "href": "https://heavymetalindex.com/methodology",
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "2026, April 24",
+        "title": "Methodology",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Documents curation and publication methods. Cached page includes pre-launch/intended-final-state language; do not treat all described audits as completed. Prefer current coverage/audit records for numerical quality claims."
+    },
+    {
+      "id": "eco-hmtc-standards",
+      "label": "Heavy Metal Tested & Certified. (n.d.). HMTc standards.",
+      "href": "https://heavymetalcertified.com/standards",
+      "apa": {
+        "authors": "Heavy Metal Tested & Certified",
+        "date": "n.d.",
+        "title": "HMTc standards",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Mutable category register. Analyte cells distinguish firm from in-development values. Counts and global panel descriptions differ across pages; cite a specific category/version/basis rather than repeating a universal eight-metal/ten-analyte specification."
+    },
+    {
+      "id": "eco-hmtc-structure",
+      "label": "Pendergrass, K.. (n.d.). Program structure.",
+      "href": "https://heavymetalcertified.com/program/structure",
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "n.d.",
+        "title": "Program structure",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Live browser inspected 2026-11-09. Four current statuses: Certified, Remediation, Suspension, Revocation. No allowed overage or transitional band. Web-tool cached copy of this same URL still has superseded A–E/150% language; use current browser rendering, not cached ladder."
+    },
+    {
+      "id": "eco-hmtc-readiness",
+      "label": "Pendergrass, K.. (2026, August 20). The readiness pathway.",
+      "href": "https://heavymetalcertified.com/program/readiness",
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "2026, August 20",
+        "title": "The readiness pathway",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Verified live browser after web cache miss. Nonpublic pre-certification offering: requirement map, quantitative results, investigation and reduction plan. No mark/public applicant record. Confidentiality never overrides required action or lawful disclosure."
+    },
+    {
+      "id": "eco-hmtc-corrective",
+      "label": "Pendergrass, K.. (2026, August 20). Corrective action.",
+      "href": "https://heavymetalcertified.com/program/corrective-action",
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "2026, August 20",
+        "title": "Corrective action",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Post-certification process. Certificate/mark effects depend on release and representation under current status rules. Concealment can cause revocation; process is not a recall/reporting exemption."
+    },
+    {
+      "id": "eco-hmtc-brands",
+      "label": "Pendergrass, K.. (2026, August 20). Testing should create a plan, not a trap.",
+      "href": "https://heavymetalcertified.com/for-brands",
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "2026, August 20",
+        "title": "Testing should create a plan, not a trap",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Published brand proposition and proposed deliverables. No client outcome, reduction percentage, time saving, or legal-risk reduction established by this page."
+    },
+    {
+      "id": "eco-hmtc-verify",
+      "label": "Heavy Metal Tested & Certified. (n.d.). Verify a certificate.",
+      "href": "https://heavymetalcertified.com/verify",
+      "apa": {
+        "authors": "Heavy Metal Tested & Certified",
+        "date": "n.d.",
+        "title": "Verify a certificate",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Verified live browser: lookup input and Pending button disabled; zero certificates in force and specimen explicitly labeled no certificates issued yet. Do not represent specimen as actual certification or working production lookup."
+    },
+    {
+      "id": "eco-hmtc-apply",
+      "label": "Heavy Metal Tested & Certified. (n.d.). Apply for certification.",
+      "href": "https://heavymetalcertified.com/apply",
+      "apa": {
+        "authors": "Heavy Metal Tested & Certified",
+        "date": "n.d.",
+        "title": "Apply for certification",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Public application information/form route and link to brand portal. No application submitted; email/portal completion, quote, testing and certificate issuance not exercised."
+    },
+    {
+      "id": "eco-tecrid-explained",
+      "label": "Institute of Contaminant Standards. (2026, August 29). What is a TECRID?.",
+      "href": "https://tecrid.com/what-is-a-tecrid",
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "2026, August 29",
+        "title": "What is a TECRID?",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Review date shown. Permanent evidence identifier, versioned laboratory provenance, controlled visibility. Authentication does not prove sampling representativeness, safety or compliance."
+    },
+    {
+      "id": "eco-tecrid-labs",
+      "label": "Institute of Contaminant Standards. (n.d.). TECRID for laboratories: Issue verifiable laboratory reports.",
+      "href": "https://tecrid.com/for-laboratories",
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "title": "TECRID for laboratories: Issue verifiable laboratory reports",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Issuer workflow, five production gates and lab go-time pack. Public descriptions plus matching local implementation; no live laboratory enrolled or production record issued in this audit."
+    },
+    {
+      "id": "eco-tecrid-brands",
+      "label": "Institute of Contaminant Standards. (n.d.). TECRID for brands and ingredient suppliers: Verifiable COA portfolios.",
+      "href": "https://tecrid.com/for-brands",
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "title": "TECRID for brands and ingredient suppliers: Verifiable COA portfolios",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "SKU/lot portfolio, private historical intake, laboratory confirmation and recipient-scoped grants. Uploaded PDF does not itself become laboratory-issued TECRID."
+    },
+    {
+      "id": "eco-tecrid-recipients",
+      "label": "Institute of Contaminant Standards. (n.d.). TECRID for certifiers, retailers and regulators: Structured laboratory evidence.",
+      "href": "https://tecrid.com/for-certifiers-retailers",
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "title": "TECRID for certifiers, retailers and regulators: Structured laboratory evidence",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Published request/validate/freeze/monitor workflow. Recipient still applies its own criteria. Revocation blocks future delivery; it cannot erase already received records."
+    },
+    {
+      "id": "eco-tecrid-api",
+      "label": "Institute of Contaminant Standards. (n.d.). TEC Registry API: Canonicalize, sign, issue, resolve.",
+      "href": "https://tecrid.com/developers",
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "title": "TEC Registry API: Canonicalize, sign, issue, resolve",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Documented implemented routes, Ed25519 signatures and SHA-256 fingerprints. API implementation is documented, not end-to-end production integration proof. Health/sample links exist but web cache could not fetch; no issuance or enrollment mutation attempted."
+    },
+    {
+      "id": "eco-tecrid-join",
+      "label": "Institute of Contaminant Standards. (n.d.). Join TECRID.",
+      "href": "https://tecrid.com/join",
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "title": "Join TECRID",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Free core across roles. Optional Founding Organization implementation shown at $2,500/year on checked date; price is not needed for reports and should be rechecked before a purchase. Payment cannot change authority, verification, safety or VLE qualification."
+    },
+    {
+      "id": "eco-tecrid-privacy",
+      "label": "Institute of Contaminant Standards. (2026, August 29). TECRID privacy and data governance.",
+      "href": "https://tecrid.com/privacy",
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "2026, August 29",
+        "title": "TECRID privacy and data governance",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_document",
+      "notes": "Effective policy version 1.0. Private/controlled/public states, recipient-specific grants, lawful disclosures, retention and correction rules. Policy assertions are not an independent security audit."
+    },
+    {
+      "id": "eco-vle-home",
+      "label": "Verified Lot Exchange. (n.d.). Know what is in the lot before you buy it.",
+      "href": "https://vle.exchange/",
+      "apa": {
+        "authors": "Verified Lot Exchange",
+        "date": "n.d.",
+        "title": "Know what is in the lot before you buy it",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_live_ui",
+      "notes": "Live browser verified; public active Sites v31 updated 2026-11-07 confirmed by read-only Sites metadata. Six Kasandrinos lots display No TECRID yet. Original reports, supplier declarations, test credentials and certification remain separate. No transaction executed."
+    },
+    {
+      "id": "eco-vle-how",
+      "label": "Verified Lot Exchange. (n.d.). How does this work?.",
+      "href": "https://vle.exchange/how-it-works",
+      "apa": {
+        "authors": "Verified Lot Exchange",
+        "date": "n.d.",
+        "title": "How does this work?",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "operator_public_live_ui",
+      "notes": "Live browser verified. Buyer/supplier desks, private target and shared brief, quote/sample/evaluation/soft-hold pathway described. Production authentication and lab ordering expressly not connected. Contracts/payment off-platform."
+    }
+  ],
+  "claims": [
+    {
+      "id": "eco-common-ownership",
+      "text": "ICS, HMI and HMTc disclose a shared Paleo Certified, Inc. operator; editorial independence must be explained through roles, data boundaries, conflicts and review, not implied separate ownership.",
+      "sourceIds": [
+        "eco-ics-governance",
+        "eco-hmi-about"
+      ],
+      "limitations": "Governance design and disclosure are verified; effectiveness of each institutional control was not independently audited."
+    },
+    {
+      "id": "eco-hmi-boundary",
+      "text": "HMI is a public literature and regulatory reference. Private brand COAs and program findings belong outside its public literature corpus.",
+      "sourceIds": [
+        "eco-hmi-about",
+        "eco-ics-governance"
+      ],
+      "limitations": "A literature finding does not certify a named product or predict the result of its next lot."
+    },
+    {
+      "id": "eco-development-programs",
+      "text": "ICS identifies heavy metals as its established program; PFAS and microplastics certification are in development.",
+      "sourceIds": [
+        "eco-ics-home"
+      ],
+      "limitations": "Established program does not establish an issued certificate or a granted accreditation."
+    },
+    {
+      "id": "eco-accreditation-boundary",
+      "text": "ICS publicly describes ISO/IEC 17065 accreditation as being pursued and its standards/impartiality committee as being constituted.",
+      "sourceIds": [
+        "eco-ics-governance"
+      ],
+      "limitations": "Do not describe either as completed without a later authoritative update."
+    },
+    {
+      "id": "eco-hmtc-category",
+      "text": "HMTc publishes category-specific standards in the product’s stated native basis; a firm cell must be distinguished from an in-development analyte cell.",
+      "sourceIds": [
+        "eco-hmtc-standards"
+      ],
+      "limitations": "Read the current applicable page/version rather than treating all categories as one identical panel or repeating inconsistent summary counts."
+    },
+    {
+      "id": "eco-hmtc-no-overage",
+      "text": "Current live HMTc program rules make Certified the only marked status and route any published claim-analyte exceedance to unmarked Remediation.",
+      "sourceIds": [
+        "eco-hmtc-structure"
+      ],
+      "limitations": "Current browser rendering supersedes an older cached status ladder. Do not reproduce a 150% transitional allowance."
+    },
+    {
+      "id": "eco-hmtc-readiness",
+      "text": "The public readiness offering combines a confidential pre-certification review, exact quantitative results, investigation and a corrective roadmap before the official certification decision.",
+      "sourceIds": [
+        "eco-hmtc-readiness",
+        "eco-hmtc-brands"
+      ],
+      "limitations": "No mark during readiness; service availability described publicly, actual client delivery and reduction outcomes not measured in this audit."
+    },
+    {
+      "id": "eco-hmtc-confidentiality",
+      "text": "Readiness or corrective-action confidentiality does not delay required reporting, withdrawal, recall or lawful disclosure.",
+      "sourceIds": [
+        "eco-hmtc-readiness",
+        "eco-hmtc-corrective"
+      ],
+      "limitations": "Commercial confidentiality is not legal privilege or a determination of the brand’s obligations."
+    },
+    {
+      "id": "eco-hmtc-lookup-pending",
+      "text": "The public HMTc certificate lookup is presently pending, disabled and illustrated with a specimen; it does not demonstrate an issued production certificate.",
+      "sourceIds": [
+        "eco-hmtc-verify"
+      ],
+      "limitations": "Time-specific live UI observation on 2026-11-09; not a census of all private activity."
+    },
+    {
+      "id": "eco-tecrid-meaning",
+      "text": "TECRID is a persistent identifier for a laboratory evidence record with issuer provenance, status and version history.",
+      "sourceIds": [
+        "eco-tecrid-explained"
+      ],
+      "limitations": "Identifier presence alone does not authenticate a PDF; the signed record and its authority must verify."
+    },
+    {
+      "id": "eco-tecrid-crypto",
+      "text": "TECRID documents Ed25519 issuer signatures and SHA-256 record/document fingerprints.",
+      "sourceIds": [
+        "eco-tecrid-api",
+        "eco-tecrid-labs"
+      ],
+      "limitations": "Describe this as signature/fingerprint verification, not blockchain. A valid signature authenticates the signed claim, not sample representativeness."
+    },
+    {
+      "id": "eco-tecrid-not-safety",
+      "text": "TECRID authentication does not establish product safety, compliance, analytical suitability, or a certification decision.",
+      "sourceIds": [
+        "eco-tecrid-explained",
+        "eco-tecrid-recipients"
+      ],
+      "limitations": "Each recipient retains its own technical, legal and purchasing review."
+    },
+    {
+      "id": "eco-tecrid-free",
+      "text": "TECRID’s core is offered free across roles, with optional paid implementation support. Payment cannot purchase issuer authority or preferential record status.",
+      "sourceIds": [
+        "eco-tecrid-join"
+      ],
+      "limitations": "Published commercial offer; no account or paid engagement created. Do not turn a time-specific price into a permanent guarantee."
+    },
+    {
+      "id": "eco-tecrid-issuer-gates",
+      "text": "Production laboratory issuance is described as gated by identity/authority, competence evidence, approved scope, key control and signing conformance.",
+      "sourceIds": [
+        "eco-tecrid-labs",
+        "eco-tecrid-api"
+      ],
+      "limitations": "Account creation or sandbox success is not production issuance approval."
+    },
+    {
+      "id": "eco-tecrid-intake",
+      "text": "A brand can start with private historical-report intake and ask the named laboratory to confirm it; upload alone does not create a laboratory-issued TECRID.",
+      "sourceIds": [
+        "eco-tecrid-brands"
+      ],
+      "limitations": "Laboratory participation or confirmation is not guaranteed."
+    },
+    {
+      "id": "eco-tecrid-permission",
+      "text": "Private evidence requires the controller’s explicit recipient and scope authorization. A buyer’s request or knowledge of the identifier is not publication permission.",
+      "sourceIds": [
+        "eco-tecrid-brands",
+        "eco-tecrid-privacy"
+      ],
+      "limitations": "Access remains subject to valid legal obligations; legally required disclosure is distinct from public release."
+    },
+    {
+      "id": "eco-tecrid-revocation",
+      "text": "Corrections and revocations preserve traceable history; grant withdrawal stops future delivery but cannot erase a downloaded or previously relied-upon record.",
+      "sourceIds": [
+        "eco-tecrid-labs",
+        "eco-tecrid-recipients",
+        "eco-tecrid-privacy"
+      ],
+      "limitations": "Operational notification and recipient handling must still be tested; do not promise recall of external copies."
+    },
+    {
+      "id": "eco-vle-current",
+      "text": "Current public VLE provides browsing of a first supplier and six documented lots, with source reports and evidence/status labels.",
+      "sourceIds": [
+        "eco-vle-home"
+      ],
+      "limitations": "All displayed lots observed had No TECRID yet. Documentation is not authenticated production proof or VLE lot qualification."
+    },
+    {
+      "id": "eco-vle-workflow",
+      "text": "VLE describes private buyer needs, supplier-directed/category sharing, conversations and a quote-to-sample-to-evaluation-to-soft-hold sequence.",
+      "sourceIds": [
+        "eco-vle-how"
+      ],
+      "limitations": "Pages were read without signing in or sending an inquiry. Commercial workflow completion and actual time savings were not measured."
+    },
+    {
+      "id": "eco-vle-no-production-auth",
+      "text": "VLE explicitly says production TECRID authentication and laboratory ordering are not connected yet; linked TECRID test records are sandbox evidence.",
+      "sourceIds": [
+        "eco-vle-home",
+        "eco-vle-how"
+      ],
+      "limitations": "An integration proposal, local receiver code or test fixture must never be described as live production exchange."
+    },
+    {
+      "id": "eco-vle-contract-boundary",
+      "text": "A VLE soft hold is an intention and supplier confirmation, not a purchase contract; contracts and payment occur off-platform.",
+      "sourceIds": [
+        "eco-vle-home",
+        "eco-vle-how"
+      ],
+      "limitations": "No inventory allocation, fulfillment, contract or payment outcome verified."
+    },
+    {
+      "id": "eco-no-automatic-transfer",
+      "text": "A laboratory record, supplier document or finished-product mark does not automatically certify a supplier, an ingredient, a different lot or every product of the brand.",
+      "sourceIds": [
+        "eco-hmtc-brands",
+        "eco-vle-home",
+        "eco-tecrid-explained"
+      ],
+      "limitations": "Match exact product, scope, lot, method, basis, analytes, current status and applicable requirements."
+    }
+  ],
+  "capabilities": [
+    {
+      "service": "ICS",
+      "capability": "Network/governance publication",
+      "status": "observed_public",
+      "evidence": "Public institutional network and role separation pages resolve.",
+      "sourceIds": [
+        "eco-ics-home",
+        "eco-ics-governance"
+      ],
+      "limitations": "Common ownership disclosed; accreditation and committee completion not inferred."
+    },
+    {
+      "service": "HMI",
+      "capability": "Public literature reference",
+      "status": "observed_public",
+      "evidence": "Public About and literature navigation available.",
+      "sourceIds": [
+        "eco-hmi-about"
+      ],
+      "limitations": "Not a private-COA repository or brand certification endorsement; completeness/quality statistics not independently audited."
+    },
+    {
+      "service": "HMTc",
+      "capability": "Current published category standards",
+      "status": "observed_public",
+      "evidence": "Public category/analyte register distinguishes firm cells and in-development cells.",
+      "sourceIds": [
+        "eco-hmtc-standards"
+      ],
+      "limitations": "Use specific current standard; inconsistent global counts/panels across public pages."
+    },
+    {
+      "service": "HMTc",
+      "capability": "Readiness and corrective-action services",
+      "status": "published_offering_not_exercised",
+      "evidence": "Public pathways and deliverables verified; readiness read live.",
+      "sourceIds": [
+        "eco-hmtc-readiness",
+        "eco-hmtc-corrective",
+        "eco-hmtc-brands"
+      ],
+      "limitations": "No actual enrollment, test, correction or certification completed during audit."
+    },
+    {
+      "service": "HMTc",
+      "capability": "Application entry",
+      "status": "observed_entry_not_submitted",
+      "evidence": "Public application page and portal links exist.",
+      "sourceIds": [
+        "eco-hmtc-apply"
+      ],
+      "limitations": "Submission, account, quote and laboratory work not exercised."
+    },
+    {
+      "service": "HMTc",
+      "capability": "Public certificate lookup",
+      "status": "pending_specimen_only",
+      "evidence": "Live input/button disabled; page says first certificate not yet issued.",
+      "sourceIds": [
+        "eco-hmtc-verify"
+      ],
+      "limitations": "Do not call working production verification or count specimen as issued certificate."
+    },
+    {
+      "service": "TECRID",
+      "capability": "Persistent evidence identity and signature/version verification",
+      "status": "published_implemented_not_production_exercised",
+      "evidence": "Public API documentation and local matching implementation describe Ed25519 and SHA-256 verification.",
+      "sourceIds": [
+        "eco-tecrid-api",
+        "eco-tecrid-explained"
+      ],
+      "limitations": "No production issuance or independently controlled laboratory signature tested in this read-only audit."
+    },
+    {
+      "service": "TECRID",
+      "capability": "Laboratory onboarding",
+      "status": "observed_entry_not_enrolled",
+      "evidence": "Role page, setup routes and five production gates described.",
+      "sourceIds": [
+        "eco-tecrid-labs"
+      ],
+      "limitations": "No production authority inferred from free workspace or sandbox."
+    },
+    {
+      "service": "TECRID",
+      "capability": "Private intake and portfolio",
+      "status": "published_implemented_not_exercised",
+      "evidence": "Brand page and API describe intake, laboratory confirmation, SKU/lot organization.",
+      "sourceIds": [
+        "eco-tecrid-brands",
+        "eco-tecrid-api"
+      ],
+      "limitations": "Uploaded PDF is not an issued credential; no private report uploaded or accessed."
+    },
+    {
+      "service": "TECRID",
+      "capability": "Recipient-scoped sharing and frozen receipts",
+      "status": "published_implemented_not_exercised",
+      "evidence": "Recipient/API/privacy pages describe grants and exact-version packages.",
+      "sourceIds": [
+        "eco-tecrid-recipients",
+        "eco-tecrid-api",
+        "eco-tecrid-privacy"
+      ],
+      "limitations": "No live recipient grant or delivery exercised; cannot erase copies already received."
+    },
+    {
+      "service": "TECRID",
+      "capability": "Free core / paid implementation",
+      "status": "observed_public_offer",
+      "evidence": "Join page displays free core and optional implementation support.",
+      "sourceIds": [
+        "eco-tecrid-join"
+      ],
+      "limitations": "No purchase; paid implementation cannot change verification result or approval."
+    },
+    {
+      "service": "VLE",
+      "capability": "Public supplier/lot discovery",
+      "status": "observed_live_public_ui",
+      "evidence": "First supplier, six documented lots and source/evidence labels seen live on v31.",
+      "sourceIds": [
+        "eco-vle-home"
+      ],
+      "limitations": "No TECRID yet on observed production proof walls; source documents do not establish qualification."
+    },
+    {
+      "service": "VLE",
+      "capability": "Buyer/supplier sourcing desks",
+      "status": "published_workflow_not_exercised",
+      "evidence": "Public explanation and links for buyer desk, supplier desk, sign-in and account teams.",
+      "sourceIds": [
+        "eco-vle-how"
+      ],
+      "limitations": "No sign-in, inquiry, quote, sample, hold, contract or payment submitted."
+    },
+    {
+      "service": "VLE",
+      "capability": "Production laboratory ordering / TECRID exchange",
+      "status": "not_connected_publicly_disclosed",
+      "evidence": "Public workflow explicitly says production authentication and ordering not connected.",
+      "sourceIds": [
+        "eco-vle-home",
+        "eco-vle-how"
+      ],
+      "limitations": "Local native receiver docs separately say receiver remains OFF; local tests are not production proof."
+    },
+    {
+      "service": "VLE",
+      "capability": "Contract/payment execution",
+      "status": "off_platform",
+      "evidence": "Public boundaries state contracts/payment off-platform; soft hold not purchase.",
+      "sourceIds": [
+        "eco-vle-home",
+        "eco-vle-how"
+      ],
+      "limitations": "Do not imply checkout, settlement, guaranteed inventory or completed sale."
+    }
+  ],
+  "adoptionLinks": [
+    {
+      "service": "ICS",
+      "audience": "Researchers and institutional readers",
+      "href": "https://contaminantstandards.com/governance",
+      "purpose": "Inspect disclosed governance, conflicts and evidence boundaries."
+    },
+    {
+      "service": "HMI",
+      "audience": "Researchers, journalists and readers",
+      "href": "https://heavymetalindex.com/",
+      "purpose": "Explore the public literature reference; use source-specific evidence rather than brand rankings."
+    },
+    {
+      "service": "HMI",
+      "audience": "Methodology reviewers",
+      "href": "https://heavymetalindex.com/methodology",
+      "purpose": "Inspect curation methods and unfinished quality-assurance statements."
+    },
+    {
+      "service": "HMTc",
+      "audience": "Brand quality and regulatory teams",
+      "href": "https://heavymetalcertified.com/standards",
+      "purpose": "Find the applicable current product standard before commissioning work."
+    },
+    {
+      "service": "HMTc",
+      "audience": "Brands uncertain whether a product conforms",
+      "href": "https://heavymetalcertified.com/program/readiness",
+      "purpose": "Read the nonpublic pre-certification review and improvement pathway."
+    },
+    {
+      "service": "HMTc",
+      "audience": "Brands ready to discuss entry",
+      "href": "https://heavymetalcertified.com/apply",
+      "purpose": "Review application requirements and the contact/portal entry route; no automatic approval."
+    },
+    {
+      "service": "HMTc",
+      "audience": "Retailers and recipients",
+      "href": "https://heavymetalcertified.com/verify",
+      "purpose": "Inspect the published verification format and current pending state; lookup is not yet enabled."
+    },
+    {
+      "service": "TECRID",
+      "audience": "Laboratories",
+      "href": "https://tecrid.com/for-laboratories",
+      "purpose": "Start with the issuer workflow and linked laboratory setup pack; production review remains required."
+    },
+    {
+      "service": "TECRID",
+      "audience": "Brands and ingredient suppliers",
+      "href": "https://tecrid.com/for-brands",
+      "purpose": "Begin a governed report portfolio and private historical intake/confirmation route."
+    },
+    {
+      "service": "TECRID",
+      "audience": "Certifiers, retailers and government programs",
+      "href": "https://tecrid.com/for-certifiers-retailers",
+      "purpose": "Review scoped evidence intake and the free recipient workspace entry."
+    },
+    {
+      "service": "TECRID",
+      "audience": "Technical implementers",
+      "href": "https://tecrid.com/developers",
+      "purpose": "Inspect implemented API contracts and human-controlled production gates."
+    },
+    {
+      "service": "TECRID",
+      "audience": "Organizations choosing a starting role",
+      "href": "https://tecrid.com/join",
+      "purpose": "Choose the free role-specific setup; optional paid implementation is separate."
+    },
+    {
+      "service": "TECRID",
+      "audience": "Evidence controllers and privacy reviewers",
+      "href": "https://tecrid.com/privacy",
+      "purpose": "Check public/private distinctions, grant rights and lawful-disclosure limits."
+    },
+    {
+      "service": "VLE",
+      "audience": "Ingredient buyers",
+      "href": "https://vle.exchange/suppliers",
+      "purpose": "Browse documented supplier lots; original reports and commercial terms have sign-in/access requirements."
+    },
+    {
+      "service": "VLE",
+      "audience": "Brand sourcing teams",
+      "href": "https://vle.exchange/brand",
+      "purpose": "Enter the buyer desk through the published link; sign-in/account permissions apply."
+    },
+    {
+      "service": "VLE",
+      "audience": "Ingredient suppliers",
+      "href": "https://vle.exchange/workspace",
+      "purpose": "Enter the supplier desk through the published link; review and team permissions apply."
+    },
+    {
+      "service": "VLE",
+      "audience": "Laboratories and integration reviewers",
+      "href": "https://vle.exchange/for-laboratories",
+      "purpose": "Read current pending issuer status and disconnected production authentication/ordering."
+    },
+    {
+      "service": "VLE",
+      "audience": "Buyers and suppliers learning the flow",
+      "href": "https://vle.exchange/how-it-works",
+      "purpose": "Review inquiry, quote, sample, evaluation and nonbinding soft-hold sequence."
+    }
+  ],
+  "researchNotes": [
+    "Observation cutoff 2026-11-09. Read-only public browsing, web-source inspection and local source review. No account enrollment, report upload, issuer approval, record issuance, grant, inquiry, notification, purchase or deployment performed.",
+    "Public availability, operator assertions, local code and verified end-to-end production operation are different evidence levels. This pack deliberately does not infer the last from the first three.",
+    "Read-only Sites metadata confirms VLE project appgprj_6ad8ba39b064819196d9fa3c08644d57 active/public, latest version 31, updated 2026-11-07, current live URL https://vle.exchange. Old description field still says owner-private prototype, but current access policy is public. Do not use stale description as current access state.",
+    "Internal implementation context only, never public evidence of production readiness: /Users/kmfp/Documents/ChatGPT/TECRID/scale-onboard-20261106/vle/docs/PROOF-EXCHANGE.md and docs/NATIVE-PROOF-STREAM.md say native receiver remains OFF, synthetic local tests, review/mapping/consent/deployment prerequisites. Do not publish private account data or source-document content.",
+    "Internal source context: /Users/kmfp/Documents/ChatGPT/TECRID/site/README.md, lib/tec.ts, lib/sharing.ts, lib/evidence-routing.ts, app/for-brands/page.tsx, app/for-certifiers-retailers/page.tsx match documented authority, signatures and grant semantics. Code existence is not live functional proof.",
+    "Local VLE proof-exchange documentation explicitly derives from live Sites v27, not old Next.js/Clerk/Postgres GitHub main. Current observed Sites deployment is v31. The older /Users/kmfp/Documents/ChatGPT/VLE.Exchange repository is not authoritative for current behavior.",
+    "Live browser HMTc structure has four current statuses and equal no-overage gates; web cached structure returned superseded A–E/150% prose. Current standard register/nav/global counts are not fully synchronized. Publish only category/version-specific requirements and flag unresolved conflict rather than normalizing it silently.",
+    "Live HMTc verification page is currently disabled pending first issuance. Its specimen certificate and surveillance rows cannot support a real certification claim. Standards publication/readiness offering and production certificate issuance are separate states.",
+    "TECRID public descriptions use Ed25519 signatures, SHA-256 fingerprints and append-only history. No blockchain claim is supported or needed.",
+    "Potential benefits such as fewer verification calls, fewer transcription errors, shorter review time, better sourcing choices and lower operational friction are hypotheses to test in authorized pilots. No quantified benefit, causal legal protection or contamination reduction is established here.",
+    "Reusable figure topic ecosystem-map: public literature context → separately governed product standard; laboratory-signed record → controller grant → buyer/recipient; HMI is outside the private evidence path and no arrow should imply a product safety guarantee.",
+    "Reusable figure topic evidence-chain: physical sample identity/method → laboratory result/signature → versioned TECRID → authorized scoped package/receipt → recipient criteria → documented decision; show correction/status feedback and inability to recall received copies.",
+    "Additional useful figure topics for later design: current vs proposed capability ladder; a buyer lot/evidence/decision three-way match; separate public/controlled/private lanes; four-status HMTc decision with only Certified marked; evidence-package completeness checklist; pilot baseline versus intervention measures.",
+    "CTA validation means the public route or published link was observed on 2026-11-09, not that account creation, delivery or enrollment was completed. Use role explainer routes where an unauthenticated reader needs context. Check prices and production state again before live activation."
+  ]
+}

@@ -5403,3 +5403,17 @@ a:focus-visible {
     align-items: flex-start;
   }
 }
+
+/* Shared special-report tools; article typography stays in the approved system. */
+.report-download { margin-top:28px; }
+.report-download p,.report-contents { font:14px/1.7 Arial,sans-serif; }
+.report-contents { padding:24px; background:#f3f0e8; border-left:4px solid #8e573c; }
+.report-contents a { text-decoration:underline; }
+.report-callout { padding:22px; margin:26px 0; background:#f3f0e8; border-left:4px solid #8e573c; font:17px/1.7 Georgia,serif; }
+.report-callout h3 { margin:0 0 12px; font:600 20px/1.3 Arial,sans-serif; }
+.report-callout p { margin:0; }
+.report-figure { margin:32px 0; }
+.report-figure img { display:block; width:100%; height:auto; }
+.report-figure figcaption { font:14px/1.6 Arial,sans-serif; margin-top:12px; }
+.citation-box small { display:block; overflow-wrap:anywhere; margin-top:12px; font:10px/1.5 monospace; }
+@media print { .report-download { display:none; } .report-figure { break-inside:avoid; } }

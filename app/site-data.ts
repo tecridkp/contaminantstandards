@@ -48,6 +48,12 @@ export type Publication = {
   dateModified: string;
   readingTime: string;
   citations?: string[];
+  author?: "karen" | "ics";
+  audiences?: string[];
+  reportVersion?: string;
+  evidenceCutoff?: string;
+  pdfHref?: string;
+  sourceChecksum?: string;
 };
 
 export const karenProfiles = {
@@ -59,6 +65,13 @@ export const karenProfiles = {
 };
 
 export const publications: Publication[] = [
+  // BEGIN GENERATED REPORTS
+  {slug: "brands-heavy-metals-competitive-proof", identifier: "ICS-ER-2026-003", series: "ICS-ER", number: "003", title: "Heavy Metals and the Brand Evidence Advantage", shortTitle: "Heavy Metals and the Brand Evidence Advantage", description: "A practical guide to sourcing, testing, corrective action and credible claims for U.S. food, ingredient and supplement brands", topic: "Heavy metals special reports", datePublished: "2026-11-09", dateModified: "2026-11-09", readingTime: "29 min read", author: "ics", audiences: ["brands"], reportVersion: "1.0", evidenceCutoff: "2026-11-09", pdfHref: "/reports/brands-heavy-metals-competitive-proof/1.0.pdf", sourceChecksum: "f0056ecf4d3ad7415539041530cc8575e56dd558c1b914c0717833bb810b899e"},
+  {slug: "ingredient-suppliers-evidence-ready", identifier: "ICS-ER-2026-004", series: "ICS-ER", number: "004", title: "From Ingredient Lots to Defensible Evidence", shortTitle: "From Ingredient Lots to Defensible Evidence", description: "A practical contaminant-evidence guide for ingredient suppliers, technical sales teams, and procurement partners", topic: "Heavy metals special reports", datePublished: "2026-11-09", dateModified: "2026-11-09", readingTime: "31 min read", author: "ics", audiences: ["ingredient suppliers"], reportVersion: "1.0", evidenceCutoff: "2026-11-09", pdfHref: "/reports/ingredient-suppliers-evidence-ready/1.0.pdf", sourceChecksum: "c0cf9881c8262b42cc5712501f43042d5c3f083dee11a0a96af33653b3b5beb9"},
+  {slug: "retailers-contaminant-assurance", identifier: "ICS-ER-2026-002", series: "ICS-ER", number: "002", title: "Contaminant Assurance at the Shelf", shortTitle: "Contaminant Assurance at the Shelf", description: "Heavy-metal scrutiny, supplier evidence and a practical control system for food and supplement retailers", topic: "Heavy metals special reports", datePublished: "2026-11-09", dateModified: "2026-11-09", readingTime: "29 min read", author: "ics", audiences: ["retailers"], reportVersion: "1.0", evidenceCutoff: "2026-11-09", pdfHref: "/reports/retailers-contaminant-assurance/1.0.pdf", sourceChecksum: "fafbbaa903f5423d63b11fe6be054eda2f0234c831ad85fba96bc70abc0a2e53"},
+  {slug: "tecrid-verifiable-laboratory-evidence", identifier: "ICS-IA-2026-007", series: "ICS-IA", number: "007", title: "Verifiable laboratory evidence with TECRID", shortTitle: "Verifiable laboratory evidence with TECRID", description: "Authority, scoped disclosure and correction history in an ICS proposed adoption method", topic: "Heavy metals special reports", datePublished: "2026-11-09", dateModified: "2026-11-09", readingTime: "14 min read", author: "ics", audiences: ["laboratories", "retailers", "brands", "ingredient suppliers"], reportVersion: "1.0", evidenceCutoff: "2026-11-09", pdfHref: "/reports/tecrid-verifiable-laboratory-evidence/1.0.pdf", sourceChecksum: "2b1ceae544844c654bab4dc421f3b6b0373dd19b0fe49287647b9fae91f08615"},
+  {slug: "vle-ingredient-sourcing", identifier: "ICS-IA-2026-006", series: "ICS-IA", number: "006", title: "Ingredient sourcing with lot-linked evidence", shortTitle: "Ingredient sourcing with lot-linked evidence", description: "Current VLE availability and an ICS proposed method for a controlled sourcing pilot", topic: "Heavy metals special reports", datePublished: "2026-11-09", dateModified: "2026-11-09", readingTime: "14 min read", author: "ics", audiences: ["brands", "ingredient suppliers"], reportVersion: "1.0", evidenceCutoff: "2026-11-09", pdfHref: "/reports/vle-ingredient-sourcing/1.0.pdf", sourceChecksum: "38711915ac6dadee8ce6bc307413dcc2233a62052c945e10d870d7fa8191f8a0"},
+  // END GENERATED REPORTS
   {
     slug: "why-heavy-metal-evidence-requires-an-independent-public-index",
     identifier: "ICS-IA-2026-001",

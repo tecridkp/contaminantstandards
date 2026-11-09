@@ -1,0 +1,1679 @@
+{
+  "references": [
+    {
+      "id": "reg-fda-lead-2025",
+      "label": "U.S. Food and Drug Administration. (2025, January 6). FDA issues final guidance for industry on action levels for lead in processed food intended for babies and young children.",
+      "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-guidance-industry-action-levels-lead-processed-food-intended-babies-and-young",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2025, January 6",
+        "title": "FDA issues final guidance for industry on action levels for lead in processed food intended for babies and young children",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator announcement",
+      "notes": "Read full announcement, including exclusions and nonbinding status."
+    },
+    {
+      "id": "reg-fda-cadmium-draft-2026",
+      "label": "U.S. Food and Drug Administration. (2026, October). Action levels for cadmium in processed food intended for babies and young children: Draft guidance for industry.",
+      "href": "https://www.fda.gov/media/195793/download",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2026, October",
+        "title": "Action levels for cadmium in processed food intended for babies and young children: Draft guidance for industry",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "draft regulator guidance",
+      "notes": "PDF read; action levels at printed page 12. Draft, not for implementation."
+    },
+    {
+      "id": "reg-fda-ctz-2026",
+      "label": "U.S. Food and Drug Administration. (2026, October 22). FDA advances Closer to Zero initiative to safeguard food for children.",
+      "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-advances-closer-zero-initiative-safeguard-food-children",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2026, October 22",
+        "title": "FDA advances Closer to Zero initiative to safeguard food for children",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator announcement",
+      "notes": ""
+    },
+    {
+      "id": "reg-fda-arsenic-rice-2020",
+      "label": "U.S. Food and Drug Administration. (2020, August 5). FDA issues final guidance for industry on action level for inorganic arsenic in infant rice cereals.",
+      "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-guidance-industry-action-level-inorganic-arsenic-infant-rice-cereals",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2020, August 5",
+        "title": "FDA issues final guidance for industry on action level for inorganic arsenic in infant rice cereals",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator announcement",
+      "notes": ""
+    },
+    {
+      "id": "reg-fda-arsenic-juice-2023",
+      "label": "U.S. Food and Drug Administration. (2023, June 1). FDA issues final guidance to industry on action level for inorganic arsenic in apple juice.",
+      "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-guidance-industry-action-level-inorganic-arsenic-apple-juice",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2023, June 1",
+        "title": "FDA issues final guidance to industry on action level for inorganic arsenic in apple juice",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator announcement",
+      "notes": ""
+    },
+    {
+      "id": "reg-fda-mercury-cpg",
+      "label": "U.S. Food and Drug Administration. (2007, February 16). CPG Sec. 540.600: Fish, shellfish, crustaceans and other aquatic animals—Fresh, frozen or processed—Methyl mercury.",
+      "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-540600-fish-shellfish-crustaceans-and-other-aquatic-animals-fresh-frozen-or-processed-methyl",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2007, February 16",
+        "title": "CPG Sec. 540.600: Fish, shellfish, crustaceans and other aquatic animals—Fresh, frozen or processed—Methyl mercury",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "final compliance policy guide",
+      "notes": "Current FDA page read. Original issue 1984-11-06; update date explicitly shown."
+    },
+    {
+      "id": "reg-fda-supplement-cgmp",
+      "label": "U.S. Food and Drug Administration. (2010, December). Small entity compliance guide: Current good manufacturing practice in manufacturing, packaging, labeling, or holding operations for dietary supplements.",
+      "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-current-good-manufacturing-practice-manufacturing-packaging-labeling",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2010, December",
+        "title": "Small entity compliance guide: Current good manufacturing practice in manufacturing, packaging, labeling, or holding operations for dietary supplements",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator guidance",
+      "notes": "Read specifications and verification sections, including 21 CFR 111.70 and 111.75."
+    },
+    {
+      "id": "reg-us-bottled-water-cfr-2025",
+      "label": "Office of the Federal Register. (2025, April 1). 21 C.F.R. § 165.110: Bottled water.",
+      "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/pdf/CFR-2025-title21-vol2-sec165-110.pdf",
+      "apa": {
+        "authors": "Office of the Federal Register",
+        "date": "2025, April 1",
+        "title": "21 C.F.R. § 165.110: Bottled water",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "codified regulation",
+      "notes": "Official 2025 annual edition read, pp. 707–708. Live eCFR and 2026 annual edition were not accessible; these entries identify the verified edition and require an amendment check for legal use."
+    },
+    {
+      "id": "reg-ca-ab899-faq",
+      "label": "California Department of Public Health. (n.d.). Assembly Bill (AB) 899: Food safety—Baby food: Frequently asked questions.",
+      "href": "https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/AB899FAQ.aspx",
+      "apa": {
+        "authors": "California Department of Public Health",
+        "date": "n.d.",
+        "title": "Assembly Bill (AB) 899: Food safety—Baby food: Frequently asked questions",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator implementation guidance",
+      "notes": "Full primary-page text was returned by search extraction; direct-open attempts returned 502. Legislative site returned 403. Use CDPH text, not a claim of direct statutory-text inspection."
+    },
+    {
+      "id": "reg-oehha-soluble-nickel",
+      "label": "Office of Environmental Health Hazard Assessment. (2019, May 2). Proposition 65 definition of nickel (soluble compounds).",
+      "href": "https://oehha.ca.gov/proposition-65/crnr/proposition-65-definition-nickel-soluble-compounds",
+      "apa": {
+        "authors": "Office of Environmental Health Hazard Assessment",
+        "date": "2019, May 2",
+        "title": "Proposition 65 definition of nickel (soluble compounds)",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator notice",
+      "notes": ""
+    },
+    {
+      "id": "reg-oehha-safe-harbors",
+      "label": "Office of Environmental Health Hazard Assessment. (n.d.). Proposition 65 no significant risk levels (NSRLs) and maximum allowable dose levels (MADLs).",
+      "href": "https://oehha.ca.gov/proposition-65/general-info/proposition-65-no-significant-risk-levels-nsrls-and-maximum-allowable-dose-levels-madls",
+      "apa": {
+        "authors": "Office of Environmental Health Hazard Assessment",
+        "date": "n.d.",
+        "title": "Proposition 65 no significant risk levels (NSRLs) and maximum allowable dose levels (MADLs)",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator benchmark table",
+      "notes": ""
+    },
+    {
+      "id": "reg-eu-2023-915",
+      "label": "European Commission. (2023, April 25). Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food and repealing Regulation (EC) No 1881/2006.",
+      "href": "https://eur-lex.europa.eu/eli/reg/2023/915/oj/eng/pdf",
+      "apa": {
+        "authors": "European Commission",
+        "date": "2023, April 25",
+        "title": "Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food and repealing Regulation (EC) No 1881/2006",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "legislation",
+      "notes": "Official Journal PDF read. This is the original act; subsequent amendments must be consulted. Original adoption date does not mean each inherited maximum level was first created in 2023."
+    },
+    {
+      "id": "reg-eu-2024-1987",
+      "label": "European Commission. (2024, July 30). Commission Regulation (EU) 2024/1987 amending Regulation (EU) 2023/915 as regards maximum levels of nickel in certain foodstuffs.",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?qid=1787104334037&uri=OJ%3AL_202401987",
+      "apa": {
+        "authors": "European Commission",
+        "date": "2024, July 30",
+        "title": "Commission Regulation (EU) 2024/1987 amending Regulation (EU) 2023/915 as regards maximum levels of nickel in certain foodstuffs",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "legislation",
+      "notes": "All seven pages read. Official Journal publication 2024-07-31; Article 2 and Annex specify application dates."
+    },
+    {
+      "id": "reg-eu-consolidated-2026",
+      "label": "European Commission. (2026, August 19). Consolidated text: Commission Regulation (EU) 2023/915.",
+      "href": "https://eur-lex.europa.eu/eli/reg/2023/915/eng",
+      "apa": {
+        "authors": "European Commission",
+        "date": "2026, August 19",
+        "title": "Consolidated text: Commission Regulation (EU) 2023/915",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "consolidated legislation",
+      "notes": "Indexed primary text read, including current-version label, general rules, cadmium/chocolate rows and mercury rows. Direct opens encountered a JavaScript challenge. Consolidation is a documentation tool; authentic acts control."
+    },
+    {
+      "id": "reg-canada-list-2026",
+      "label": "Health Canada. (2026, July 24). List of contaminants and other adulterating substances in foods.",
+      "href": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/contaminants-adulterating-substances-foods.html",
+      "apa": {
+        "authors": "Health Canada",
+        "date": "2026, July 24",
+        "title": "List of contaminants and other adulterating substances in foods",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "incorporated regulatory list",
+      "notes": "Read Part 2 and footnotes. Supersedes 2024-12-18 version; date is list publication, not the initial adoption of every entry."
+    },
+    {
+      "id": "reg-canada-ml-2026",
+      "label": "Health Canada. (2026, July 24). Health Canada's maximum levels for chemical contaminants in foods.",
+      "href": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/maximum-levels-chemical-contaminants-foods.html",
+      "apa": {
+        "authors": "Health Canada",
+        "date": "2026, July 24",
+        "title": "Health Canada's maximum levels for chemical contaminants in foods",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator maximum-level list",
+      "notes": "Both Canadian lists are CFIA-enforceable; this list has historically been maintained outside the Food and Drug Regulations."
+    },
+    {
+      "id": "reg-uk-fsa-framework",
+      "label": "Food Standards Agency. (2018, January 30). Chemical contaminants.",
+      "href": "https://www.gov.uk/government/publications/chemical-contaminants/chemical-contaminants",
+      "apa": {
+        "authors": "Food Standards Agency",
+        "date": "2018, January 30",
+        "title": "Chemical contaminants",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator guidance",
+      "notes": "Current text read. Distinguishes England/Wales assimilated 1881/2006 from Northern Ireland EU 2023/915."
+    },
+    {
+      "id": "reg-scotland-pbpp-2026",
+      "label": "Fera Science Ltd. (2026, May 25). Chemical contaminants in plant based protein survey: Section 2.",
+      "href": "https://www.foodstandards.gov.scot/science-and-evidence/chemical-contaminants-in-plant-based-protein-survey/section-2",
+      "apa": {
+        "authors": "Fera Science Ltd",
+        "date": "2026, May 25",
+        "title": "Chemical contaminants in plant based protein survey: Section 2",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator research report",
+      "notes": "Publisher: Food Standards Scotland. Table 2 explicitly compares GB and EU/NI. Commodity scope matters: no specific MLs for mycotoxins/plant alkaloids in plant-based protein powders."
+    },
+    {
+      "id": "reg-fda-pfas",
+      "label": "U.S. Food and Drug Administration. (n.d.). Per- and polyfluoroalkyl substances (PFAS).",
+      "href": "https://www.fda.gov/food/environmental-contaminants-food/and-polyfluoroalkyl-substances-pfas",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "n.d.",
+        "title": "Per- and polyfluoroalkyl substances (PFAS)",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator topic page",
+      "notes": "Read future risk management, 2026 bottled-water discussion, and food-contact action history."
+    },
+    {
+      "id": "reg-fda-microplastics",
+      "label": "U.S. Food and Drug Administration. (n.d.). Microplastics and nanoplastics in foods.",
+      "href": "https://www.fda.gov/food/environmental-contaminants-food/microplastics-and-nanoplastics-foods",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "n.d.",
+        "title": "Microplastics and nanoplastics in foods",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator scientific and regulatory overview",
+      "notes": ""
+    },
+    {
+      "id": "reg-efsa-microplastics-2026",
+      "label": "European Food Safety Authority. (2026, October 21). Microplastics and nanoplastics in food.",
+      "href": "https://www.efsa.europa.eu/en/topics/microplastics-and-nanoplastics-food",
+      "apa": {
+        "authors": "European Food Safety Authority",
+        "date": "2026, October 21",
+        "title": "Microplastics and nanoplastics in food",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator scientific overview",
+      "notes": "Date is explicitly the last reviewed date; EFSA assesses risk but does not set legal limits."
+    },
+    {
+      "id": "reg-fda-aflatoxin-2021",
+      "label": "U.S. Food and Drug Administration. (2021, June 1). Compliance Policy Guide: Section 555.400—Aflatoxins in human food.",
+      "href": "https://www.fda.gov/media/149666/download",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2021, June 1",
+        "title": "Compliance Policy Guide: Section 555.400—Aflatoxins in human food",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "final compliance policy guide",
+      "notes": ""
+    },
+    {
+      "id": "reg-fda-don-2010",
+      "label": "U.S. Food and Drug Administration. (2010, July). Guidance for industry and FDA: Advisory levels for deoxynivalenol (DON) in finished wheat products for human consumption and grains and grain by-products used for animal feed.",
+      "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-and-fda-advisory-levels-deoxynivalenol-don-finished-wheat-products-human",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2010, July",
+        "title": "Guidance for industry and FDA: Advisory levels for deoxynivalenol (DON) in finished wheat products for human consumption and grains and grain by-products used for animal feed",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "final regulator guidance",
+      "notes": ""
+    },
+    {
+      "id": "reg-canada-nhp-2015",
+      "label": "Health Canada. (2015, May 1). Quality of natural health products guide (Version 3.1).",
+      "href": "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/dhp-mps/alt_formats/pdf/prodnatur/legislation/docs/eq-paq-eng.pdf",
+      "apa": {
+        "authors": "Health Canada",
+        "date": "2015, May 1",
+        "title": "Quality of natural health products guide (Version 3.1)",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulator guidance",
+      "notes": "Read Table 1, printed pp. 16–17, and guidance foreword. Guidance permits scientifically justified alternatives and has no force of law."
+    },
+    {
+      "id": "reg-canada-nhp-draft-2026",
+      "label": "Health Canada. (2026, July 17). Draft for consultation: Quality of natural health products guide: Quality and controls: Purity, stability.",
+      "href": "https://www.canada.ca/en/health-canada/services/drugs-health-products/public-involvement-consultations/natural-health-products/draft-consultation-quality-natural-health-products-guide/purity-stability.html",
+      "apa": {
+        "authors": "Health Canada",
+        "date": "2026, July 17",
+        "title": "Draft for consultation: Quality of natural health products guide: Quality and controls: Purity, stability",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "draft regulator guidance",
+      "notes": "Read Table 5. Date shown in page details. Explicitly marked draft for consultation on checked date. Do not present proposed values as already replacing v3.1."
+    }
+  ],
+  "claims": [
+    {
+      "id": "reg-claim-fda-lead-scope",
+      "text": "FDA final lead guidance covers packaged processed foods represented for children under two. Infant formula, beverages, and snacks such as puffs and teething biscuits are excluded.",
+      "sourceIds": [
+        "reg-fda-lead-2025"
+      ],
+      "limitations": "Nonbinding action levels inform case-specific adulteration/enforcement decisions; they are not universal food limits or a guarantee of safety."
+    },
+    {
+      "id": "reg-claim-fda-cadmium-draft",
+      "text": "FDA released draft baby-food cadmium action levels on October 22, 2026. The draft is not for implementation; its comment date is December 22, 2026.",
+      "sourceIds": [
+        "reg-fda-ctz-2026",
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "limitations": "As of the cutoff, label these proposed levels, never final legal limits."
+    },
+    {
+      "id": "reg-claim-ab899",
+      "text": "California AB 899 requires monthly testing for arsenic, cadmium, lead, and mercury from January 1, 2024, with website disclosure from January 1, 2025. It establishes testing and transparency duties rather than numerical metal limits.",
+      "sourceIds": [
+        "reg-ca-ab899-faq"
+      ],
+      "limitations": "Infant formula is excluded; CDPH says supplements represented for children under two are covered. QR-label duties depend on an applicable final FDA action level, regulatory limit, or tolerance."
+    },
+    {
+      "id": "reg-claim-prop65",
+      "text": "Proposition 65 safe harbors are exposure-based warning exemptions. OEHHA lists oral lead MADL 0.5 µg/day, lead NSRL 15 µg/day, oral cadmium MADL 4.1 µg/day, and inorganic-arsenic NSRL 10 µg/day except inhalation.",
+      "sourceIds": [
+        "reg-oehha-safe-harbors"
+      ],
+      "limitations": "These are not federal concentration limits or product approvals. Apply the relevant exposure route and warning framework; settlements may differ."
+    },
+    {
+      "id": "reg-claim-nickel-species",
+      "text": "OEHHA listed nickel (soluble compounds) for developmental and male reproductive toxicity effective October 26, 2018. Its definition uses water solubility greater than 0.1 mol/L at 20 °C.",
+      "sourceIds": [
+        "reg-oehha-soluble-nickel"
+      ],
+      "limitations": "This listing cannot be generalized to all total-nickel measurements. Other nickel species have separate listing histories."
+    },
+    {
+      "id": "reg-claim-eu-general",
+      "text": "EU Annex I maximum levels govern the listed commodities and, unless specified, food as marketed and its edible portion; food exceeding an applicable level cannot be placed on the market or used as an ingredient.",
+      "sourceIds": [
+        "reg-eu-consolidated-2026"
+      ],
+      "limitations": "Dried, diluted, processed, and compound foods require Article 3 factors. Classification and annex remarks must be checked before comparison."
+    },
+    {
+      "id": "reg-claim-nickel-eu-dates",
+      "text": "EU Regulation 2024/1987 applies most nickel limits from July 1, 2025; cereal entries 3.6.11.1–3.6.11.5 apply from July 1, 2026. Previously lawfully marketed food may remain until minimum durability or use-by date.",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "limitations": "These EU dates do not establish corresponding rules in Great Britain or the United States."
+    },
+    {
+      "id": "reg-claim-canada-framework",
+      "text": "Canadian maximum levels are commodity-specific; both Health Canada lists are CFIA-enforceable. Absence of an ML does not exempt a food from the general prohibition on harmful or adulterated food.",
+      "sourceIds": [
+        "reg-canada-ml-2026",
+        "reg-canada-list-2026"
+      ],
+      "limitations": "Do not substitute a fish, beverage, or infant-food limit for all products."
+    },
+    {
+      "id": "reg-claim-uk-split",
+      "text": "England and Wales use assimilated Regulation 1881/2006 for specific contaminants limits; Northern Ireland uses EU Regulation 2023/915. Food Standards Scotland identifies the same GB versus EU/NI split.",
+      "sourceIds": [
+        "reg-uk-fsa-framework",
+        "reg-scotland-pbpp-2026"
+      ],
+      "limitations": "Avoid treating the United Kingdom as one undifferentiated contaminants regime."
+    },
+    {
+      "id": "reg-claim-us-supplement-specs",
+      "text": "FDA dietary-supplement CGMP requires manufacturers to establish component and product specifications, including limits on contamination that may adulterate the supplement, and to verify relevant specifications.",
+      "sourceIds": [
+        "reg-fda-supplement-cgmp"
+      ],
+      "limitations": "This requirement does not itself provide one numerical heavy-metals table for every supplement. Product category, analyte species, dose, and other applicable rules still matter."
+    },
+    {
+      "id": "reg-claim-pfas-us",
+      "text": "FDA assesses environmental PFAS contamination in food using available toxicological reference values. Its current page describes bottled-water PFAS limits as under development and notes review of EPA’s May 2026 proposal.",
+      "sourceIds": [
+        "reg-fda-pfas"
+      ],
+      "limitations": "EPA tap-water standards must not be relabeled as current FDA food or bottled-water limits."
+    },
+    {
+      "id": "reg-claim-pfas-foodcontact",
+      "text": "FDA announced the end of U.S. sales of PFAS grease-proofing agents for paper/paperboard food packaging in February 2024 and determined 35 related food-contact notifications no longer effective in January 2025 because those uses were abandoned.",
+      "sourceIds": [
+        "reg-fda-pfas"
+      ],
+      "limitations": "This is a specified food-contact-use action, not a finding that every PFAS or every food-contact use is banned."
+    },
+    {
+      "id": "reg-claim-pfas-eu",
+      "text": "EU Regulation 2023/915 contains commodity-specific maximum levels for PFOS, PFOA, PFNA, PFHxS, and their sum in specified animal foods, fishery products, and eggs.",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "limitations": "This is not a single limit for total PFAS in every food; sums use specified analytes and lower-bound handling."
+    },
+    {
+      "id": "reg-claim-microplastics-fda",
+      "text": "FDA says current evidence does not demonstrate that microplastics or nanoplastics detected in foods pose a human-health risk, and identifies major method and data gaps.",
+      "sourceIds": [
+        "reg-fda-microplastics"
+      ],
+      "limitations": "This is an assessment of evidence, not proof of absence of harm. Presence alone does not establish a regulatory violation."
+    },
+    {
+      "id": "reg-claim-microplastics-efsa",
+      "text": "EFSA’s October 2026 overview says a full food microplastics/nanoplastics risk assessment is not yet complete; scientific advice requested by the European Parliament is scheduled for completion by the end of 2027.",
+      "sourceIds": [
+        "reg-efsa-microplastics-2026"
+      ],
+      "limitations": "A scheduled assessment is not an adopted food maximum level. Do not invent harmonized pass/fail thresholds."
+    },
+    {
+      "id": "reg-claim-mycotoxins-maturity",
+      "text": "Mycotoxins already have established commodity-specific compliance/advisory frameworks: FDA’s total-aflatoxin policy and finished-wheat DON advisory level are examples. They should not be grouped with microplastics as equally unregulated.",
+      "sourceIds": [
+        "reg-fda-aflatoxin-2021",
+        "reg-fda-don-2010"
+      ],
+      "limitations": "Coverage is analyte- and commodity-specific, not universal; the general FDA aflatoxin CPG has separate companion policies for several nuts."
+    },
+    {
+      "id": "reg-claim-gb-mycotoxin-divergence",
+      "text": "Food Standards Scotland’s May 2026 comparison reports GB infant-food DON at 200 µg/kg versus EU/NI 150 µg/kg, and no GB T-2/HT-2 limits versus EU commodity-specific limits.",
+      "sourceIds": [
+        "reg-scotland-pbpp-2026"
+      ],
+      "limitations": "The report also says there are no specific mycotoxin or plant-alkaloid MLs for plant-based protein powders; ingredient/general food-safety assessment remains relevant."
+    },
+    {
+      "id": "reg-claim-canada-nhp-dose",
+      "text": "Health Canada’s v3.1 NHP guide expresses elemental-impurity acceptance limits per daily intake, including lead below 10 µg/day and cadmium below 6 µg/day for adults.",
+      "sourceIds": [
+        "reg-canada-nhp-2015"
+      ],
+      "limitations": "Guidance, not a universal food concentration law; body-weight limits and population-specific calculations also appear in Table 1."
+    },
+    {
+      "id": "reg-claim-canada-nhp-draft",
+      "text": "The NHP quality consultation draft proposes adult daily lead and cadmium exposures below 5 µg/day each and total mercury below 15 µg/day.",
+      "sourceIds": [
+        "reg-canada-nhp-draft-2026"
+      ],
+      "limitations": "Explicitly draft at cutoff. Do not substitute proposed values for the existing guide without a finalization check."
+    }
+  ],
+  "regulations": [
+    {
+      "id": "reg-us-baby-lead-10",
+      "jurisdiction": "United States",
+      "analyte": "Lead",
+      "category": "Baby-food fruits, non-root vegetables, mixtures, yogurts/custards/puddings, meats",
+      "status": "final",
+      "benchmarkType": "action-level",
+      "value": 10,
+      "unit": "µg/kg",
+      "adopted": "2025-01-06",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-lead-2025"
+      ],
+      "notes": "Under-two scope and exclusions apply."
+    },
+    {
+      "id": "reg-us-baby-lead-root",
+      "jurisdiction": "United States",
+      "analyte": "Lead",
+      "category": "Single-ingredient root-vegetable baby food",
+      "status": "final",
+      "benchmarkType": "action-level",
+      "value": 20,
+      "unit": "µg/kg",
+      "adopted": "2025-01-06",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-lead-2025"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-us-baby-lead-cereal",
+      "jurisdiction": "United States",
+      "analyte": "Lead",
+      "category": "Dry infant cereals",
+      "status": "final",
+      "benchmarkType": "action-level",
+      "value": 20,
+      "unit": "µg/kg",
+      "adopted": "2025-01-06",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-lead-2025"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-us-rice-ias",
+      "jurisdiction": "United States",
+      "analyte": "Inorganic arsenic",
+      "category": "Infant rice cereals",
+      "status": "final",
+      "benchmarkType": "action-level",
+      "value": 100,
+      "unit": "µg/kg",
+      "adopted": "2020-08-05",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-arsenic-rice-2020"
+      ],
+      "notes": "Species-specific; not total arsenic or all rice."
+    },
+    {
+      "id": "reg-us-juice-ias",
+      "jurisdiction": "United States",
+      "analyte": "Inorganic arsenic",
+      "category": "Apple juice",
+      "status": "final",
+      "benchmarkType": "action-level",
+      "value": 10,
+      "unit": "ppb",
+      "adopted": "2023-06-01",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-arsenic-juice-2023"
+      ],
+      "notes": "Nonbinding; enforcement considers additional factors."
+    },
+    {
+      "id": "reg-us-seafood-mehg",
+      "jurisdiction": "United States",
+      "analyte": "Methylmercury expressed as mercury",
+      "category": "Aquatic animals, edible portion",
+      "status": "final",
+      "benchmarkType": "enforcement-guidance",
+      "value": 1,
+      "unit": "mg/kg",
+      "adopted": "2007-02-16",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-mercury-cpg"
+      ],
+      "notes": "Policy criterion is in excess of 1 ppm, composite analysis."
+    },
+    {
+      "id": "reg-us-bottled-as",
+      "jurisdiction": "United States",
+      "analyte": "Arsenic",
+      "category": "Bottled water",
+      "status": "codified-2025",
+      "benchmarkType": "standard-of-quality",
+      "value": 0.01,
+      "unit": "mg/L",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "notes": "Verified 2025 CFR edition; amendment check required."
+    },
+    {
+      "id": "reg-us-bottled-sb",
+      "jurisdiction": "United States",
+      "analyte": "Antimony",
+      "category": "Bottled water",
+      "status": "codified-2025",
+      "benchmarkType": "standard-of-quality",
+      "value": 0.006,
+      "unit": "mg/L",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "notes": "Verified 2025 CFR edition; amendment check required."
+    },
+    {
+      "id": "reg-us-bottled-cd",
+      "jurisdiction": "United States",
+      "analyte": "Cadmium",
+      "category": "Bottled water",
+      "status": "codified-2025",
+      "benchmarkType": "standard-of-quality",
+      "value": 0.005,
+      "unit": "mg/L",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "notes": "Verified 2025 CFR edition; amendment check required."
+    },
+    {
+      "id": "reg-us-bottled-pb",
+      "jurisdiction": "United States",
+      "analyte": "Lead",
+      "category": "Bottled water",
+      "status": "codified-2025",
+      "benchmarkType": "standard-of-quality",
+      "value": 0.005,
+      "unit": "mg/L",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "notes": "Verified 2025 CFR edition; amendment check required."
+    },
+    {
+      "id": "reg-us-bottled-hg",
+      "jurisdiction": "United States",
+      "analyte": "Mercury",
+      "category": "Bottled water",
+      "status": "codified-2025",
+      "benchmarkType": "standard-of-quality",
+      "value": 0.002,
+      "unit": "mg/L",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "notes": "Verified 2025 CFR edition; amendment check required."
+    },
+    {
+      "id": "reg-us-bottled-ni",
+      "jurisdiction": "United States",
+      "analyte": "Nickel",
+      "category": "Bottled water",
+      "status": "codified-2025",
+      "benchmarkType": "standard-of-quality",
+      "value": 0.1,
+      "unit": "mg/L",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "notes": "Verified 2025 CFR edition; amendment check required."
+    },
+    {
+      "id": "reg-us-bottled-al",
+      "jurisdiction": "United States",
+      "analyte": "Aluminum",
+      "category": "Bottled water",
+      "status": "codified-2025",
+      "benchmarkType": "standard-of-quality",
+      "value": 0.2,
+      "unit": "mg/L",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "notes": "Verified 2025 CFR edition; amendment check required. Secondary-standard table."
+    },
+    {
+      "id": "reg-us-draft-baby-cadmium-fv",
+      "jurisdiction": "United States",
+      "analyte": "Cadmium",
+      "category": "Fruits, vegetables excluding single-ingredient carrots, and mixtures",
+      "status": "draft",
+      "benchmarkType": "proposed-action-level",
+      "value": 10,
+      "unit": "µg/kg",
+      "adopted": "2026-10-22",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "notes": "Baby-food scope; not for implementation."
+    },
+    {
+      "id": "reg-us-draft-baby-cadmium-carrot",
+      "jurisdiction": "United States",
+      "analyte": "Cadmium",
+      "category": "Single-ingredient carrots",
+      "status": "draft",
+      "benchmarkType": "proposed-action-level",
+      "value": 25,
+      "unit": "µg/kg",
+      "adopted": "2026-10-22",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "notes": "Baby-food scope; not for implementation."
+    },
+    {
+      "id": "reg-us-draft-baby-cadmium-cereal",
+      "jurisdiction": "United States",
+      "analyte": "Cadmium",
+      "category": "Dry infant cereals",
+      "status": "draft",
+      "benchmarkType": "proposed-action-level",
+      "value": 45,
+      "unit": "µg/kg",
+      "adopted": "2026-10-22",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "notes": "Baby-food scope; not for implementation."
+    },
+    {
+      "id": "reg-us-draft-baby-cadmium-yogurt",
+      "jurisdiction": "United States",
+      "analyte": "Cadmium",
+      "category": "Yogurts, puddings, custards",
+      "status": "draft",
+      "benchmarkType": "proposed-action-level",
+      "value": 20,
+      "unit": "µg/kg",
+      "adopted": "2026-10-22",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "notes": "Baby-food scope; not for implementation."
+    },
+    {
+      "id": "reg-us-draft-baby-cadmium-meat",
+      "jurisdiction": "United States",
+      "analyte": "Cadmium",
+      "category": "Single-ingredient meats",
+      "status": "draft",
+      "benchmarkType": "proposed-action-level",
+      "value": 25,
+      "unit": "µg/kg",
+      "adopted": "2026-10-22",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "notes": "Baby-food scope; not for implementation."
+    },
+    {
+      "id": "reg-us-supplement-specifications",
+      "jurisdiction": "United States",
+      "analyte": "Relevant contaminants",
+      "category": "Dietary supplements",
+      "status": "in-force",
+      "benchmarkType": "manufacturer-specifications",
+      "value": null,
+      "unit": null,
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-supplement-cgmp"
+      ],
+      "notes": "21 CFR 111.70; no common numeric value asserted."
+    },
+    {
+      "id": "reg-us-aflatoxin",
+      "jurisdiction": "United States",
+      "analyte": "Total aflatoxins B1+B2+G1+G2",
+      "category": "Human food; general CPG scope",
+      "status": "final",
+      "benchmarkType": "enforcement-guidance",
+      "value": 20,
+      "unit": "µg/kg",
+      "adopted": "2021-06-01",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-aflatoxin-2021"
+      ],
+      "notes": "Greater-than criterion; original/check analyses and identity confirmation. Separate nut policies."
+    },
+    {
+      "id": "reg-us-don",
+      "jurisdiction": "United States",
+      "analyte": "Deoxynivalenol",
+      "category": "Finished wheat flour, bran, germ",
+      "status": "final",
+      "benchmarkType": "advisory-level",
+      "value": 1,
+      "unit": "mg/kg",
+      "adopted": "2010-07",
+      "effective": null,
+      "sourceIds": [
+        "reg-fda-don-2010"
+      ],
+      "notes": "Not a raw-wheat-for-milling advisory level."
+    },
+    {
+      "id": "reg-ca-ab899-testing",
+      "jurisdiction": "United States—California",
+      "analyte": "Arsenic, cadmium, lead, mercury",
+      "category": "Baby food including covered supplements",
+      "status": "in-force",
+      "benchmarkType": "testing-duty",
+      "value": "at least monthly",
+      "unit": "frequency",
+      "adopted": null,
+      "effective": "2024-01-01",
+      "sourceIds": [
+        "reg-ca-ab899-faq"
+      ],
+      "notes": "Representative final-product sample; no numerical metal limit established."
+    },
+    {
+      "id": "reg-ca-ab899-disclosure",
+      "jurisdiction": "United States—California",
+      "analyte": "Arsenic, cadmium, lead, mercury",
+      "category": "Baby food",
+      "status": "in-force",
+      "benchmarkType": "disclosure-duty",
+      "value": null,
+      "unit": null,
+      "adopted": null,
+      "effective": "2025-01-01",
+      "sourceIds": [
+        "reg-ca-ab899-faq"
+      ],
+      "notes": "Website results and identification; conditional QR-label requirements."
+    },
+    {
+      "id": "reg-ca-p65-lead-madl",
+      "jurisdiction": "United States—California",
+      "analyte": "Lead",
+      "category": "Relevant oral exposure",
+      "status": "in-force",
+      "benchmarkType": "warning-safe-harbor-MADL",
+      "value": 0.5,
+      "unit": "µg/day",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-oehha-safe-harbors"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-ca-p65-cadmium-madl",
+      "jurisdiction": "United States—California",
+      "analyte": "Cadmium",
+      "category": "Oral exposure",
+      "status": "in-force",
+      "benchmarkType": "warning-safe-harbor-MADL",
+      "value": 4.1,
+      "unit": "µg/day",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-oehha-safe-harbors"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-ca-p65-arsenic-nsrl",
+      "jurisdiction": "United States—California",
+      "analyte": "Inorganic arsenic compounds",
+      "category": "Exposure except inhalation",
+      "status": "in-force",
+      "benchmarkType": "warning-safe-harbor-NSRL",
+      "value": 10,
+      "unit": "µg/day",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-oehha-safe-harbors"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-ca-p65-nickel",
+      "jurisdiction": "United States—California",
+      "analyte": "Nickel (soluble compounds)",
+      "category": "Covered exposures",
+      "status": "listed",
+      "benchmarkType": "reproductive-toxicity-listing",
+      "value": null,
+      "unit": null,
+      "adopted": null,
+      "effective": "2018-10-26",
+      "sourceIds": [
+        "reg-oehha-soluble-nickel"
+      ],
+      "notes": "Solubility >0.1 mol/L at 20 °C; not all nickel."
+    },
+    {
+      "id": "reg-eu-supp-pb",
+      "jurisdiction": "European Union",
+      "analyte": "Lead",
+      "category": "Food supplements",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 3.0,
+      "unit": "mg/kg",
+      "adopted": "2023-04-25",
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-eu-supp-cd",
+      "jurisdiction": "European Union",
+      "analyte": "Cadmium",
+      "category": "Food supplements, general",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 1.0,
+      "unit": "mg/kg",
+      "adopted": "2023-04-25",
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "notes": "Except qualifying ≥80% seaweed/derived-seaweed/dried-bivalve supplements."
+    },
+    {
+      "id": "reg-eu-supp-cd-seaweed",
+      "jurisdiction": "European Union",
+      "analyte": "Cadmium",
+      "category": "Qualifying ≥80% seaweed/bivalve supplements",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 3.0,
+      "unit": "mg/kg",
+      "adopted": "2023-04-25",
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-eu-supp-hg",
+      "jurisdiction": "European Union",
+      "analyte": "Mercury",
+      "category": "Food supplements",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.1,
+      "unit": "mg/kg",
+      "adopted": "2023-04-25",
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-eu-baby-cd",
+      "jurisdiction": "European Union",
+      "analyte": "Cadmium",
+      "category": "Baby food; processed infant cereals",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.04,
+      "unit": "mg/kg",
+      "adopted": "2023-04-25",
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "notes": "As marketed."
+    },
+    {
+      "id": "reg-eu-baby-ias",
+      "jurisdiction": "European Union",
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "category": "Baby food",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.02,
+      "unit": "mg/kg",
+      "adopted": "2023-04-25",
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "notes": "As marketed."
+    },
+    {
+      "id": "reg-eu-rice-ias",
+      "jurisdiction": "European Union",
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "category": "Non-parboiled milled white rice",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.15,
+      "unit": "mg/kg",
+      "adopted": "2023-04-25",
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-eu-tin-food",
+      "jurisdiction": "European Union",
+      "analyte": "Inorganic tin",
+      "category": "Canned food, general",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 200,
+      "unit": "mg/kg",
+      "adopted": "2023-04-25",
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "notes": "Wet weight; specified exceptions."
+    },
+    {
+      "id": "reg-eu-tin-drink",
+      "jurisdiction": "European Union",
+      "analyte": "Inorganic tin",
+      "category": "Canned beverages, general",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 100,
+      "unit": "mg/kg",
+      "adopted": "2023-04-25",
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "notes": "Wet weight; specified exceptions."
+    },
+    {
+      "id": "reg-eu-tin-baby",
+      "jurisdiction": "European Union",
+      "analyte": "Inorganic tin",
+      "category": "Canned baby food and infant cereals",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 50,
+      "unit": "mg/kg",
+      "adopted": "2023-04-25",
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "notes": "Excludes dried/powdered; as marketed."
+    },
+    {
+      "id": "reg-eu-cd-chocolate-low",
+      "jurisdiction": "European Union",
+      "analyte": "Cadmium",
+      "category": "Milk chocolate <30% dry cocoa solids",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.1,
+      "unit": "mg/kg",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-consolidated-2026"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-eu-cd-chocolate-mid",
+      "jurisdiction": "European Union",
+      "analyte": "Cadmium",
+      "category": "Chocolate <50% cocoa solids; milk chocolate ≥30%",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.3,
+      "unit": "mg/kg",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-consolidated-2026"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-eu-cd-chocolate-high",
+      "jurisdiction": "European Union",
+      "analyte": "Cadmium",
+      "category": "Chocolate ≥50% cocoa solids",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.8,
+      "unit": "mg/kg",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-consolidated-2026"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-eu-cd-cocoa-powder",
+      "jurisdiction": "European Union",
+      "analyte": "Cadmium",
+      "category": "Consumer cocoa powder, specified uses",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.6,
+      "unit": "mg/kg",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-eu-consolidated-2026"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-eu-nickel-cereal",
+      "jurisdiction": "European Union",
+      "analyte": "Nickel",
+      "category": "Cereals, general",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.8,
+      "unit": "mg/kg",
+      "adopted": "2024-07-30",
+      "effective": "2026-07-01",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "notes": "Annex category exclusions and transition provision apply."
+    },
+    {
+      "id": "reg-eu-nickel-oats",
+      "jurisdiction": "European Union",
+      "analyte": "Nickel",
+      "category": "Oat grains without inedible husk",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 5.0,
+      "unit": "mg/kg",
+      "adopted": "2024-07-30",
+      "effective": "2026-07-01",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "notes": "Annex category exclusions and transition provision apply."
+    },
+    {
+      "id": "reg-eu-nickel-cocoa",
+      "jurisdiction": "European Union",
+      "analyte": "Nickel",
+      "category": "Consumer cocoa powder, specified uses",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 15,
+      "unit": "mg/kg",
+      "adopted": "2024-07-30",
+      "effective": "2025-07-01",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "notes": "Annex category exclusions and transition provision apply."
+    },
+    {
+      "id": "reg-eu-nickel-baby",
+      "jurisdiction": "European Union",
+      "analyte": "Nickel",
+      "category": "Baby food, except specified juices",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.5,
+      "unit": "mg/kg",
+      "adopted": "2024-07-30",
+      "effective": "2025-07-01",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "notes": "Annex category exclusions and transition provision apply."
+    },
+    {
+      "id": "reg-eu-nickel-infant-cereal",
+      "jurisdiction": "European Union",
+      "analyte": "Nickel",
+      "category": "Processed cereal-based infant food",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 3.0,
+      "unit": "mg/kg",
+      "adopted": "2024-07-30",
+      "effective": "2025-07-01",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "notes": "Annex category exclusions and transition provision apply."
+    },
+    {
+      "id": "reg-canada-white-rice",
+      "jurisdiction": "Canada",
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "category": "Polished white rice",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.2,
+      "unit": "ppm",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-canada-brown-rice",
+      "jurisdiction": "Canada",
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "category": "Husked brown rice",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.35,
+      "unit": "ppm",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-canada-infant-rice",
+      "jurisdiction": "Canada",
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "category": "Rice-based foods for infants/young children",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.1,
+      "unit": "ppm",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "reg-canada-juice",
+      "jurisdiction": "Canada",
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "category": "Fruit juice/nectar except grape",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.01,
+      "unit": "ppm",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "notes": "As consumed."
+    },
+    {
+      "id": "reg-canada-grape",
+      "jurisdiction": "Canada",
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "category": "Grape juice/nectar",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.03,
+      "unit": "ppm",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "notes": "As consumed."
+    },
+    {
+      "id": "reg-canada-formula-pb",
+      "jurisdiction": "Canada",
+      "analyte": "Lead",
+      "category": "Infant formula",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.01,
+      "unit": "ppm",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "notes": "As consumed."
+    },
+    {
+      "id": "reg-canada-juice-pb",
+      "jurisdiction": "Canada",
+      "analyte": "Lead",
+      "category": "Fruit juice/nectar",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.05,
+      "unit": "ppm",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "notes": "As consumed."
+    },
+    {
+      "id": "reg-canada-tin",
+      "jurisdiction": "Canada",
+      "analyte": "Tin",
+      "category": "Canned foods",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 250,
+      "unit": "ppm",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "notes": "Species not narrowed by this list."
+    },
+    {
+      "id": "reg-canada-aflatoxin",
+      "jurisdiction": "Canada",
+      "analyte": "Aflatoxin",
+      "category": "Nuts/nut products",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 15,
+      "unit": "ppb",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "notes": "Nut meat portion."
+    },
+    {
+      "id": "reg-canada-fish-hg",
+      "jurisdiction": "Canada",
+      "analyte": "Mercury",
+      "category": "Retail fish, general edible portion",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 0.5,
+      "unit": "mg/kg",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-ml-2026"
+      ],
+      "notes": "Six listed exceptions; species not narrowed to methylmercury."
+    },
+    {
+      "id": "reg-canada-fish-hg-exceptions",
+      "jurisdiction": "Canada",
+      "analyte": "Mercury",
+      "category": "Escolar, orange roughy, marlin, fresh/frozen tuna, shark, swordfish",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 1,
+      "unit": "mg/kg",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-ml-2026"
+      ],
+      "notes": "Edible portion; advisory consumption guidance is separate."
+    },
+    {
+      "id": "reg-canada-nhp-lead",
+      "jurisdiction": "Canada",
+      "analyte": "Lead",
+      "category": "Adult natural health products",
+      "status": "guidance",
+      "benchmarkType": "daily-intake-acceptance",
+      "value": 10,
+      "unit": "µg/day",
+      "adopted": "2015-05-01",
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-nhp-2015"
+      ],
+      "notes": "Strictly less than; Table 1 also gives <0.14 µg/kg body weight/day."
+    },
+    {
+      "id": "reg-canada-nhp-cadmium",
+      "jurisdiction": "Canada",
+      "analyte": "Cadmium",
+      "category": "Adult natural health products",
+      "status": "guidance",
+      "benchmarkType": "daily-intake-acceptance",
+      "value": 6,
+      "unit": "µg/day",
+      "adopted": "2015-05-01",
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-nhp-2015"
+      ],
+      "notes": "Strictly less than; Table 1 also gives <0.09 µg/kg body weight/day."
+    },
+    {
+      "id": "reg-canada-nhp-ias",
+      "jurisdiction": "Canada",
+      "analyte": "Inorganic arsenic",
+      "category": "Adult natural health products",
+      "status": "guidance",
+      "benchmarkType": "daily-intake-acceptance",
+      "value": 2.1,
+      "unit": "µg/day",
+      "adopted": "2015-05-01",
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-nhp-2015"
+      ],
+      "notes": "Strictly less than; alternative total-As pathway <10 µg/day and organic-As <1.4 mg/day."
+    },
+    {
+      "id": "reg-canada-nhp-draft-lead",
+      "jurisdiction": "Canada",
+      "analyte": "Lead",
+      "category": "Natural health products",
+      "status": "draft",
+      "benchmarkType": "proposed-daily-intake",
+      "value": 5,
+      "unit": "µg/day",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-canada-nhp-draft-2026"
+      ],
+      "notes": "Strictly less than; consultation draft, not a final replacement."
+    },
+    {
+      "id": "reg-gb-don-baby",
+      "jurisdiction": "Great Britain",
+      "analyte": "Deoxynivalenol",
+      "category": "Specified infant foods",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 200,
+      "unit": "µg/kg",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-scotland-pbpp-2026"
+      ],
+      "notes": "Regulator comparison dated May 2026; full food-category legal text controls."
+    },
+    {
+      "id": "reg-eu-don-baby",
+      "jurisdiction": "European Union and Northern Ireland",
+      "analyte": "Deoxynivalenol",
+      "category": "Specified infant foods",
+      "status": "in-force",
+      "benchmarkType": "maximum-level",
+      "value": 150,
+      "unit": "µg/kg",
+      "adopted": null,
+      "effective": null,
+      "sourceIds": [
+        "reg-scotland-pbpp-2026"
+      ],
+      "notes": "Regulator comparison dated May 2026; full food-category legal text controls."
+    }
+  ],
+  "events": [
+    {
+      "id": "reg-event-nickel-p65",
+      "date": "2018-10-26",
+      "type": "listing",
+      "category": "Nickel",
+      "title": "OEHHA soluble-nickel reproductive-toxicity listing effective",
+      "sourceIds": [
+        "reg-oehha-soluble-nickel"
+      ]
+    },
+    {
+      "id": "reg-event-rice-2020",
+      "date": "2020-08-05",
+      "type": "final-guidance",
+      "category": "Inorganic arsenic",
+      "title": "FDA final infant-rice-cereal action-level announcement",
+      "sourceIds": [
+        "reg-fda-arsenic-rice-2020"
+      ]
+    },
+    {
+      "id": "reg-event-eu-recast",
+      "date": "2023-04-25",
+      "type": "adoption",
+      "category": "Contaminants",
+      "title": "EU adopts recast Regulation 2023/915",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ]
+    },
+    {
+      "id": "reg-event-juice-2023",
+      "date": "2023-06-01",
+      "type": "final-guidance",
+      "category": "Inorganic arsenic",
+      "title": "FDA final apple-juice action-level announcement",
+      "sourceIds": [
+        "reg-fda-arsenic-juice-2023"
+      ]
+    },
+    {
+      "id": "reg-event-ab899-testing",
+      "date": "2024-01-01",
+      "type": "application",
+      "category": "Baby food",
+      "title": "California AB 899 testing duties begin",
+      "sourceIds": [
+        "reg-ca-ab899-faq"
+      ]
+    },
+    {
+      "id": "reg-event-eu-nickel-adoption",
+      "date": "2024-07-30",
+      "type": "adoption",
+      "category": "Nickel",
+      "title": "EU adopts nickel maximum-level amendment",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ]
+    },
+    {
+      "id": "reg-event-ab899-disclosure",
+      "date": "2025-01-01",
+      "type": "application",
+      "category": "Baby food",
+      "title": "California AB 899 disclosure duties begin",
+      "sourceIds": [
+        "reg-ca-ab899-faq"
+      ]
+    },
+    {
+      "id": "reg-event-baby-lead",
+      "date": "2025-01-06",
+      "type": "final-guidance",
+      "category": "Lead",
+      "title": "FDA final processed-baby-food lead action-level announcement",
+      "sourceIds": [
+        "reg-fda-lead-2025"
+      ]
+    },
+    {
+      "id": "reg-event-eu-nickel-first",
+      "date": "2025-07-01",
+      "type": "application",
+      "category": "Nickel",
+      "title": "Most EU nickel maximum levels apply",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ]
+    },
+    {
+      "id": "reg-event-eu-nickel-cereals",
+      "date": "2026-07-01",
+      "type": "application",
+      "category": "Nickel",
+      "title": "EU nickel cereal entries apply",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ]
+    },
+    {
+      "id": "reg-event-canada-list",
+      "date": "2026-07-24",
+      "type": "list-publication",
+      "category": "Contaminants",
+      "title": "Health Canada publishes updated incorporated list",
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ]
+    },
+    {
+      "id": "reg-event-eu-consolidation",
+      "date": "2026-08-19",
+      "type": "consolidation",
+      "category": "Contaminants",
+      "title": "EUR-Lex current consolidation version date",
+      "sourceIds": [
+        "reg-eu-consolidated-2026"
+      ]
+    },
+    {
+      "id": "reg-event-cadmium-draft",
+      "date": "2026-10-22",
+      "type": "draft-guidance",
+      "category": "Cadmium",
+      "title": "FDA issues proposed processed-baby-food cadmium action levels",
+      "sourceIds": [
+        "reg-fda-ctz-2026",
+        "reg-fda-cadmium-draft-2026"
+      ]
+    },
+    {
+      "id": "reg-event-cadmium-comments",
+      "date": "2026-12-22",
+      "type": "future-comment-deadline",
+      "category": "Cadmium",
+      "title": "FDA requested comments on cadmium draft by this date",
+      "sourceIds": [
+        "reg-fda-ctz-2026"
+      ]
+    }
+  ],
+  "researchNotes": [
+    "Evidence cutoff and checked date: 2026-11-09. This is a curated evidence pack, not an exhaustive legal register or compliance opinion.",
+    "Null adoption/effective fields mean not established from the primary text read. A webpage publication or guidance issuance date must not be invented as a binding effective date.",
+    "All numeric entries retain the source species, commodity, and units. For mass/mass concentrations, 1 mg/kg = 1 ppm and 1 µg/kg = 1 ppb; mg/L is a separate volume basis. Daily exposure cannot be directly compared with concentration without consumption/dose.",
+    "Benchmarks have deliberately different types: binding maximum levels, FDA action levels, enforcement/advisory guidance, manufacturer specifications, warning safe harbors, and draft proposals. A chart must preserve these distinctions.",
+    "The EU original Official Journal PDF and nickel amendment were opened and read. The 2026 consolidation was accessible through indexed primary text but direct page/PDF requests encountered a JavaScript challenge. Original-act rows require category/amendment validation before serving as automated legal pass/fail rules.",
+    "The official U.S. bottled-water table was read from the 2025 CFR edition. Live eCFR and a 2026 annual PDF were inaccessible; label the verified edition and perform a current-amendment check before making a legal determination. The FDA PFAS page separately verifies that PFAS bottled-water limits were still described as in development.",
+    "CDPH AB 899 FAQ was read through full search extraction of the primary page. Direct requests failed (502), and the official legislative bill page returned 403. Do not claim the statute itself was directly read.",
+    "Aluminum and antimony examples here are actual bottled-water standard entries. They are not proposed universal limits for supplements, chocolate, cereals, or all foods. Inorganic tin examples are category-specific canned-food rules.",
+    "No food recall or sampling dataset has been invented. No conclusion about a named manufacturer or untested batch follows from these regulatory references.",
+    "For Canada NHPs, the 2015 guide and consultation draft are separately identified. A draft consultation page is evidence of a proposal; it does not establish final replacement guidance.",
+    "PFAS has existing EU food maximum levels and U.S. contaminant enforcement actions, whereas microplastics still has major risk-assessment and analytical-standard gaps. Mycotoxins include mature, longstanding commodity rules. Avoid presenting these three areas as having the same evidence or regulatory status.",
+    "Future dates are tagged as future deadlines, not completed regulatory events. No prediction about finalization is made."
+  ]
+}

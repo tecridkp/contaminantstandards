@@ -12,7 +12,7 @@ import {
   publicationMetadata,
 } from "../article-tools";
 
-const article = publications[4];
+const article = publications.find((publication) => publication.slug === "analyte-identity-is-not-a-footnote")!;
 
 const references: PublicationReference[] = referenceData;
 const Cite = createCite(references);

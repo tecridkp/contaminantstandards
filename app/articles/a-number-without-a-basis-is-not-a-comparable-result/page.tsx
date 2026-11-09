@@ -12,7 +12,7 @@ import {
   publicationMetadata,
 } from "../article-tools";
 
-const article = publications[3];
+const article = publications.find((publication) => publication.slug === "a-number-without-a-basis-is-not-a-comparable-result")!;
 
 const references: PublicationReference[] = referenceData;
 const Cite = createCite(references);

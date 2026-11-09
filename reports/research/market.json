@@ -1,0 +1,1260 @@
+{
+  "references": [
+    {
+      "id": "fda-cinnamon-2024-initial",
+      "label": "FDA: first ground cinnamon alert",
+      "href": "https://www.fda.gov/food/alerts-advisories-safety-information/fda-alert-concerning-certain-cinnamon-products-due-presence-elevated-levels-lead",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2024, March 6",
+        "title": "FDA alert concerning certain cinnamon products due to presence of elevated levels of lead",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulatory-alert",
+      "notes": "Opened and table inspected. Targeted discount-retail sampling, not random market sampling. Live page includes later additions; do not assign every current table value to March 6."
+    },
+    {
+      "id": "fda-cinnamon-combined",
+      "label": "FDA: combined cinnamon alert, updated November 4, 2026",
+      "href": "https://www.fda.gov/food/alerts-advisories-safety-information/more-ground-cinnamon-products-added-fda-public-health-alert-due-presence-elevated-levels-lead",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2026, November 4",
+        "title": "More ground cinnamon products added to FDA public health alert due to presence of elevated levels of lead",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulatory-alert-and-measured-table",
+      "notes": "Opened; all numerical entries in the combined table transcribed below. Original alert July 30, 2024; updates through November 4, 2026. Historical narrative range 2.03–7.68 ppm does not describe the expanded current table: BaiLiFeng is 10.7 ppm. Table does not disclose exact collection dates, full sample counts, uncertainty, detection limits, or full survey denominator."
+    },
+    {
+      "id": "fda-applesauce-investigation",
+      "label": "FDA: cinnamon applesauce investigation",
+      "href": "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-elevated-lead-chromium-levels-cinnamon-applesauce-pouches-november-2023",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "n.d.",
+        "title": "Investigation of elevated lead & chromium levels: Cinnamon applesauce pouches (November 2023)",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulatory-investigation",
+      "notes": "Opened. Three brands belong to one underlying contamination event. FDA and CDC case counts overlap and must not be added. Distinguish cinnamon ingredient concentrations from finished-pouch concentrations."
+    },
+    {
+      "id": "fda-applesauce-post-incident",
+      "label": "FDA: applesauce post-incident response",
+      "href": "https://www.fda.gov/food/outbreaks-foodborne-illness/post-incident-response-activities-elevated-lead-and-chromium-levels-cinnamon-applesauce-pouches",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "n.d.",
+        "title": "Post-incident response activities: Elevated lead and chromium levels in cinnamon applesauce pouches",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulatory-follow-up",
+      "notes": "Opened. Explains targeted retail testing, state sampling, import oversight and separate warning letters; those are follow-up actions, not new contamination incidents."
+    },
+    {
+      "id": "cdc-applesauce-mmwr-2025",
+      "label": "CDC: investigation of the applesauce exposure event",
+      "href": "https://www.cdc.gov/mmwr/volumes/74/wr/mm7414a2.htm",
+      "apa": {
+        "authors": "Centers for Disease Control and Prevention",
+        "date": "2025, April 17",
+        "title": "Investigation of lead and chromium exposure after consumption of contaminated cinnamon-containing applesauce — United States, November 2023–April 2024",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "public-health-investigation",
+      "notes": "Opened. MMWR 74, 226–231. Reports 566 cases under investigation definitions; surveillance is not a complete count of everyone exposed. Do not combine with FDA complaint counts."
+    },
+    {
+      "id": "fda-dollar-tree-warning-2024",
+      "label": "FDA: Dollar Tree recall execution warning",
+      "href": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dollar-tree-inc-674301-06112024",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2024, June 11",
+        "title": "Dollar Tree Inc. — 674301 — 06/11/2024",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "warning-letter",
+      "notes": "Opened. Agency findings and concerns about effectiveness of recall execution through December 19, 2023. Not a court judgment or a quantified sales-loss study."
+    },
+    {
+      "id": "palmquist-ca5-2024",
+      "label": "Fifth Circuit: Palmquist, No. 23-40197",
+      "href": "https://www.ca5.uscourts.gov/opinions/pub/23/23-40197-CV0.pdf",
+      "apa": {
+        "authors": "U.S. Court of Appeals for the Fifth Circuit",
+        "date": "2024, May 28",
+        "title": "Palmquist v. Hain Celestial Group, Inc., No. 23-40197, 103 F.4th 294",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "court-opinion",
+      "notes": "Opened full opinion. Reversed remand denial and vacated district judgment because Whole Foods was not improperly joined. The court did not decide whether food caused the alleged injuries."
+    },
+    {
+      "id": "palmquist-scotus-2026",
+      "label": "Supreme Court: Hain Celestial v. Palmquist",
+      "href": "https://www.supremecourt.gov/opinions/25pdf/24-724_igdj.pdf",
+      "apa": {
+        "authors": "Supreme Court of the United States",
+        "date": "2026, February 24",
+        "title": "The Hain Celestial Group, Inc. v. Palmquist, No. 24-724, 607 U.S. ___",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "court-opinion",
+      "notes": "Opened opinion. Unanimous jurisdiction holding; erroneous dismissal of nondiverse party does not cure defect. Affirmed and remanded. Not a causation or liability finding."
+    },
+    {
+      "id": "palmquist-scotus-docket",
+      "label": "Supreme Court docket 24-724",
+      "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-724.html",
+      "apa": {
+        "authors": "Supreme Court of the United States",
+        "date": "n.d.",
+        "title": "Docket for 24-724: The Hain Celestial Group, Inc. v. Palmquist",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "court-docket",
+      "notes": "Opened. Independently confirms lower-court date, November 4, 2025 argument, February 24, 2026 disposition and March 30, 2026 judgment issuance. Same case as the two opinions."
+    },
+    {
+      "id": "hain-2026-10k",
+      "label": "Hain: FY2026 SEC Form 10-K",
+      "href": "https://www.sec.gov/Archives/edgar/data/910406/000119312526390505/hain-20260630.htm",
+      "apa": {
+        "authors": "The Hain Celestial Group, Inc.",
+        "date": "2026, September 14",
+        "title": "Annual report on Form 10-K for the fiscal year ended June 30, 2026",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "company-sec-filing",
+      "notes": "Opened actual SEC filing, Note 19/Contingencies, pp. 84–85. Palmquist section discloses Brazoria County, Texas discovery and March 29, 2027 trial setting. This is company disclosure as of filing, not independent confirmation that the trial will occur then. Company denies alleged injuries. Do not infer contamination-caused sales decline from company revenue movements."
+    },
+    {
+      "id": "hain-2026-edgar-index",
+      "label": "SEC: Hain FY2026 filing record",
+      "href": "https://www.sec.gov/Archives/edgar/data/910406/000119312526390505/0001193125-26-390505-index.htm",
+      "apa": {
+        "authors": "U.S. Securities and Exchange Commission",
+        "date": "2026, September 14",
+        "title": "Filing detail: Hain Celestial Group Inc., accession 0001193125-26-390505",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "filing-metadata",
+      "notes": "Opened. Filing date September 14, 2026; reporting period June 30, 2026. A later October 23 10-K/A was located but not used to update litigation status."
+    },
+    {
+      "id": "cr-protein-2025",
+      "label": "Consumer Reports: 2025 protein investigation",
+      "href": "https://www.consumerreports.org/lead/protein-powders-and-shakes-contain-high-levels-of-lead-a4206364640/",
+      "apa": {
+        "authors": "Martineau, P.",
+        "date": "2025, October 14",
+        "title": "Protein powders and shakes contain high levels of lead",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "original-testing-publisher",
+      "notes": "Opened article through indexed publisher URL. Updated January 8, 2026, with discussion of five additional products. Original study: 23 models; article says 2–4 lots purchased, while methodology specifies 2–3 tested. Manufacturer responses are included and must accompany any named-product discussion. No legal compliance verdict follows from its benchmark."
+    },
+    {
+      "id": "cr-protein-methods-2025",
+      "label": "Consumer Reports: protein methods and numerical results",
+      "href": "https://article.images.consumerreports.org/image/upload/v1761140939/prod/content/dam/CRO-Images-2025/Special%20Projects/Consumer-Reports-Protein-Powders-and-Shakes-Contain-High-Levels-of-Lead-Methodology-Test-Results-v2.pdf",
+      "apa": {
+        "authors": "Consumer Reports",
+        "date": "2025, October",
+        "title": "Test methodology: Heavy metals in protein supplements",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "original-testing-methods-and-data",
+      "notes": "Opened four-page original PDF. Two or three unique samples/lots per model; purchased Nov2024–Jan2025; independent accredited lab; AOAC2015.01 triple quadrupole ICP-MS. Results average tested lots. One daily serving assumed. Nondetect handling is explicit. Speciation only a subset. No inference about all current batches or representative market prevalence."
+    },
+    {
+      "id": "hbbf-rice-2025",
+      "label": "HBBF: rice report and full sample appendix",
+      "href": "https://hbbf.org/sites/default/files/2025-05/Arsenic-in-Rice-Report_May2025_R6_SECURED.pdf",
+      "apa": {
+        "authors": "Healthy Babies Bright Futures",
+        "date": "2025, May 27",
+        "title": "What’s in your family’s rice?",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "original-testing-report",
+      "notes": "Opened version6 dated May27 2025. Headline 145 rice samples differs from Appendix A, which contains 211 rice and other-grain samples tested during 2024–2025 by Brooks Applied Labs. Preserve category denominators. A comparison with infant cereal action level does not make that level legally applicable to ordinary rice."
+    },
+    {
+      "id": "fda-formula-market-basket-2026",
+      "label": "FDA: 2023–2025 infant formula results",
+      "href": "https://www.fda.gov/food/infant-formula-homepage/fdas-infant-formula-product-testing-results",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2026",
+        "title": "FDA’s infant formula product testing results",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulatory-testing-data",
+      "notes": "Opened. 312 samples/16 brands, multiple lots; summary as prepared for feeding. FDA describes low or undetectable contaminants and supply safety; snapshot cannot capture full lot variability. PFAS correction October29 2026 did not change conclusions. Avoid comparing its reconstituted concentrations directly with dry-powder findings."
+    },
+    {
+      "id": "fda-formula-testing-2026",
+      "label": "FDA: formula testing and newer surveys",
+      "href": "https://www.fda.gov/food/infant-formula-homepage/fdas-testing-infant-formula",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2026",
+        "title": "FDA’s testing of infant formula",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "regulatory-testing-program",
+      "notes": "Opened current page. Describes 104 samples collected in2026 under 2025 Supplemental Survey and134 powdered samples under2026 Mini Market Basket; links data as sold. As-sold dry powder differs from as-prepared formula, including concentrations reported on the earlier results page."
+    },
+    {
+      "id": "publix-greenwise-recall-2025",
+      "label": "Publix: GreenWise baby food recall",
+      "href": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/publix-voluntarily-recalls-greenwise-pear-kiwi-spinach-pea-baby-food-pouches-due-lead",
+      "apa": {
+        "authors": "Publix Super Markets, Inc.",
+        "date": "2025, May 9",
+        "title": "Publix voluntarily recalls GreenWise Pear, Kiwi, Spinach & Pea baby food pouches due to lead",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "company-recall-announcement-on-fda",
+      "notes": "Opened. FDA posting May22, company announcement May9. One4-ounce pouch SKU, best-if-used-by November1 2025, eight-state distribution. Routine sampling; products removed and refunds offered; no illnesses reported then. FDA page classifies it under supplements too, but it is baby food for this register."
+    },
+    {
+      "id": "zaarah-recall-2025",
+      "label": "New York Wholesale Group: Zaarah herbal powder recall",
+      "href": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/new-york-wholesale-group-recalls-zaarah-herbals-rasayan-churan-zaarah-herbals-gurmar-powder-zaarah",
+      "apa": {
+        "authors": "New York Wholesale Group",
+        "date": "2025, March 10",
+        "title": "New York Wholesale Group recalls Zaarah Herbals Rasayan Churan, Gurmar Powder, Vasaka Powder and Bhringraj Powder because of possible health risk",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "company-recall-announcement-on-fda",
+      "notes": "Opened. Four herbal powders grouped as one recall announcement; lead and arsenic concern. Do not count state press release as a second recall."
+    },
+    {
+      "id": "ct-zaarah-investigation-2025",
+      "label": "Connecticut: original Zaarah investigation",
+      "href": "https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2025-news-releases/investigation-sparks-fda-recall-for-zaarah-herbals-powders",
+      "apa": {
+        "authors": "Connecticut Department of Consumer Protection",
+        "date": "2025, March",
+        "title": "Consumer Protection, CAES investigation sparks FDA recall for Zaarah Herbals powders",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "state-investigation",
+      "notes": "Opened. DCP collection/CAES analysis found elevated lead and inorganic arsenic; distribution Dec20 2024–Jan7 2025 in CT/NY/NJ/CA; no illnesses reported at publication. Does not publish complete sampling design or numerical laboratory results."
+    },
+    {
+      "id": "cvs-supplier-ttbt-2025",
+      "label": "CVS supplier terms: testing requirements and limits",
+      "href": "https://cvssuppliers.com/sites/launch/files/2025-07/CVS%20Dropship%20T%26C%20FINAL.pdf",
+      "apa": {
+        "authors": "CVS Pharmacy, Inc.",
+        "date": "n.d.",
+        "title": "Dropship terms and conditions, Appendix 3: Tested to Be Trusted program",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "retailer-supplier-policy",
+      "notes": "Opened original supplier PDF in July2025 upload directory. Appendix3 covers metals, initial qualification, routine monitoring, documentation years and formulation/site changes. Footnote: tested single lot cannot establish subsequent lots pass. Public upload date is not proof of policy effective date; verify contract version in actual onboarding."
+    },
+    {
+      "id": "cvs-program-current",
+      "label": "CVS Health: current testing program description",
+      "href": "https://www.cvshealth.com/impact/healthy-business.html",
+      "apa": {
+        "authors": "CVS Health",
+        "date": "n.d.",
+        "title": "Healthy business: Product integrity",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "retailer-corporate-policy",
+      "notes": "Opened. States third-party supplement testing and nearly2300 items following2025 expansion. This is policy coverage, not independently measured effectiveness or proof every lot has been tested."
+    },
+    {
+      "id": "cvs-psyllium-withdrawal-2024",
+      "label": "CVS: withdrawal for failure to meet testing program",
+      "href": "https://www.cvs.com/content/dam/enterprise/cvsretail/help-assets/recall_pdf/Final-CVS%20Health%20Psyllium%20Fiber%20Supplement%20SKU%20689581.pdf",
+      "apa": {
+        "authors": "CVS Pharmacy",
+        "date": "2024, July 12",
+        "title": "CVS Health Natural Fiber Supplement 100% Psyllium: Product information",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "retailer-withdrawal-notice",
+      "notes": "Opened one-page original. SKU689581, all lots; manufacturer voluntary withdrawal because product did not meet program requirements. Document does not identify the failed attribute; do not characterize this as a heavy-metal recall."
+    },
+    {
+      "id": "amazon-supplement-rollout-2024",
+      "label": "Amazon: supplement TIC policy rollout",
+      "href": "https://sellercentral.amazon.com/seller-forums/discussions/t/3c89099d-06aa-453f-95a6-a2eea54260ab",
+      "apa": {
+        "authors": "Amazon Seller Central",
+        "date": "2024",
+        "title": "Listings Lounge: New requirements for dietary supplements",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "retailer-official-policy-announcement",
+      "notes": "Opened official Amazon moderator announcement. Quotes effective April2 2024 rollout; compliance dashboard, approved TIC organizations, due dates and potential listing removal. This is announced access control, not a quantified effectiveness study."
+    },
+    {
+      "id": "amazon-supplement-policy-current",
+      "label": "Amazon: dietary supplement seller policy",
+      "href": "https://sellercentral.amazon.com/help/hub/reference/external/G201829010",
+      "apa": {
+        "authors": "Amazon Seller Central",
+        "date": "n.d.",
+        "title": "Dietary supplements",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "retailer-supplier-policy",
+      "notes": "Opened landing page; detailed policy text obtained from publisher-indexed search result because dynamic page extraction is limited. Indexed text says heavy-metal/microbial testing and TIC-mediated verification. Use official announcement for independently accessible workflow; recheck live seller account for current product-specific requirements."
+    },
+    {
+      "id": "fda-formulation-warning-2024",
+      "label": "FDA: supplement manufacturer specification deficiencies",
+      "href": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/formulation-technology-inc-672905-07092024",
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2024, July 9",
+        "title": "Formulation Technology, Inc. — 672905 — 07/09/2024",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "warning-letter",
+      "notes": "Opened. FDA cites missing heavy-metal component specifications for redacted botanical components and requests scientific basis for a finished-product lead specification. Numerical results are redacted; no invented concentration or health-outcome claim is permissible."
+    },
+    {
+      "id": "hands-cocoa-study-2024",
+      "label": "Original cocoa research: selection and benchmark limitations",
+      "href": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1366231/pdf",
+      "apa": {
+        "authors": "Hands, J. M., Anderson, M. L., Cooperman, T., Balsky, J. E., & Frame, L. A.",
+        "date": "2024, July 31",
+        "title": "A multi-year heavy metal analysis of 72 dark chocolate and cocoa products in the USA",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "peer-reviewed-original-research",
+      "notes": "Opened publisher PDF, DOI10.3389/fnut.2024.1366231. Publication is in window; samples2014–2022 are historical. Selection used popularity surveys and was affected by previous results; not a representative trend series. Different benchmark comparisons give different descriptions. ConsumerLab-affiliated authors disclosed."
+    },
+    {
+      "id": "grausz-hershey-order-2024",
+      "label": "Hershey litigation: actual August2024 order",
+      "href": "https://law.justia.com/cases/federal/district-courts/california/casdce/3:2023cv00028/750139/51/",
+      "apa": {
+        "authors": "U.S. District Court for the Southern District of California",
+        "date": "2024, August 15",
+        "title": "Grausz v. The Hershey Company, No. 3:23-cv-00028-AJB-SBC, Document51",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "court-order-primary-text-mirror",
+      "notes": "Opened opinion text, not Justia summary. Grants in part and denies in part dismissal. Safety-hazard omission theory dismissed without leave, other challenged theories remain. This order is a dated procedural snapshot, not final merits adjudication or verified current case status."
+    },
+    {
+      "id": "ancestral-prop65-filed-2026",
+      "label": "Supplement litigation: filed consent-judgment document",
+      "href": "https://oag.ca.gov/system/files/prop65/judgments/2024-04858J5731.pdf",
+      "apa": {
+        "authors": "Superior Court of California, County of Marin",
+        "date": "2026, February 6",
+        "title": "Keep America Safe and Beautiful v. Ancestral Supplements, LLC, No. CV0005181: Filed judgment and consent-judgment document",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "court-document-on-attorney-general-site",
+      "notes": "Opened. Clerk file stamp Feb6 2026; first-page judge/date Nov21 2025; document retains proposed labels. Complaint Jan24 2025; agreement includes reformulation standard, payments and express denial/no admission. Verify docket/signatures before claiming final entry or compliance; use for documented action and proposed/agreed terms only."
+    },
+    {
+      "id": "cfia-cassava-2026",
+      "label": "Canada comparison: cassava surveillance",
+      "href": "https://publications.gc.ca/collections/collection_2026/acia-cfia/A104-247-1-2026-eng.pdf",
+      "apa": {
+        "authors": "Canadian Food Inspection Agency",
+        "date": "2026",
+        "title": "Toxic metals in selected foods — April1, 2023, to March31, 2024",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "government-original-testing-report",
+      "notes": "Opened. Canada targeted survey, including261 cassava products; quantifiable-only averages. Health Canada judged tested samples not a human-health concern. Do not import its findings into U.S. market prevalence or treat maximum1.40ppm as a U.S. product measurement."
+    },
+    {
+      "id": "cr-cassava-2025",
+      "label": "Consumer Reports: U.S. cassava-product investigation",
+      "href": "https://www.consumerreports.org/health/food-contaminants/cassava-flour-chips-bread-more-contain-high-levels-of-lead-a7817220954/",
+      "apa": {
+        "authors": "Loria, K.",
+        "date": "2025, May 8",
+        "title": "Cassava flour, chips, bread, and more contain high levels of lead",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "original-testing-publisher-indexed",
+      "notes": "Original publisher indexed content inspected in detail; direct article open returned403.27 selected products; lead was principal concern. Author warns findings cannot establish California-law compliance. Do not extract product-level numerical results without original methods/data table. Company responses include later-lot tests and product changes; their attribution must remain with CR unless confirmed at company source."
+    },
+    {
+      "id": "cr-chocolate-2023",
+      "label": "Consumer Reports: October2023 chocolate testing announcement",
+      "href": "https://www.consumerreports.org/media-room/press-releases/2023/10/consumer-reports-urges-hersheys-to-get-heavy-metals-out-of-chocolate-products/",
+      "apa": {
+        "authors": "Consumer Reports",
+        "date": "2023, October 25",
+        "title": "Consumer Reports urges Hershey’s to get heavy metals out of chocolate products",
+        "italicTitle": true
+      },
+      "checkedDate": "2026-11-09",
+      "sourceType": "original-testing-publisher-indexed",
+      "notes": "Original publisher search-indexed press release inspected; direct open returned403.16 of48 selected products exceeded publisher concern benchmarks for at least one metal. This is publisher testing/advocacy, not16 legal violations and not a random prevalence estimate. Do not substitute December2022 findings for a new2023 test."
+    }
+  ],
+  "claims": [
+    {
+      "id": "market-selected-register",
+      "text": "Public scrutiny since2023 spans baby foods/formula, cocoa/chocolate, protein supplements, rice, spices and cassava foods, but the collected register is a selected set of documented events rather than a census of the U.S. market.",
+      "sourceIds": [
+        "fda-cinnamon-combined",
+        "cr-protein-2025",
+        "hbbf-rice-2025",
+        "cr-cassava-2025",
+        "cr-chocolate-2023",
+        "fda-formula-market-basket-2026"
+      ],
+      "limitations": "The presence or count of entries measures documented attention in this pack, not category contamination prevalence or comparative danger."
+    },
+    {
+      "id": "applesauce-consequences",
+      "text": "The2023 cinnamon-containing applesauce event produced a multibrand recall and a CDC investigation reporting566 cases across44states, DC and Puerto Rico; FDA separately pursued manufacturer/importer and retailer follow-up.",
+      "sourceIds": [
+        "cdc-applesauce-mmwr-2025",
+        "fda-applesauce-post-incident"
+      ],
+      "limitations": "Surveillance case definitions include evidentiary tiers. Never add CDC case counts to FDA complaint counts or count the three brands as three independent incidents."
+    },
+    {
+      "id": "retail-recall-control",
+      "text": "FDA’s June2024 Dollar Tree letter found recall execution ineffective through December19,2023, illustrating that register stop-sales alone do not establish physical removal.",
+      "sourceIds": [
+        "fda-dollar-tree-warning-2024"
+      ],
+      "limitations": "Agency letter is a dated enforcement position and opportunity to respond; no causal revenue or trust metric is supplied."
+    },
+    {
+      "id": "cinnamon-targeted",
+      "text": "FDA’s first2024 cinnamon alert followed targeted discount-store testing; the combined alert later expanded through November4,2026.",
+      "sourceIds": [
+        "fda-cinnamon-2024-initial",
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "Recall-selected results provide no denominator for all products sold. Historical range statements on live pages may lag table additions."
+    },
+    {
+      "id": "palmquist-fifth",
+      "text": "On May28,2024, the Fifth Circuit reversed the denial of remand and vacated the Hain district-court judgment because the nondiverse retailer had not been improperly joined.",
+      "sourceIds": [
+        "palmquist-ca5-2024"
+      ],
+      "limitations": "A jurisdiction/joinder decision, not an affirmative determination of injury causation or product liability."
+    },
+    {
+      "id": "palmquist-supreme",
+      "text": "On February24,2026, the Supreme Court unanimously affirmed the jurisdictional ruling: an erroneous dismissal of a nondiverse party did not cure the removal defect.",
+      "sourceIds": [
+        "palmquist-scotus-2026",
+        "palmquist-scotus-docket"
+      ],
+      "limitations": "The Supreme Court did not decide heavy-metal causation or whether the defendants were liable."
+    },
+    {
+      "id": "palmquist-next-setting",
+      "text": "Hain’s FY2026 SEC10-K, filed September14,2026, says Palmquist is pending in Brazoria County, Texas, with discovery ongoing and trial set to start March29,2027.",
+      "sourceIds": [
+        "hain-2026-10k",
+        "hain-2026-edgar-index"
+      ],
+      "limitations": "Company-reported setting as of filing; no state-docket revalidation at cutoff. A future setting can change. Hain denies the alleged injuries."
+    },
+    {
+      "id": "protein-testing-scope",
+      "text": "Consumer Reports’2025 protein methods describe23 product models, two or three tested samples/lots each, purchased November2024–January2025; results are averages and arsenic speciation was selective.",
+      "sourceIds": [
+        "cr-protein-methods-2025"
+      ],
+      "limitations": "Purchase counts in the article and tested counts in methods differ; use tested count. Model/flavor/serving/batch scope matters. No current-batch safety guarantee or market prevalence estimate."
+    },
+    {
+      "id": "protein-benchmark",
+      "text": "Consumer Reports says its protein exposure comparison assumes one serving daily and cannot establish Proposition65 compliance or the point of measurable harm.",
+      "sourceIds": [
+        "cr-protein-methods-2025"
+      ],
+      "limitations": "Do not convert the publisher benchmark into an FDA legal maximum, a diagnosis, or a general danger score."
+    },
+    {
+      "id": "rice-scope",
+      "text": "HBBF’s2025 investigation reported inorganic arsenic in all145 rice samples in its rice subset; the full appendix also includes other grains.",
+      "sourceIds": [
+        "hbbf-rice-2025"
+      ],
+      "limitations": "Nonrandom selected retail samples; preserve145 rice versus211 rice-and-other-grain denominator. The infant rice cereal benchmark does not automatically apply legally to ordinary rice."
+    },
+    {
+      "id": "formula-fda-balance",
+      "text": "FDA’s2023–2025 formula market basket comprised312 samples across16brands; its summary found most contaminants very low or undetectable and described the supply as safe.",
+      "sourceIds": [
+        "fda-formula-market-basket-2026"
+      ],
+      "limitations": "FDA also identifies follow-up and lot-variability limits. Do not imply zero contamination or omit the agency assessment while presenting detections."
+    },
+    {
+      "id": "formula-native-basis",
+      "text": "FDA’s earlier formula summary uses as-prepared concentrations, while its current testing page links results as sold and explains dry powder needs dilution before feeding.",
+      "sourceIds": [
+        "fda-formula-market-basket-2026",
+        "fda-formula-testing-2026"
+      ],
+      "limitations": "Comparisons need matching product basis, dilution instructions and analyte identity. Neither format can be silently substituted for the other."
+    },
+    {
+      "id": "babyfood-recall-2025",
+      "text": "Publix’s May9,2025 GreenWise recall concerned one pear/kiwi/spinach/pea pouch product after routine sampling; the announcement reported shelf removal, refunds and no reported illnesses.",
+      "sourceIds": [
+        "publix-greenwise-recall-2025"
+      ],
+      "limitations": "Company announcement, FDA posted May22; product/date/lot scope only. A recall is documented market withdrawal, not a quantified consumer-trust loss."
+    },
+    {
+      "id": "supplement-recall-2025",
+      "text": "Connecticut collection and laboratory analysis led to a March10,2025 recall of four Zaarah herbal powders for lead/arsenic concerns.",
+      "sourceIds": [
+        "zaarah-recall-2025",
+        "ct-zaarah-investigation-2025"
+      ],
+      "limitations": "One grouped recall; no illnesses reported then. Not proof that the whole supplement category is contaminated."
+    },
+    {
+      "id": "cvs-commercial-gate",
+      "text": "CVS’s supplier terms require qualification testing, include metals, and describe routine monitoring, documentation-only periods, supplier fees and possible cancellation for late qualification.",
+      "sourceIds": [
+        "cvs-supplier-ttbt-2025"
+      ],
+      "limitations": "A concrete contractual access mechanism. Single-lot evidence does not prove all subsequent lots pass; actual onboarding contract version controls."
+    },
+    {
+      "id": "cvs-withdrawal-limit",
+      "text": "A July12,2024 CVS notice documents withdrawal of all lots of a psyllium SKU for failing program requirements.",
+      "sourceIds": [
+        "cvs-psyllium-withdrawal-2024"
+      ],
+      "limitations": "The failed attribute is not identified. Never relabel this as a heavy-metal recall."
+    },
+    {
+      "id": "amazon-commercial-gate",
+      "text": "Amazon’s April2024 announcement links supplement eligibility to approved TIC verification and warns that unconfirmed listings may be removed by dashboard due dates.",
+      "sourceIds": [
+        "amazon-supplement-rollout-2024"
+      ],
+      "limitations": "Announcement and policy mechanism, not a count of removals or proof of contaminant reduction. Product-specific current requests must be checked."
+    },
+    {
+      "id": "specifications-real-finding",
+      "text": "FDA’s2024 Formulation Technology letter identified missing botanical-component heavy-metal specifications and challenged the scientific basis of a finished-product lead specification.",
+      "sourceIds": [
+        "fda-formulation-warning-2024"
+      ],
+      "limitations": "Products and numerical values are redacted. This is a control-system finding, not publishable batch-level measurement data."
+    },
+    {
+      "id": "cocoa-legal-snapshot",
+      "text": "The August15,2024 Grausz order partly granted and partly denied Hershey’s dismissal motion; it rejected an insufficiently pleaded safety-hazard omission theory while allowing other challenged theories to remain.",
+      "sourceIds": [
+        "grausz-hershey-order-2024"
+      ],
+      "limitations": "Dated pleading-stage snapshot; no current final status verified. Allegations and surviving claims do not prove unsafe product or liability."
+    },
+    {
+      "id": "cocoa-method-limits",
+      "text": "A2024 original paper analyzed72 U.S.-purchased cocoa products sampled in2014–2022 and reported that selection changed in response to earlier test results.",
+      "sourceIds": [
+        "hands-cocoa-study-2024"
+      ],
+      "limitations": "Historical sample years predate scrutiny window; cannot demonstrate a representative2023–2026 market trend or certification effect."
+    },
+    {
+      "id": "cassava-us-testing",
+      "text": "Consumer Reports published a2025 investigation of27 selected cassava foods and ingredients and cautioned that its comparisons do not establish California legal compliance.",
+      "sourceIds": [
+        "cr-cassava-2025"
+      ],
+      "limitations": "Publisher indexed content; direct methods table not retrieved. No brand-wide or U.S.-market prevalence conclusion. Use original PDF before numerical product plotting."
+    },
+    {
+      "id": "cassava-canada-context",
+      "text": "CFIA’s2026 report covers261 cassava samples collected in Canada in2023–2024; lead was detected frequently, yet Health Canada did not identify a health concern in the tested samples.",
+      "sourceIds": [
+        "cfia-cassava-2026"
+      ],
+      "limitations": "Canadian targeted survey, different sample frame and assessment. Quantifiable-only average cannot be treated as average across all samples or imported into U.S. prevalence."
+    },
+    {
+      "id": "sales-causation-gap",
+      "text": "This pack verifies recalls, listing/testing requirements, enforcement and litigation expenses/exposure mechanisms, but does not establish a causally isolated percentage sales loss or quantified loss of consumer trust from heavy-metal scrutiny.",
+      "sourceIds": [
+        "hain-2026-10k",
+        "amazon-supplement-rollout-2024",
+        "cvs-supplier-ttbt-2025",
+        "publix-greenwise-recall-2025"
+      ],
+      "limitations": "Do not present financial movements, petition signatures, coverage volume, allegations or policy language as a measured causal sales/trust effect. This is a limitation of the searched evidence, not proof that no effect exists."
+    }
+  ],
+  "events": [
+    {
+      "id": "applesauce-2023",
+      "date": "2023-10-29",
+      "type": "recall-and-exposure-investigation",
+      "category": "baby foods / cinnamon ingredient",
+      "title": "Cinnamon applesauce recall; later expanded to three brands",
+      "organizations": [
+        "WanaBana",
+        "Schnucks",
+        "Weis",
+        "Austrofood"
+      ],
+      "sourceIds": [
+        "cdc-applesauce-mmwr-2025",
+        "fda-applesauce-investigation"
+      ],
+      "notes": "Underlying event identity APPSAUCE2023. Brand expansion November3 and subsequent agency updates belong to this event; no duplication of case counts."
+    },
+    {
+      "id": "chocolate-cr-2023",
+      "date": "2023-10-25",
+      "type": "public-testing-publication",
+      "category": "cocoa/chocolate",
+      "title": "Consumer Reports publishes48-product chocolate investigation",
+      "organizations": [
+        "Consumer Reports"
+      ],
+      "sourceIds": [
+        "cr-chocolate-2023"
+      ],
+      "notes": "Underlying event identity CRCOCOA2023; distinguish from December2022 testing. Publisher benchmark, selected products; indexed original press release only."
+    },
+    {
+      "id": "cinnamon-first-alert-2024",
+      "date": "2024-03-06",
+      "type": "public-health-alert",
+      "category": "cinnamon/spices",
+      "title": "FDA issues first targeted ground-cinnamon alert",
+      "organizations": [
+        "FDA",
+        "state laboratories"
+      ],
+      "sourceIds": [
+        "fda-cinnamon-2024-initial"
+      ],
+      "notes": "Underlying event identity CINNAMONRETAIL2024. Follow-up to applesauce investigation but distinct retail products. Selected tests, no market denominator."
+    },
+    {
+      "id": "palmquist-ca5-milestone",
+      "date": "2024-05-28",
+      "type": "court-jurisdiction-opinion",
+      "category": "baby foods",
+      "title": "Fifth Circuit vacates federal judgment and orders remand",
+      "organizations": [
+        "Hain Celestial",
+        "Whole Foods Market"
+      ],
+      "sourceIds": [
+        "palmquist-ca5-2024"
+      ],
+      "notes": "Underlying case PALMQUIST. One procedural milestone, not a second lawsuit or merits outcome."
+    },
+    {
+      "id": "dollar-tree-warning-2024",
+      "date": "2024-06-11",
+      "type": "warning-letter",
+      "category": "retail / baby foods",
+      "title": "FDA warning on recall execution",
+      "organizations": [
+        "Dollar Tree"
+      ],
+      "sourceIds": [
+        "fda-dollar-tree-warning-2024"
+      ],
+      "notes": "Underlying event APPSAUCE2023; follow-up enforcement action. Do not count as new contamination incident."
+    },
+    {
+      "id": "cvs-fiber-withdrawal-2024",
+      "date": "2024-07-12",
+      "type": "commercial-withdrawal",
+      "category": "dietary supplements",
+      "title": "CVS psylliumSKU withdrawn for failure to meet testing program",
+      "organizations": [
+        "CVS Pharmacy"
+      ],
+      "sourceIds": [
+        "cvs-psyllium-withdrawal-2024"
+      ],
+      "notes": "All lots; failed attribute undisclosed. Relevant to commercial testing gate only; exclude from heavy-metal recall counts."
+    },
+    {
+      "id": "cinnamon-combined-alert-2024",
+      "date": "2024-07-30",
+      "type": "public-health-alert-updated",
+      "category": "cinnamon/spices",
+      "title": "FDA combined ground-cinnamon alert and subsequent additions",
+      "organizations": [
+        "FDA",
+        "state laboratories",
+        "listed distributors"
+      ],
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "notes": "Underlying program CINNAMONRETAIL2024; updates through2026-11-04 grouped here. Individual rows are measured findings, not independent market surveys."
+    },
+    {
+      "id": "cocoa-study-2024",
+      "date": "2024-07-31",
+      "type": "original-research-publication",
+      "category": "cocoa/chocolate",
+      "title": "Historical72-product cocoa analysis published",
+      "organizations": [
+        "George Washington University researchers",
+        "ConsumerLab researchers"
+      ],
+      "sourceIds": [
+        "hands-cocoa-study-2024"
+      ],
+      "notes": "Publication within scrutiny window; specimens2014–2022. Do not place specimens on2024 occurrence timeline."
+    },
+    {
+      "id": "grausz-order-2024",
+      "date": "2024-08-15",
+      "type": "court-pleading-order",
+      "category": "cocoa/chocolate",
+      "title": "Hershey dismissal motion partly granted and partly denied",
+      "organizations": [
+        "Hershey"
+      ],
+      "sourceIds": [
+        "grausz-hershey-order-2024"
+      ],
+      "notes": "Underlying case GRAUSZ2023. Procedural snapshot only, current status unverified."
+    },
+    {
+      "id": "zaarah-recall-2025",
+      "date": "2025-03-10",
+      "type": "recall",
+      "category": "dietary supplements",
+      "title": "Four Zaarah herbal powders recalled",
+      "organizations": [
+        "New York Wholesale Group",
+        "Connecticut DCP",
+        "CAES"
+      ],
+      "sourceIds": [
+        "zaarah-recall-2025",
+        "ct-zaarah-investigation-2025"
+      ],
+      "notes": "One recall; four products. State investigation and FDA-hosted company notice refer to the same event."
+    },
+    {
+      "id": "cassava-cr-2025",
+      "date": "2025-05-08",
+      "type": "public-testing-publication-update",
+      "category": "cassava/root crops",
+      "title": "Consumer Reports27-product cassava investigation",
+      "organizations": [
+        "Consumer Reports"
+      ],
+      "sourceIds": [
+        "cr-cassava-2025"
+      ],
+      "notes": "Date is displayed update date, not verified original publication date; sample-specific results not transcribed."
+    },
+    {
+      "id": "greenwise-recall-2025",
+      "date": "2025-05-09",
+      "type": "recall",
+      "category": "baby foods",
+      "title": "Publix recalls one GreenWise baby-food pouchSKU",
+      "organizations": [
+        "Publix",
+        "Bowman Andros"
+      ],
+      "sourceIds": [
+        "publix-greenwise-recall-2025"
+      ],
+      "notes": "Company announcement date; FDA posting May22 is not a second recall."
+    },
+    {
+      "id": "rice-hbbf-2025",
+      "date": "2025-05-15",
+      "type": "public-testing-publication",
+      "category": "rice",
+      "title": "HBBF publishes rice findings",
+      "organizations": [
+        "Healthy Babies Bright Futures"
+      ],
+      "sourceIds": [
+        "hbbf-rice-2025"
+      ],
+      "notes": "Version6 dateMay27; campaign launchMay15 documented in publisher pressroom, original report contains full appendix.145 rice samples,211 rice and other grains."
+    },
+    {
+      "id": "protein-cr-2025",
+      "date": "2025-10-14",
+      "type": "public-testing-publication",
+      "category": "protein powders / shakes",
+      "title": "Consumer Reports23-model protein investigation",
+      "organizations": [
+        "Consumer Reports"
+      ],
+      "sourceIds": [
+        "cr-protein-2025",
+        "cr-protein-methods-2025"
+      ],
+      "notes": "Initial study plus Jan2026 article updates should not be double-counted as a new original23-model sample. Lots purchasedNov2024–Jan2025."
+    },
+    {
+      "id": "palmquist-scotus-milestone",
+      "date": "2026-02-24",
+      "type": "court-jurisdiction-opinion",
+      "category": "baby foods",
+      "title": "Supreme Court affirms jurisdictional disposition",
+      "organizations": [
+        "Hain Celestial",
+        "Whole Foods Market"
+      ],
+      "sourceIds": [
+        "palmquist-scotus-2026",
+        "palmquist-scotus-docket"
+      ],
+      "notes": "Underlying case PALMQUIST; not a Supreme Court food-causation ruling."
+    },
+    {
+      "id": "formula-fda-publication-2026",
+      "date": "2026-04-29",
+      "type": "government-testing-publication",
+      "category": "infant formula",
+      "title": "FDA releases market-basket chemical-contaminant findings",
+      "organizations": [
+        "FDA"
+      ],
+      "sourceIds": [
+        "fda-formula-market-basket-2026",
+        "fda-formula-testing-2026"
+      ],
+      "notes": "312 samples from2023–2025. Newer surveys described on current program page; avoid treating publication date as sample date."
+    }
+  ],
+  "measurements": [
+    {
+      "id": "fda-cinnamon-result-01",
+      "product": "Wise Wife ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.118,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; Best before4/25/2027; Connecticut",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2026-11-04 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-02",
+      "product": "Lior Gourmet Spices/Galil ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.18,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; GAP11304; Maryland",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2026-09-28 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-03",
+      "product": "Lucky Foods ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 3.0,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; Best before15.09.2027; New York, resultA",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2025-12-10 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-04",
+      "product": "Lucky Foods ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 4.17,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; Best before15.09.2027; New York, resultB",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2025-12-10 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-05",
+      "product": "Venzu Traders ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 3.0,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; B.NO.202102",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2025-11-07 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-06",
+      "product": "DEVI ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.92,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; Batch2502315; UPC609595119045",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2025-10-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-07",
+      "product": "BaiLiFeng ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 10.7,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; UPC4897055799401; EXP11.12.2026",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2025-10-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-08",
+      "product": "Roshni ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.268,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; Batch2409191; UPC15990012878",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2025-10-10 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-09",
+      "product": "HAETAE (HT) ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 4.6,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; UPC020914814159; bestby02/09/25",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2025-10-10 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-10",
+      "product": "Durra ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.44,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; Batch06 B:02; bestbyMay2026",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2025-10-08 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-11",
+      "product": "Wise Wife ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.49,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; UPC0688474302853;2025 alert entry",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2025-10-08 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-12",
+      "product": "Jiva Organics ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.29,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; AF-CINP/822; bestbeforeJuly2025",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2025-09-12 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-13",
+      "product": "Super Brand ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 7.68,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; Arkansas; resultA",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-11-01 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-14",
+      "product": "Super Brand ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 6.6,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; Arkansas; resultB",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-11-01 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-15",
+      "product": "Asli ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.32,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; DDDLUS; Missouri",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-08-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-16",
+      "product": "El Chilar ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 3.75,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; D181EX0624 / E054EX0225; Maryland; resultA",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-17",
+      "product": "El Chilar ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 7.01,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; D181EX0624 / E054EX0225; Maryland; resultB",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-18",
+      "product": "Marcum ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.22,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; BESTBY12/05/25 12D8 /12D11; Missouri/Virginia; resultA",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-19",
+      "product": "Marcum ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.14,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; BESTBY12/05/25 12D8 /12D11; Missouri/Virginia; resultB",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-20",
+      "product": "SWAD ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.89,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; KX28223; bestbeforeOctober2026; Connecticut",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-21",
+      "product": "Supreme Tradition ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.37,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; 10A11; bestby10/06/25; California",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-22",
+      "product": "Compania Indillor Orientale ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.23,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; 082024 L1803231; Connecticut",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-23",
+      "product": "ALB Flavor ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 3.93,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; LA02; bestbefore30/08/2025; Connecticut",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-24",
+      "product": "Shahzada ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.03,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; No code; New York",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-25",
+      "product": "Spice Class ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.04,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; Bestby12/2026; New York",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    },
+    {
+      "id": "fda-cinnamon-result-26",
+      "product": "La Frontera ground cinnamon",
+      "analyte": "Lead (total elemental concentration)",
+      "value": 2.66,
+      "unit": "mg/kg (ppm)",
+      "basis": "Ground cinnamon as marketed; No code; New York",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear."
+    }
+  ],
+  "researchNotes": [
+    "Scope: U.S. foods, ingredients and supplements first; selected scrutiny from2023-01-01 through2026-11-09. Canada report is an explicitly labeled comparator. Search and source verification completed2026-11-09; not an exhaustive systematic review.",
+    "M1 / cinnamon dataset:26 printed numerical results transcribed from the ENTIRE current combined FDA alert table, checked2026-11-09. It excludes separate March6 and July25 alerts, and is therefore a complete transcription of this table, not of all FDA cinnamon findings. Recall/alert selection is conditional on elevated findings. There is no sampling denominator, exact collection date, full n, method uncertainty or market-weighting in this table. Nulls are deliberate; never replace them with1 or product expiry dates. Multiple printed values in one product row remain separate observations, not inferred independent lots or replicate means. No representative brand ranking or prevalence claim is supported. Appropriate visualization: an explicitly labeled distribution of26 alert-table results, unitsmg/kg, with sample scope/selection caveat; avoid logos, safest/worst labels and hazard scoring.",
+    "Measurement normalization:1mg/kg=1ppm=1000micrograms/kg; this is a mass concentration, not a daily dose. Do not compare cinnamon concentration directly with protein micrograms per label serving, formula dry powder, formula as prepared, or infant-cereal action levels without preserving matrix, native basis, serving amount, analyte and purpose.",
+    "Event deduplication: event IDs are register entries; notes identify shared underlying program/case. Do not count follow-up letters, publication updates, brand expansions, separate agency case counts, multiple products in one notice, or appellate milestones as independent contamination incidents. Category event counts indicate selected documentation only; include no arbitrary danger score.",
+    "Trust and sales: no defensible causally isolated dollar/percentage sales effect or measured trust decline was established. Disclosed litigation exposure, supplier testing costs, qualification delays, refunds, withdrawal and listing eligibility are concrete mechanisms; proposed competitive benefits of better evidence remain ICS inferences or intended outcomes until measured.",
+    "Court status: both Palmquist opinions were independently opened, as was Supreme Court docket24-724. Actual SEC FY2026 filing independently opened and matched to EDGAR index; trial date is company disclosure as ofSeptember14 2026. Current Brazoria County docket was not revalidated. Grausz is a dated2024 motion-to-dismiss order. Do not promote allegations, pleading survival, jurisdiction or a proposed/agreed consent document into a merits causation finding.",
+    "Retailer scope: CVS supplier document is actual published supplier language, including single-lot limits and documentation-only years; current corporate page independently confirms program. Amazon official moderator announcement is openly accessible; detailed help page dynamic extraction limited. Whole Foods supplement webpage was located but403 on open, so no unsupported universal all-lot metal-testing requirement is claimed.",
+    "Access limitations: CR protein article and original methods PDF opened successfully; CR cassava/chocolate original-publisher indexed material was inspected, but direct opens returned403. Those two references are explicitly marked indexed. Product-level numerical cassava/chocolate results were not transcribed from secondary summaries. Stronger claims require original methods/PDF access.",
+    "Neutral category treatment: infant formula is a critical nutritional product. Preserve FDA’s low-level/supply-safety assessment and the limits of every test design. A detectable metal does not itself establish unsafe exposure; publisher concern benchmarks, legal action levels, warning-law safe harbors and binding specifications have different meanings.",
+    "Proposed evidence controls are ICS applied recommendations: sample-plan design, native-basis records, versioned specifications, chain of custody, appropriate accredited methods, species identification, uncertainty, corrective action, retesting and dated communication. Their use does not prove prevention of recalls, liability or reputational harm.",
+    "Unknowns: representative market denominators; all current lots; supplier/customer contract variations; publication-to-collection lags; litigation outcomes after inspected records; numerical U.S. cassava methods table; causally identified trust/sales effects; whether a source’s public policy is implemented uniformly. Treat each as unknown rather than a negative finding."
+  ]
+}

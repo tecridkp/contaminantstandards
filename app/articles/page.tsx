@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { InteriorHero, PageNav, SectionIntro } from "../interior";
 import { SiteFrame } from "../site-chrome";
 import { PersonName } from "../person-name";
+import { ReportTracking } from "../report-tracking";
 import { PublicationLibrary } from "./publication-library";
 import {
   canonical,
@@ -11,23 +12,23 @@ import {
 } from "../site-data";
 
 export const metadata: Metadata = {
-  title: "Articles | Institute of Contaminant Standards",
+  title: "Publications & Reports | Institute of Contaminant Standards",
   description:
-    "Institutional analysis and evidence reviews from ICS. Evidence reviews report what the literature measured, on each source's own basis, and do not set certification limits.",
-  alternates: { canonical: canonical("/articles") },
+    "Free ICS special reports, evidence reviews and institutional analysis. Browse by topic, series or audience, read online, and download complete report PDFs.",
+  alternates: { canonical: canonical("/articles"), types: { "application/rss+xml": canonical("/articles/feed.xml") } },
   openGraph: {
-    title: "Articles | Institute of Contaminant Standards",
+    title: "Publications & Reports | Institute of Contaminant Standards",
     description:
-      "Published ICS institutional analysis and evidence reviews. Evidence reviews do not set certification limits.",
+      "Free special reports, institutional analysis and evidence reviews from ICS, with source-linked web editions and complete report PDFs.",
     type: "website",
     url: canonical("/articles"),
     images: [],
   },
   twitter: {
     card: "summary",
-    title: "Articles | Institute of Contaminant Standards",
+    title: "Publications & Reports | Institute of Contaminant Standards",
     description:
-      "Published ICS institutional analysis and evidence reviews. Evidence reviews do not set certification limits.",
+      "Free special reports, institutional analysis and evidence reviews from ICS, with source-linked web editions and complete report PDFs.",
     images: [],
   },
 };
@@ -39,6 +40,7 @@ export default function ArticlesPage() {
   return (
     <SiteFrame>
       <main className="interior publications-interior">
+        <ReportTracking />
         <InteriorHero
           label="PUBLICATIONS FROM ICS"
           title={
@@ -48,14 +50,14 @@ export default function ArticlesPage() {
               <em>the standards.</em>
             </>
           }
-          description="Evidence reviews and institutional analysis. Explore what the literature has measured, how standards are governed, and why the distinction matters."
+          description="Special reports, evidence reviews and institutional analysis. Explore what the literature has measured, how standards are governed, and practical evidence tools for your role."
         >
           <div className="publications-hero-detail">
             <span>{String(publications.length).padStart(2, "0")}</span>
             <div>
               <b>Published records</b>
               <p>
-                Two series. Named authors.
+                Two series. Clear authorship.
                 <br />
                 Persistent identifiers.
               </p>
@@ -65,6 +67,7 @@ export default function ArticlesPage() {
         <PageNav
           items={[
             { href: "#latest", label: "Latest publication" },
+            { href: "#special-reports", label: "Special reports" },
             { href: "#library", label: "Browse the library" },
             { href: "#further-reading", label: "Further reading" },
           ]}
@@ -107,15 +110,23 @@ export default function ArticlesPage() {
               <h2><a href={`/articles/${latest.slug}`}>{latest.title}</a></h2>
               <p>{latest.description}</p>
               <div className="publication-author">
-                <PersonName person="karen" href="/people/karen-pendergrass" />
-                <span className="publication-author-role">Standards Architect &amp; Research Lead</span>
+                {latest.author === "ics" ? <a href="/about">Institute of Contaminant Standards</a> : <PersonName person="karen" href="/people/karen-pendergrass" />}
+                <span className="publication-author-role">{latest.author === "ics" ? "Institutional publication" : "Standards Architect & Research Lead"}</span>
               </div>
+              {latest.reportVersion ? <p className="inside-label">Version {latest.reportVersion}{latest.evidenceCutoff ? ` · Evidence cutoff ${latest.evidenceCutoff}` : ""}</p> : null}
               <a className="inside-row-link" href={`/articles/${latest.slug}`}>
-                {publicationReadLabel(latest.series)}
+                {latest.reportVersion ? "Read the special report" : publicationReadLabel(latest.series)}
                 <b aria-hidden="true">↗</b>
               </a>
+              {latest.pdfHref ? <a className="inside-row-link" href={latest.pdfHref} download aria-label={`Download ${latest.title} as a free PDF`} style={{ marginTop: 18 }}>Download the complete PDF · Free<b aria-hidden="true">↓</b></a> : null}
             </div>
           </article>
+          <aside className="inside-note" id="special-reports" aria-labelledby="special-reports-title">
+            <p className="inside-label">HEAVY METALS SPECIAL REPORTS</p>
+            <h3 id="special-reports-title">Start with the decision in front of you.</h3>
+            <p>Reports for brands, retailers and ingredient suppliers, with practical companions on VLE sourcing and TECRID laboratory evidence. Read the sources, use the proposed tools, and keep each claim within its scope.</p>
+            <a className="inside-button dark" href="/reports">Explore the free report series<span aria-hidden="true">↗</span></a>
+          </aside>
         </section>
         <section className="inside-band" id="library">
           <div className="inside-container inside-section">

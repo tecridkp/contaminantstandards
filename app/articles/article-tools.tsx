@@ -23,6 +23,12 @@ export type PublicationRecord = {
   readingTime: string;
   series?: PublicationSeriesId;
   citations?: string[];
+  author?: "ics" | "karen";
+  audiences?: string[];
+  reportVersion?: string;
+  evidenceCutoff?: string;
+  pdfHref?: string;
+  sourceChecksum?: string;
 };
 
 function seriesOf(record: PublicationRecord) {
@@ -49,8 +55,11 @@ export async function publicationMetadata(record: PublicationRecord): Promise<Me
     title: `${record.title} | ICS`,
     description: record.description,
     alternates: { canonical: canonical(path) },
-    authors: [{ name: "Karen Pendergrass", url: canonical("/people/karen-pendergrass") }],
-    other: { citation_author_orcid: orcidUrl("karen") },
+    authors: [{
+      name: record.author === "ics" ? "Institute of Contaminant Standards" : "Karen Pendergrass",
+      url: record.author === "ics" ? SITE_ORIGIN : canonical("/people/karen-pendergrass"),
+    }],
+    ...(record.author === "ics" ? {} : { other: { citation_author_orcid: orcidUrl("karen") } }),
     openGraph: {
       title: record.title,
       description: record.description,
@@ -59,7 +68,7 @@ export async function publicationMetadata(record: PublicationRecord): Promise<Me
       siteName: "Institute of Contaminant Standards",
       publishedTime: record.datePublished,
       modifiedTime: record.dateModified,
-      authors: [canonical("/people/karen-pendergrass")],
+      authors: [record.author === "ics" ? SITE_ORIGIN : canonical("/people/karen-pendergrass")],
       images: [],
     },
     twitter: {
@@ -97,7 +106,18 @@ export function PublicationJsonLd({
         inLanguage: "en",
         articleSection: series.articleSection,
         keywords,
-        author: { "@id": KAREN_ID },
+        author: { "@id": record.author === "ics" ? ORGANIZATION_ID : KAREN_ID },
+        ...(record.audiences?.length ? {
+          audience: record.audiences.map((audienceType) => ({ "@type": "Audience", audienceType })),
+        } : {}),
+        ...(record.reportVersion ? { version: record.reportVersion } : {}),
+        ...(record.pdfHref ? {
+          encoding: {
+            "@type": "MediaObject",
+            contentUrl: canonical(record.pdfHref),
+            encodingFormat: "application/pdf",
+          },
+        } : {}),
         publisher: { "@id": ORGANIZATION_ID },
         isPartOf: { "@id": `${SITE_ORIGIN}/articles#publication-register` },
         publishingPrinciples: canonical("/governance/policies"),
@@ -128,19 +148,31 @@ export function PublicationHeader({
         <span>{series.masthead}</span>
         <span>{series.volumeLabel}</span>
       </div>
-      <p className="publication-class">{series.classLabel}</p>
+      <p className="publication-class">{record.reportVersion ? "HEAVY METALS SPECIAL REPORT" : series.classLabel}</p>
       <h1>{record.title}</h1>
       <p className="publication-dek">{dek}</p>
       <div className="publication-byline">
         <div>
           <span>AUTHOR</span>
-          <PersonName person="karen" href="/people/karen-pendergrass" />
-          <small>Standards Architect &amp; Research Lead</small>
+          {record.author === "ics"
+            ? <a href="/about">Institute of Contaminant Standards</a>
+            : <PersonName person="karen" href="/people/karen-pendergrass" />}
+          <small>{record.author === "ics" ? "Institutional publication" : "Standards Architect & Research Lead"}</small>
         </div>
         <div><span>PUBLISHED</span><b>{publicationDate}</b></div>
         <div><span>RECORD</span><b>{record.identifier}</b></div>
         <div><span>FORMAT</span><b>{series.formatPrefix} · {record.readingTime}</b></div>
       </div>
+      {record.pdfHref ? (
+        <div className="report-download">
+          <a className="button button-primary" href={record.pdfHref} download>Download the complete PDF</a>
+          <p>{[
+            record.reportVersion ? `Version ${record.reportVersion}` : null,
+            record.evidenceCutoff ? `Evidence checked through ${record.evidenceCutoff}` : null,
+            "Free download",
+          ].filter(Boolean).join(" · ")}</p>
+        </div>
+      ) : null}
     </header>
   );
 }
@@ -197,7 +229,7 @@ function ApaReference({ reference }: { reference: PublicationReference }) {
       {entry.italicTitle ? <i>{entry.title}</i> : entry.title}
       {entry.description ? (entry.description.startsWith("Master’s thesis")
         ? <> [{entry.description}]</>
-        : <> ({entry.description})</>) : null}.
+        : <> ({entry.description})</>) : null}{entry.description || !/[.!?]$/.test(entry.title) ? "." : ""}
       {entry.source ? <> <i>{entry.source}{entry.volume ? `, ${entry.volume}` : ""}</i>{entry.issue ? `(${entry.issue})` : ""}{entry.pages ? `, ${entry.pages}` : ""}{entry.articleNumber ? `${entry.volume ? "," : "."} Article ${entry.articleNumber}` : ""}{!entry.authors ? ` (${entry.date})` : ""}.</> : null}
       {entry.publisher ? <> {entry.publisher}.</> : null}{" "}
       <a href={reference.href} target="_blank" rel="noopener">{reference.href}</a>
@@ -279,12 +311,16 @@ export function PublicationFooter({
         <div>
           <span>SUGGESTED CITATION</span>
           <p>
-            {evidenceReview ? (
+            {record.author === "ics" ? (
+              <>Institute of Contaminant Standards. ({record.datePublished.slice(0, 4)}). {record.title}. <i>{series.citationJournal}</i>. {record.identifier}{record.reportVersion ? `, version ${record.reportVersion}` : ""}.</>
+            ) : evidenceReview ? (
               <><PersonName person="karen">Pendergrass, K.</PersonName> (2026). “{record.title}.” <i>{series.citationJournal}</i>. {record.identifier}. Institute of Contaminant Standards.</>
             ) : (
               <><PersonName person="karen">Pendergrass, K.</PersonName> (2026). “{record.title}.” <i>{series.citationJournal}</i>, Vol. 1. {record.identifier}. Institute of Contaminant Standards.</>
             )}
           </p>
+          {record.sourceChecksum ? <small>Publication package SHA-256: {record.sourceChecksum}</small> : null}
+          {record.reportVersion ? <small><a href={`/reports/${record.slug}/history.json`}>Version history and file fingerprints</a></small> : null}
         </div>
         <a href="/articles">Publication register →</a>
       </section>

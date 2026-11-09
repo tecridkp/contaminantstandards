@@ -1,0 +1,221 @@
+{
+  "reviewId": "ics-agent-editorial-evidence-review-2026-11-09",
+  "checkedDate": "2026-11-09",
+  "reviewer": "Automated editorial review agent",
+  "reviewType": "Narrative and evidence-scope review with targeted primary-source verification",
+  "status": "Completed with documented source-access and review limitations; no major unsupported regulatory, liability, safety, or commercial-outcome claim identified in the reviewed narratives",
+  "approvalBoundary": "This records work actually performed by an automated agent. It is not human editorial approval, legal-counsel signoff, regulatory approval, a scientific peer review, a security audit, or publication authorization.",
+  "reviewerAuthorshipDisclosure": "The reviewing agent authored the ingredient-supplier report and regulation pack. Review of those two files is self-review. The other four report narratives were independently read by this agent, which did not author them.",
+  "filesRead": [
+    "EDITORIAL-CONTRACT.md",
+    "reports/brands-heavy-metals-competitive-proof/report.json",
+    "reports/ingredient-suppliers-evidence-ready/report.json",
+    "reports/retailers-contaminant-assurance/report.json",
+    "reports/tecrid-verifiable-laboratory-evidence/report.json",
+    "reports/vle-ingredient-sourcing/report.json",
+    "research/market.json",
+    "research/regulation.json",
+    "research/ecosystem.json"
+  ],
+  "performedChecks": [
+    {
+      "check": "Full narrative and display-content reading",
+      "result": "Read all five abstracts, narrative sections, lists, tables, callouts and figure captions. The ingredient narrative was reviewed during authoring and reread for claim boundaries. No rendered PDF or live report HTML was inspected in this review."
+    },
+    {
+      "check": "Exact report shape and reference resolution",
+      "result": "Programmatic validation passed for canonical top-level keys, abstract keys, section shape, allowed block types, reference-ID existence, deduplication and first-use order across all five files. Retailer abstract type keys were removed to match the contract."
+    },
+    {
+      "check": "Excluded comparator",
+      "result": "A case-insensitive spacing/hyphen/underscore screen found no excluded comparator name in the five canonical report JSONs."
+    },
+    {
+      "check": "Regulatory classification",
+      "result": "Narratives preserve guidance versus legal maximum, draft versus final status, commodity and analyte species, exposure versus concentration, AB 899 duties versus numerical limits, and GB versus Northern Ireland distinctions. No blanket FDA food/supplement limit or universal nickel criterion was identified."
+    },
+    {
+      "check": "Scientific and measurement scope",
+      "result": "The narratives preserve sample/lot scope, historical versus current material, reporting basis, selective testing, non-detect limitations, and the lack of a representative market denominator. FDA infant-formula assessment is retained alongside detections. The two worked mass calculations and retailer staff-hours example were checked arithmetically."
+    },
+    {
+      "check": "Legal status and attribution",
+      "result": "Palmquist procedural/jurisdiction descriptions checked against both appellate opinions and Supreme Court docket. Hain trial setting and denial checked against its SEC filing. Narrative does not convert allegations or procedural survival into causation or liability. Grausz remains an explicitly dated snapshot with current disposition unverified."
+    },
+    {
+      "check": "Named entities and responses",
+      "result": "FDA alert observations are limited to source-listed products and historical results. Hain denial is present. CVS withdrawal is not relabeled a heavy-metal recall. No brand-wide safety ranking, invented current-lot result or quantified sales loss was identified."
+    },
+    {
+      "check": "Product and institutional boundaries",
+      "result": "Report language was compared with ecosystem.json. VLE disconnected production authentication/ordering, no attached production TECRID on displayed lots, HMTc pending specimen lookup, unmarked readiness, TECRID authentication limits, private/public distinctions and common-operation disclosure are retained."
+    },
+    {
+      "check": "Commercial causation",
+      "result": "Proposed benefits, workflow metrics and hypothetical exercises are identified as ICS proposals. No measured sales, trust, contamination-reduction, fraud-elimination, litigation-prevention or guaranteed channel-acceptance outcome is asserted. One retailer behavioral-benefit sentence was clarified as intended design."
+    },
+    {
+      "check": "Quotation and source-use caution",
+      "result": "No long verbatim third-party passages were identified. Factual summaries are brief and spread across sources; substantial length comes from explicitly original applied templates and analysis. Repeated citation does not create a new source allowance. This review did not produce an exact provenance allocation of every paraphrased word; it does not certify a source-by-source copyright-budget ledger."
+    }
+  ],
+  "targetedPrimarySourceChecks": [
+    {
+      "sourceId": "palmquist-scotus-2026",
+      "href": "https://www.supremecourt.gov/opinions/25pdf/24-724_igdj.pdf",
+      "action": "Opened primary opinion and read holding/relevant analysis.",
+      "verified": "February 24, 2026 unanimous jurisdiction outcome; erroneous dismissal did not cure removal defect. No merits causation or liability finding."
+    },
+    {
+      "sourceId": "palmquist-ca5-2024",
+      "href": "https://www.ca5.uscourts.gov/opinions/pub/23/23-40197-CV0.pdf",
+      "action": "Opened primary opinion and read procedural disposition.",
+      "verified": "May 28, 2024 reversal of remand denial, vacatur and remand instructions based on plausible claims against nondiverse retailer."
+    },
+    {
+      "sourceId": "palmquist-scotus-docket",
+      "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-724.html",
+      "action": "Opened official docket.",
+      "verified": "Argument, affirmed/remanded disposition and judgment issuance are distinct milestones in the same case."
+    },
+    {
+      "sourceId": "hain-2026-10k",
+      "href": "https://www.sec.gov/Archives/edgar/data/910406/000119312526390505/hain-20260630.htm",
+      "action": "Opened SEC filing and read Palmquist and related denial disclosure.",
+      "verified": "Company reports Brazoria County discovery and March 29, 2027 setting; denies products caused alleged injuries. State docket not independently revalidated."
+    },
+    {
+      "sourceId": null,
+      "href": "https://www.sec.gov/Archives/edgar/data/910406/000119312526430619/hain-20260630.htm",
+      "action": "Located and opened October 23, 2026 amendment; read explanatory note.",
+      "verified": "Limited Item 9B/governance/compensation and related updates; amendment says it does not otherwise update original disclosures. It does not refresh Palmquist litigation status."
+    },
+    {
+      "sourceId": "fda-cinnamon-combined",
+      "href": "https://www.fda.gov/food/alerts-advisories-safety-information/more-ground-cinnamon-products-added-fda-public-health-alert-due-presence-elevated-levels-lead",
+      "action": "Opened current alert, inspected all numerical table rows, compared with measurement pack.",
+      "verified": "26 printed numerical results, including 10.7 ppm BaiLiFeng result and November 4, 2026 Wise Wife addition; alert-selected scope, not representative prevalence."
+    },
+    {
+      "sourceId": "fda-dollar-tree-warning-2024",
+      "href": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dollar-tree-inc-674301-06112024",
+      "action": "Opened dated FDA letter and read recall-execution findings.",
+      "verified": "Agency criticism of removal effectiveness through December 19, 2023 supports scoped operational discussion; not a court judgment."
+    },
+    {
+      "sourceId": "fda-formula-market-basket-2026",
+      "href": "https://www.fda.gov/food/infant-formula-homepage/fdas-infant-formula-product-testing-results",
+      "action": "Opened current FDA page and read study frame, assessment and preparation basis.",
+      "verified": "312 samples, 16 brands, as-prepared summary, reassuring agency assessment and lot-variability caveat. October 29, 2026 PFBA correction is disclosed with conclusions unchanged."
+    },
+    {
+      "sourceId": "hbbf-rice-2025",
+      "href": "https://hbbf.org/sites/default/files/2025-05/Arsenic-in-Rice-Report_May2025_R6_SECURED.pdf",
+      "action": "Opened original publisher report and read stated denominators and arsenic definition.",
+      "verified": "145 rice subset versus appendix of 211 rice and other-grain samples; report uses inorganic arsenic unless specified."
+    },
+    {
+      "sourceId": "reg-fda-cadmium-draft-2026",
+      "href": "https://www.fda.gov/media/195793/download",
+      "action": "Reopened primary draft; status and proposed-level section read during regulatory research.",
+      "verified": "October 2026 document is draft, not for implementation. Narratives correctly use planning status."
+    }
+  ],
+  "changesMade": [
+    {
+      "file": "reports/retailers-contaminant-assurance/report.json",
+      "section": "abstract",
+      "change": "Removed redundant type keys to match the canonical abstract schema."
+    },
+    {
+      "file": "reports/retailers-contaminant-assurance/report.json",
+      "section": "improvement",
+      "blockIndex": 1,
+      "change": "Replaced a potential privacy-reduces-fear behavioral assertion with an expressly intended workflow design and explicit absence of measured behavioral effect."
+    },
+    {
+      "file": "reports/retailers-contaminant-assurance/report.json",
+      "section": "referenceIds",
+      "change": "Regenerated the same first-use citation order after edits."
+    },
+    {
+      "file": "reports/brands-heavy-metals-competitive-proof/report.json",
+      "section": "category-register",
+      "change": "Root agent reported correcting recall-selected to alert-selected. Reviewer did not edit that report."
+    }
+  ],
+  "findingsSentToRoot": [
+    {
+      "severity": "minor",
+      "file": "reports/brands-heavy-metals-competitive-proof/report.json",
+      "section": "category-register",
+      "blockIndex": 1,
+      "finding": "The cinnamon table row called the measurement table recall-selected. Alert-selected is the precise scope; some FDA rows are recommendations and do not establish completed recalls.",
+      "recommendedAction": "Replace recall-selected with alert-selected. The reviewing agent did not edit this report.",
+      "status": "Resolved by root agent: changed to alert-selected; reported to reviewer."
+    }
+  ],
+  "unresolvedLimitations": [
+    "The latest Brazoria County docket and any Grausz developments after the cited order were not independently checked; the reports expressly retain dated-status limitations.",
+    "The CR protein original PDF could not be reopened in this independent pass. Its prior successful source inspection and detailed scope are recorded by the research agent in market.json; the review does not claim a new successful retrieval.",
+    "CR cassava and chocolate direct access restrictions remain; indexed original-publisher content supports limited descriptions, and product-level numerical plots were not supplied from secondary reports.",
+    "The current consolidated EU text had a direct-reader challenge during research. Original legal PDFs and indexed primary current text support bounded descriptions, not an automated universal compliance engine.",
+    "Live eCFR/2026 bottled-water codification was inaccessible; the research pack labels the verified 2025 edition. No report uses those entries as a current legal clearance.",
+    "CDPH FAQ was available through primary-page search extraction; direct page and statutory-page requests failed. The report does not claim direct statutory-text inspection.",
+    "Ecosystem current-state observations and local implementation distinctions were verified by the ecosystem research agent. This review compared narratives with that pack and did not repeat a production onboarding or independent security audit.",
+    "HTML/PDF layout, page count, figure rendering, package-checksum parity, accessibility, site build and deployment checks are outside this review and remain with the production agent.",
+    "Report hashes describe the files at this review snapshot. A later material edit needs renewed review; a successful citation/schema check alone is not substantive approval."
+  ],
+  "reportSnapshots": [
+    {
+      "slug": "brands-heavy-metals-competitive-proof",
+      "bodyWords": 6437,
+      "sections": 16,
+      "references": 49,
+      "sha256": "c06bfc517ae56e1267ad58d481f09d2bf8719ae8395a857513adbbaed8c06696",
+      "schema": "pass",
+      "citations": "pass",
+      "excludedComparator": "absent"
+    },
+    {
+      "slug": "ingredient-suppliers-evidence-ready",
+      "bodyWords": 6867,
+      "sections": 17,
+      "references": 34,
+      "sha256": "44d94e17cce2edb2143db4abd39e03a532619391eb2c278e1b16dd98664c2e97",
+      "schema": "pass",
+      "citations": "pass",
+      "excludedComparator": "absent"
+    },
+    {
+      "slug": "retailers-contaminant-assurance",
+      "bodyWords": 6518,
+      "sections": 15,
+      "references": 49,
+      "sha256": "ed321361b428ddb68051305e4b9ad1dc46485a2cfa360d279b366aff22f576b1",
+      "schema": "pass",
+      "citations": "pass",
+      "excludedComparator": "absent"
+    },
+    {
+      "slug": "tecrid-verifiable-laboratory-evidence",
+      "bodyWords": 3106,
+      "sections": 10,
+      "references": 11,
+      "sha256": "8ca55b0af9a619c3d1dfc02e436dee78d4e4f2162a30c9f6194e5463cf35170f",
+      "schema": "pass",
+      "citations": "pass",
+      "excludedComparator": "absent"
+    },
+    {
+      "slug": "vle-ingredient-sourcing",
+      "bodyWords": 3091,
+      "sections": 9,
+      "references": 12,
+      "sha256": "cf79efd018381932d5d4222788eeeed46099e20d0cc637bedba12957f9a5910e",
+      "schema": "pass",
+      "citations": "pass",
+      "excludedComparator": "absent"
+    }
+  ]
+}

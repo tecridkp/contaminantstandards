@@ -1,0 +1,2640 @@
+{
+  "events": [
+    {
+      "category": "baby foods / cinnamon ingredient",
+      "date": "2023-10-29",
+      "id": "applesauce-2023",
+      "notes": "Underlying event identity APPSAUCE2023. Brand expansion November3 and subsequent agency updates belong to this event; no duplication of case counts.",
+      "organizations": [
+        "WanaBana",
+        "Schnucks",
+        "Weis",
+        "Austrofood"
+      ],
+      "sourceIds": [
+        "cdc-applesauce-mmwr-2025",
+        "fda-applesauce-investigation"
+      ],
+      "title": "Cinnamon applesauce recall; later expanded to three brands",
+      "type": "recall-and-exposure-investigation"
+    },
+    {
+      "category": "cocoa/chocolate",
+      "date": "2023-10-25",
+      "id": "chocolate-cr-2023",
+      "notes": "Underlying event identity CRCOCOA2023; distinguish from December2022 testing. Publisher benchmark, selected products; indexed original press release only.",
+      "organizations": [
+        "Consumer Reports"
+      ],
+      "sourceIds": [
+        "cr-chocolate-2023"
+      ],
+      "title": "Consumer Reports publishes48-product chocolate investigation",
+      "type": "public-testing-publication"
+    },
+    {
+      "category": "cinnamon/spices",
+      "date": "2024-03-06",
+      "id": "cinnamon-first-alert-2024",
+      "notes": "Underlying event identity CINNAMONRETAIL2024. Follow-up to applesauce investigation but distinct retail products. Selected tests, no market denominator.",
+      "organizations": [
+        "FDA",
+        "state laboratories"
+      ],
+      "sourceIds": [
+        "fda-cinnamon-2024-initial"
+      ],
+      "title": "FDA issues first targeted ground-cinnamon alert",
+      "type": "public-health-alert"
+    },
+    {
+      "category": "baby foods",
+      "date": "2024-05-28",
+      "id": "palmquist-ca5-milestone",
+      "notes": "Underlying case PALMQUIST. One procedural milestone, not a second lawsuit or merits outcome.",
+      "organizations": [
+        "Hain Celestial",
+        "Whole Foods Market"
+      ],
+      "sourceIds": [
+        "palmquist-ca5-2024"
+      ],
+      "title": "Fifth Circuit vacates federal judgment and orders remand",
+      "type": "court-jurisdiction-opinion"
+    },
+    {
+      "category": "retail / baby foods",
+      "date": "2024-06-11",
+      "id": "dollar-tree-warning-2024",
+      "notes": "Underlying event APPSAUCE2023; follow-up enforcement action. Do not count as new contamination incident.",
+      "organizations": [
+        "Dollar Tree"
+      ],
+      "sourceIds": [
+        "fda-dollar-tree-warning-2024"
+      ],
+      "title": "FDA warning on recall execution",
+      "type": "warning-letter"
+    },
+    {
+      "category": "dietary supplements",
+      "date": "2024-07-12",
+      "id": "cvs-fiber-withdrawal-2024",
+      "notes": "All lots; failed attribute undisclosed. Relevant to commercial testing gate only; exclude from heavy-metal recall counts.",
+      "organizations": [
+        "CVS Pharmacy"
+      ],
+      "sourceIds": [
+        "cvs-psyllium-withdrawal-2024"
+      ],
+      "title": "CVS psylliumSKU withdrawn for failure to meet testing program",
+      "type": "commercial-withdrawal"
+    },
+    {
+      "category": "cinnamon/spices",
+      "date": "2024-07-30",
+      "id": "cinnamon-combined-alert-2024",
+      "notes": "Underlying program CINNAMONRETAIL2024; updates through2026-11-04 grouped here. Individual rows are measured findings, not independent market surveys.",
+      "organizations": [
+        "FDA",
+        "state laboratories",
+        "listed distributors"
+      ],
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "title": "FDA combined ground-cinnamon alert and subsequent additions",
+      "type": "public-health-alert-updated"
+    },
+    {
+      "category": "cocoa/chocolate",
+      "date": "2024-07-31",
+      "id": "cocoa-study-2024",
+      "notes": "Publication within scrutiny window; specimens2014–2022. Do not place specimens on2024 occurrence timeline.",
+      "organizations": [
+        "George Washington University researchers",
+        "ConsumerLab researchers"
+      ],
+      "sourceIds": [
+        "hands-cocoa-study-2024"
+      ],
+      "title": "Historical72-product cocoa analysis published",
+      "type": "original-research-publication"
+    },
+    {
+      "category": "cocoa/chocolate",
+      "date": "2024-08-15",
+      "id": "grausz-order-2024",
+      "notes": "Underlying case GRAUSZ2023. Procedural snapshot only, current status unverified.",
+      "organizations": [
+        "Hershey"
+      ],
+      "sourceIds": [
+        "grausz-hershey-order-2024"
+      ],
+      "title": "Hershey dismissal motion partly granted and partly denied",
+      "type": "court-pleading-order"
+    },
+    {
+      "category": "dietary supplements",
+      "date": "2025-03-10",
+      "id": "zaarah-recall-2025",
+      "notes": "One recall; four products. State investigation and FDA-hosted company notice refer to the same event.",
+      "organizations": [
+        "New York Wholesale Group",
+        "Connecticut DCP",
+        "CAES"
+      ],
+      "sourceIds": [
+        "zaarah-recall-2025",
+        "ct-zaarah-investigation-2025"
+      ],
+      "title": "Four Zaarah herbal powders recalled",
+      "type": "recall"
+    },
+    {
+      "category": "cassava/root crops",
+      "date": "2025-05-08",
+      "id": "cassava-cr-2025",
+      "notes": "Date is displayed update date, not verified original publication date; sample-specific results not transcribed.",
+      "organizations": [
+        "Consumer Reports"
+      ],
+      "sourceIds": [
+        "cr-cassava-2025"
+      ],
+      "title": "Consumer Reports27-product cassava investigation",
+      "type": "public-testing-publication-update"
+    },
+    {
+      "category": "baby foods",
+      "date": "2025-05-09",
+      "id": "greenwise-recall-2025",
+      "notes": "Company announcement date; FDA posting May22 is not a second recall.",
+      "organizations": [
+        "Publix",
+        "Bowman Andros"
+      ],
+      "sourceIds": [
+        "publix-greenwise-recall-2025"
+      ],
+      "title": "Publix recalls one GreenWise baby-food pouchSKU",
+      "type": "recall"
+    },
+    {
+      "category": "rice",
+      "date": "2025-05-15",
+      "id": "rice-hbbf-2025",
+      "notes": "Version6 dateMay27; campaign launchMay15 documented in publisher pressroom, original report contains full appendix.145 rice samples,211 rice and other grains.",
+      "organizations": [
+        "Healthy Babies Bright Futures"
+      ],
+      "sourceIds": [
+        "hbbf-rice-2025"
+      ],
+      "title": "HBBF publishes rice findings",
+      "type": "public-testing-publication"
+    },
+    {
+      "category": "protein powders / shakes",
+      "date": "2025-10-14",
+      "id": "protein-cr-2025",
+      "notes": "Initial study plus Jan2026 article updates should not be double-counted as a new original23-model sample. Lots purchasedNov2024–Jan2025.",
+      "organizations": [
+        "Consumer Reports"
+      ],
+      "sourceIds": [
+        "cr-protein-2025",
+        "cr-protein-methods-2025"
+      ],
+      "title": "Consumer Reports23-model protein investigation",
+      "type": "public-testing-publication"
+    },
+    {
+      "category": "baby foods",
+      "date": "2026-02-24",
+      "id": "palmquist-scotus-milestone",
+      "notes": "Underlying case PALMQUIST; not a Supreme Court food-causation ruling.",
+      "organizations": [
+        "Hain Celestial",
+        "Whole Foods Market"
+      ],
+      "sourceIds": [
+        "palmquist-scotus-2026",
+        "palmquist-scotus-docket"
+      ],
+      "title": "Supreme Court affirms jurisdictional disposition",
+      "type": "court-jurisdiction-opinion"
+    },
+    {
+      "category": "infant formula",
+      "date": "2026-04-29",
+      "id": "formula-fda-publication-2026",
+      "notes": "312 samples from2023–2025. Newer surveys described on current program page; avoid treating publication date as sample date.",
+      "organizations": [
+        "FDA"
+      ],
+      "sourceIds": [
+        "fda-formula-market-basket-2026",
+        "fda-formula-testing-2026"
+      ],
+      "title": "FDA releases market-basket chemical-contaminant findings",
+      "type": "government-testing-publication"
+    },
+    {
+      "category": "Nickel",
+      "date": "2018-10-26",
+      "id": "reg-event-nickel-p65",
+      "sourceIds": [
+        "reg-oehha-soluble-nickel"
+      ],
+      "title": "OEHHA soluble-nickel reproductive-toxicity listing effective",
+      "type": "listing"
+    },
+    {
+      "category": "Inorganic arsenic",
+      "date": "2020-08-05",
+      "id": "reg-event-rice-2020",
+      "sourceIds": [
+        "reg-fda-arsenic-rice-2020"
+      ],
+      "title": "FDA final infant-rice-cereal action-level announcement",
+      "type": "final-guidance"
+    },
+    {
+      "category": "Contaminants",
+      "date": "2023-04-25",
+      "id": "reg-event-eu-recast",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "title": "EU adopts recast Regulation 2023/915",
+      "type": "adoption"
+    },
+    {
+      "category": "Inorganic arsenic",
+      "date": "2023-06-01",
+      "id": "reg-event-juice-2023",
+      "sourceIds": [
+        "reg-fda-arsenic-juice-2023"
+      ],
+      "title": "FDA final apple-juice action-level announcement",
+      "type": "final-guidance"
+    },
+    {
+      "category": "Baby food",
+      "date": "2024-01-01",
+      "id": "reg-event-ab899-testing",
+      "sourceIds": [
+        "reg-ca-ab899-faq"
+      ],
+      "title": "California AB 899 testing duties begin",
+      "type": "application"
+    },
+    {
+      "category": "Nickel",
+      "date": "2024-07-30",
+      "id": "reg-event-eu-nickel-adoption",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "title": "EU adopts nickel maximum-level amendment",
+      "type": "adoption"
+    },
+    {
+      "category": "Baby food",
+      "date": "2025-01-01",
+      "id": "reg-event-ab899-disclosure",
+      "sourceIds": [
+        "reg-ca-ab899-faq"
+      ],
+      "title": "California AB 899 disclosure duties begin",
+      "type": "application"
+    },
+    {
+      "category": "Lead",
+      "date": "2025-01-06",
+      "id": "reg-event-baby-lead",
+      "sourceIds": [
+        "reg-fda-lead-2025"
+      ],
+      "title": "FDA final processed-baby-food lead action-level announcement",
+      "type": "final-guidance"
+    },
+    {
+      "category": "Nickel",
+      "date": "2025-07-01",
+      "id": "reg-event-eu-nickel-first",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "title": "Most EU nickel maximum levels apply",
+      "type": "application"
+    },
+    {
+      "category": "Nickel",
+      "date": "2026-07-01",
+      "id": "reg-event-eu-nickel-cereals",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "title": "EU nickel cereal entries apply",
+      "type": "application"
+    },
+    {
+      "category": "Contaminants",
+      "date": "2026-07-24",
+      "id": "reg-event-canada-list",
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "title": "Health Canada publishes updated incorporated list",
+      "type": "list-publication"
+    },
+    {
+      "category": "Contaminants",
+      "date": "2026-08-19",
+      "id": "reg-event-eu-consolidation",
+      "sourceIds": [
+        "reg-eu-consolidated-2026"
+      ],
+      "title": "EUR-Lex current consolidation version date",
+      "type": "consolidation"
+    },
+    {
+      "category": "Cadmium",
+      "date": "2026-10-22",
+      "id": "reg-event-cadmium-draft",
+      "sourceIds": [
+        "reg-fda-ctz-2026",
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "title": "FDA issues proposed processed-baby-food cadmium action levels",
+      "type": "draft-guidance"
+    },
+    {
+      "category": "Cadmium",
+      "date": "2026-12-22",
+      "id": "reg-event-cadmium-comments",
+      "sourceIds": [
+        "reg-fda-ctz-2026"
+      ],
+      "title": "FDA requested comments on cadmium draft by this date",
+      "type": "future-comment-deadline"
+    }
+  ],
+  "evidenceCutoff": "2026-11-09",
+  "matchedYTDCounts": {
+    "2023": 4,
+    "2024": 9,
+    "2025": 8,
+    "2026": 6
+  },
+  "measurements": [
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; Best before4/25/2027; Connecticut",
+      "id": "fda-cinnamon-result-01",
+      "limitations": "M1. Alert-entry date 2026-11-04 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Wise Wife ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.118
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; GAP11304; Maryland",
+      "id": "fda-cinnamon-result-02",
+      "limitations": "M1. Alert-entry date 2026-09-28 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Lior Gourmet Spices/Galil ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.18
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; Best before15.09.2027; New York, resultA",
+      "id": "fda-cinnamon-result-03",
+      "limitations": "M1. Alert-entry date 2025-12-10 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Lucky Foods ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 3.0
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; Best before15.09.2027; New York, resultB",
+      "id": "fda-cinnamon-result-04",
+      "limitations": "M1. Alert-entry date 2025-12-10 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Lucky Foods ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 4.17
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; B.NO.202102",
+      "id": "fda-cinnamon-result-05",
+      "limitations": "M1. Alert-entry date 2025-11-07 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Venzu Traders ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 3.0
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; Batch2502315; UPC609595119045",
+      "id": "fda-cinnamon-result-06",
+      "limitations": "M1. Alert-entry date 2025-10-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "DEVI ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.92
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; UPC4897055799401; EXP11.12.2026",
+      "id": "fda-cinnamon-result-07",
+      "limitations": "M1. Alert-entry date 2025-10-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "BaiLiFeng ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 10.7
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; Batch2409191; UPC15990012878",
+      "id": "fda-cinnamon-result-08",
+      "limitations": "M1. Alert-entry date 2025-10-10 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Roshni ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.268
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; UPC020914814159; bestby02/09/25",
+      "id": "fda-cinnamon-result-09",
+      "limitations": "M1. Alert-entry date 2025-10-10 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "HAETAE (HT) ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 4.6
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; Batch06 B:02; bestbyMay2026",
+      "id": "fda-cinnamon-result-10",
+      "limitations": "M1. Alert-entry date 2025-10-08 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Durra ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.44
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; UPC0688474302853;2025 alert entry",
+      "id": "fda-cinnamon-result-11",
+      "limitations": "M1. Alert-entry date 2025-10-08 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Wise Wife ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.49
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; AF-CINP/822; bestbeforeJuly2025",
+      "id": "fda-cinnamon-result-12",
+      "limitations": "M1. Alert-entry date 2025-09-12 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Jiva Organics ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.29
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; Arkansas; resultA",
+      "id": "fda-cinnamon-result-13",
+      "limitations": "M1. Alert-entry date 2024-11-01 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Super Brand ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 7.68
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; Arkansas; resultB",
+      "id": "fda-cinnamon-result-14",
+      "limitations": "M1. Alert-entry date 2024-11-01 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Super Brand ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 6.6
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; DDDLUS; Missouri",
+      "id": "fda-cinnamon-result-15",
+      "limitations": "M1. Alert-entry date 2024-08-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Asli ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.32
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; D181EX0624 / E054EX0225; Maryland; resultA",
+      "id": "fda-cinnamon-result-16",
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "El Chilar ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 3.75
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; D181EX0624 / E054EX0225; Maryland; resultB",
+      "id": "fda-cinnamon-result-17",
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "El Chilar ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 7.01
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; BESTBY12/05/25 12D8 /12D11; Missouri/Virginia; resultA",
+      "id": "fda-cinnamon-result-18",
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Marcum ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.22
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; BESTBY12/05/25 12D8 /12D11; Missouri/Virginia; resultB",
+      "id": "fda-cinnamon-result-19",
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Marcum ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.14
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; KX28223; bestbeforeOctober2026; Connecticut",
+      "id": "fda-cinnamon-result-20",
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "SWAD ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.89
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; 10A11; bestby10/06/25; California",
+      "id": "fda-cinnamon-result-21",
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Supreme Tradition ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.37
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; 082024 L1803231; Connecticut",
+      "id": "fda-cinnamon-result-22",
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Compania Indillor Orientale ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.23
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; LA02; bestbefore30/08/2025; Connecticut",
+      "id": "fda-cinnamon-result-23",
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "ALB Flavor ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 3.93
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; No code; New York",
+      "id": "fda-cinnamon-result-24",
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Shahzada ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.03
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; Bestby12/2026; New York",
+      "id": "fda-cinnamon-result-25",
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "Spice Class ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.04
+    },
+    {
+      "analyte": "Lead (total elemental concentration)",
+      "basis": "Ground cinnamon as marketed; No code; New York",
+      "id": "fda-cinnamon-result-26",
+      "limitations": "M1. Alert-entry date 2024-07-30 is not collection date. Separate printed result; lot-to-result mapping not asserted where multiple codes/results appear.",
+      "product": "La Frontera ground cinnamon",
+      "sampleDate": null,
+      "sampleSize": null,
+      "sourceIds": [
+        "fda-cinnamon-combined"
+      ],
+      "unit": "mg/kg (ppm)",
+      "value": 2.66
+    }
+  ],
+  "method": "Selected documented developments, not a census; matched Jan 1-Nov 9 yearly counts. Measurement rows are alert-selected.",
+  "milestones": [
+    [
+      "2023-06",
+      "FDA apple-juice arsenic",
+      "Final guidance"
+    ],
+    [
+      "2024-01",
+      "California AB 899 testing",
+      "Statutory duty"
+    ],
+    [
+      "2025-01",
+      "FDA baby-food lead",
+      "Final guidance"
+    ],
+    [
+      "2025-07",
+      "EU nickel: most categories",
+      "Maximum levels apply"
+    ],
+    [
+      "2026-07",
+      "EU nickel: specified cereals",
+      "Maximum levels apply"
+    ],
+    [
+      "2026-10",
+      "FDA baby-food cadmium",
+      "Draft guidance"
+    ]
+  ],
+  "regulations": [
+    {
+      "adopted": "2025-01-06",
+      "analyte": "Lead",
+      "benchmarkType": "action-level",
+      "category": "Baby-food fruits, non-root vegetables, mixtures, yogurts/custards/puddings, meats",
+      "effective": null,
+      "id": "reg-us-baby-lead-10",
+      "jurisdiction": "United States",
+      "notes": "Under-two scope and exclusions apply.",
+      "sourceIds": [
+        "reg-fda-lead-2025"
+      ],
+      "status": "final",
+      "unit": "µg/kg",
+      "value": 10
+    },
+    {
+      "adopted": "2025-01-06",
+      "analyte": "Lead",
+      "benchmarkType": "action-level",
+      "category": "Single-ingredient root-vegetable baby food",
+      "effective": null,
+      "id": "reg-us-baby-lead-root",
+      "jurisdiction": "United States",
+      "notes": "",
+      "sourceIds": [
+        "reg-fda-lead-2025"
+      ],
+      "status": "final",
+      "unit": "µg/kg",
+      "value": 20
+    },
+    {
+      "adopted": "2025-01-06",
+      "analyte": "Lead",
+      "benchmarkType": "action-level",
+      "category": "Dry infant cereals",
+      "effective": null,
+      "id": "reg-us-baby-lead-cereal",
+      "jurisdiction": "United States",
+      "notes": "",
+      "sourceIds": [
+        "reg-fda-lead-2025"
+      ],
+      "status": "final",
+      "unit": "µg/kg",
+      "value": 20
+    },
+    {
+      "adopted": "2020-08-05",
+      "analyte": "Inorganic arsenic",
+      "benchmarkType": "action-level",
+      "category": "Infant rice cereals",
+      "effective": null,
+      "id": "reg-us-rice-ias",
+      "jurisdiction": "United States",
+      "notes": "Species-specific; not total arsenic or all rice.",
+      "sourceIds": [
+        "reg-fda-arsenic-rice-2020"
+      ],
+      "status": "final",
+      "unit": "µg/kg",
+      "value": 100
+    },
+    {
+      "adopted": "2023-06-01",
+      "analyte": "Inorganic arsenic",
+      "benchmarkType": "action-level",
+      "category": "Apple juice",
+      "effective": null,
+      "id": "reg-us-juice-ias",
+      "jurisdiction": "United States",
+      "notes": "Nonbinding; enforcement considers additional factors.",
+      "sourceIds": [
+        "reg-fda-arsenic-juice-2023"
+      ],
+      "status": "final",
+      "unit": "ppb",
+      "value": 10
+    },
+    {
+      "adopted": "2007-02-16",
+      "analyte": "Methylmercury expressed as mercury",
+      "benchmarkType": "enforcement-guidance",
+      "category": "Aquatic animals, edible portion",
+      "effective": null,
+      "id": "reg-us-seafood-mehg",
+      "jurisdiction": "United States",
+      "notes": "Policy criterion is in excess of 1 ppm, composite analysis.",
+      "sourceIds": [
+        "reg-fda-mercury-cpg"
+      ],
+      "status": "final",
+      "unit": "mg/kg",
+      "value": 1
+    },
+    {
+      "adopted": null,
+      "analyte": "Arsenic",
+      "benchmarkType": "standard-of-quality",
+      "category": "Bottled water",
+      "effective": null,
+      "id": "reg-us-bottled-as",
+      "jurisdiction": "United States",
+      "notes": "Verified 2025 CFR edition; amendment check required.",
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "status": "codified-2025",
+      "unit": "mg/L",
+      "value": 0.01
+    },
+    {
+      "adopted": null,
+      "analyte": "Antimony",
+      "benchmarkType": "standard-of-quality",
+      "category": "Bottled water",
+      "effective": null,
+      "id": "reg-us-bottled-sb",
+      "jurisdiction": "United States",
+      "notes": "Verified 2025 CFR edition; amendment check required.",
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "status": "codified-2025",
+      "unit": "mg/L",
+      "value": 0.006
+    },
+    {
+      "adopted": null,
+      "analyte": "Cadmium",
+      "benchmarkType": "standard-of-quality",
+      "category": "Bottled water",
+      "effective": null,
+      "id": "reg-us-bottled-cd",
+      "jurisdiction": "United States",
+      "notes": "Verified 2025 CFR edition; amendment check required.",
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "status": "codified-2025",
+      "unit": "mg/L",
+      "value": 0.005
+    },
+    {
+      "adopted": null,
+      "analyte": "Lead",
+      "benchmarkType": "standard-of-quality",
+      "category": "Bottled water",
+      "effective": null,
+      "id": "reg-us-bottled-pb",
+      "jurisdiction": "United States",
+      "notes": "Verified 2025 CFR edition; amendment check required.",
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "status": "codified-2025",
+      "unit": "mg/L",
+      "value": 0.005
+    },
+    {
+      "adopted": null,
+      "analyte": "Mercury",
+      "benchmarkType": "standard-of-quality",
+      "category": "Bottled water",
+      "effective": null,
+      "id": "reg-us-bottled-hg",
+      "jurisdiction": "United States",
+      "notes": "Verified 2025 CFR edition; amendment check required.",
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "status": "codified-2025",
+      "unit": "mg/L",
+      "value": 0.002
+    },
+    {
+      "adopted": null,
+      "analyte": "Nickel",
+      "benchmarkType": "standard-of-quality",
+      "category": "Bottled water",
+      "effective": null,
+      "id": "reg-us-bottled-ni",
+      "jurisdiction": "United States",
+      "notes": "Verified 2025 CFR edition; amendment check required.",
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "status": "codified-2025",
+      "unit": "mg/L",
+      "value": 0.1
+    },
+    {
+      "adopted": null,
+      "analyte": "Aluminum",
+      "benchmarkType": "standard-of-quality",
+      "category": "Bottled water",
+      "effective": null,
+      "id": "reg-us-bottled-al",
+      "jurisdiction": "United States",
+      "notes": "Verified 2025 CFR edition; amendment check required. Secondary-standard table.",
+      "sourceIds": [
+        "reg-us-bottled-water-cfr-2025"
+      ],
+      "status": "codified-2025",
+      "unit": "mg/L",
+      "value": 0.2
+    },
+    {
+      "adopted": "2026-10-22",
+      "analyte": "Cadmium",
+      "benchmarkType": "proposed-action-level",
+      "category": "Fruits, vegetables excluding single-ingredient carrots, and mixtures",
+      "effective": null,
+      "id": "reg-us-draft-baby-cadmium-fv",
+      "jurisdiction": "United States",
+      "notes": "Baby-food scope; not for implementation.",
+      "sourceIds": [
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "status": "draft",
+      "unit": "µg/kg",
+      "value": 10
+    },
+    {
+      "adopted": "2026-10-22",
+      "analyte": "Cadmium",
+      "benchmarkType": "proposed-action-level",
+      "category": "Single-ingredient carrots",
+      "effective": null,
+      "id": "reg-us-draft-baby-cadmium-carrot",
+      "jurisdiction": "United States",
+      "notes": "Baby-food scope; not for implementation.",
+      "sourceIds": [
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "status": "draft",
+      "unit": "µg/kg",
+      "value": 25
+    },
+    {
+      "adopted": "2026-10-22",
+      "analyte": "Cadmium",
+      "benchmarkType": "proposed-action-level",
+      "category": "Dry infant cereals",
+      "effective": null,
+      "id": "reg-us-draft-baby-cadmium-cereal",
+      "jurisdiction": "United States",
+      "notes": "Baby-food scope; not for implementation.",
+      "sourceIds": [
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "status": "draft",
+      "unit": "µg/kg",
+      "value": 45
+    },
+    {
+      "adopted": "2026-10-22",
+      "analyte": "Cadmium",
+      "benchmarkType": "proposed-action-level",
+      "category": "Yogurts, puddings, custards",
+      "effective": null,
+      "id": "reg-us-draft-baby-cadmium-yogurt",
+      "jurisdiction": "United States",
+      "notes": "Baby-food scope; not for implementation.",
+      "sourceIds": [
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "status": "draft",
+      "unit": "µg/kg",
+      "value": 20
+    },
+    {
+      "adopted": "2026-10-22",
+      "analyte": "Cadmium",
+      "benchmarkType": "proposed-action-level",
+      "category": "Single-ingredient meats",
+      "effective": null,
+      "id": "reg-us-draft-baby-cadmium-meat",
+      "jurisdiction": "United States",
+      "notes": "Baby-food scope; not for implementation.",
+      "sourceIds": [
+        "reg-fda-cadmium-draft-2026"
+      ],
+      "status": "draft",
+      "unit": "µg/kg",
+      "value": 25
+    },
+    {
+      "adopted": null,
+      "analyte": "Relevant contaminants",
+      "benchmarkType": "manufacturer-specifications",
+      "category": "Dietary supplements",
+      "effective": null,
+      "id": "reg-us-supplement-specifications",
+      "jurisdiction": "United States",
+      "notes": "21 CFR 111.70; no common numeric value asserted.",
+      "sourceIds": [
+        "reg-fda-supplement-cgmp"
+      ],
+      "status": "in-force",
+      "unit": null,
+      "value": null
+    },
+    {
+      "adopted": "2021-06-01",
+      "analyte": "Total aflatoxins B1+B2+G1+G2",
+      "benchmarkType": "enforcement-guidance",
+      "category": "Human food; general CPG scope",
+      "effective": null,
+      "id": "reg-us-aflatoxin",
+      "jurisdiction": "United States",
+      "notes": "Greater-than criterion; original/check analyses and identity confirmation. Separate nut policies.",
+      "sourceIds": [
+        "reg-fda-aflatoxin-2021"
+      ],
+      "status": "final",
+      "unit": "µg/kg",
+      "value": 20
+    },
+    {
+      "adopted": "2010-07",
+      "analyte": "Deoxynivalenol",
+      "benchmarkType": "advisory-level",
+      "category": "Finished wheat flour, bran, germ",
+      "effective": null,
+      "id": "reg-us-don",
+      "jurisdiction": "United States",
+      "notes": "Not a raw-wheat-for-milling advisory level.",
+      "sourceIds": [
+        "reg-fda-don-2010"
+      ],
+      "status": "final",
+      "unit": "mg/kg",
+      "value": 1
+    },
+    {
+      "adopted": null,
+      "analyte": "Arsenic, cadmium, lead, mercury",
+      "benchmarkType": "testing-duty",
+      "category": "Baby food including covered supplements",
+      "effective": "2024-01-01",
+      "id": "reg-ca-ab899-testing",
+      "jurisdiction": "United States—California",
+      "notes": "Representative final-product sample; no numerical metal limit established.",
+      "sourceIds": [
+        "reg-ca-ab899-faq"
+      ],
+      "status": "in-force",
+      "unit": "frequency",
+      "value": "at least monthly"
+    },
+    {
+      "adopted": null,
+      "analyte": "Arsenic, cadmium, lead, mercury",
+      "benchmarkType": "disclosure-duty",
+      "category": "Baby food",
+      "effective": "2025-01-01",
+      "id": "reg-ca-ab899-disclosure",
+      "jurisdiction": "United States—California",
+      "notes": "Website results and identification; conditional QR-label requirements.",
+      "sourceIds": [
+        "reg-ca-ab899-faq"
+      ],
+      "status": "in-force",
+      "unit": null,
+      "value": null
+    },
+    {
+      "adopted": null,
+      "analyte": "Lead",
+      "benchmarkType": "warning-safe-harbor-MADL",
+      "category": "Relevant oral exposure",
+      "effective": null,
+      "id": "reg-ca-p65-lead-madl",
+      "jurisdiction": "United States—California",
+      "notes": "",
+      "sourceIds": [
+        "reg-oehha-safe-harbors"
+      ],
+      "status": "in-force",
+      "unit": "µg/day",
+      "value": 0.5
+    },
+    {
+      "adopted": null,
+      "analyte": "Cadmium",
+      "benchmarkType": "warning-safe-harbor-MADL",
+      "category": "Oral exposure",
+      "effective": null,
+      "id": "reg-ca-p65-cadmium-madl",
+      "jurisdiction": "United States—California",
+      "notes": "",
+      "sourceIds": [
+        "reg-oehha-safe-harbors"
+      ],
+      "status": "in-force",
+      "unit": "µg/day",
+      "value": 4.1
+    },
+    {
+      "adopted": null,
+      "analyte": "Inorganic arsenic compounds",
+      "benchmarkType": "warning-safe-harbor-NSRL",
+      "category": "Exposure except inhalation",
+      "effective": null,
+      "id": "reg-ca-p65-arsenic-nsrl",
+      "jurisdiction": "United States—California",
+      "notes": "",
+      "sourceIds": [
+        "reg-oehha-safe-harbors"
+      ],
+      "status": "in-force",
+      "unit": "µg/day",
+      "value": 10
+    },
+    {
+      "adopted": null,
+      "analyte": "Nickel (soluble compounds)",
+      "benchmarkType": "reproductive-toxicity-listing",
+      "category": "Covered exposures",
+      "effective": "2018-10-26",
+      "id": "reg-ca-p65-nickel",
+      "jurisdiction": "United States—California",
+      "notes": "Solubility >0.1 mol/L at 20 °C; not all nickel.",
+      "sourceIds": [
+        "reg-oehha-soluble-nickel"
+      ],
+      "status": "listed",
+      "unit": null,
+      "value": null
+    },
+    {
+      "adopted": "2023-04-25",
+      "analyte": "Lead",
+      "benchmarkType": "maximum-level",
+      "category": "Food supplements",
+      "effective": null,
+      "id": "reg-eu-supp-pb",
+      "jurisdiction": "European Union",
+      "notes": "",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 3.0
+    },
+    {
+      "adopted": "2023-04-25",
+      "analyte": "Cadmium",
+      "benchmarkType": "maximum-level",
+      "category": "Food supplements, general",
+      "effective": null,
+      "id": "reg-eu-supp-cd",
+      "jurisdiction": "European Union",
+      "notes": "Except qualifying ≥80% seaweed/derived-seaweed/dried-bivalve supplements.",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 1.0
+    },
+    {
+      "adopted": "2023-04-25",
+      "analyte": "Cadmium",
+      "benchmarkType": "maximum-level",
+      "category": "Qualifying ≥80% seaweed/bivalve supplements",
+      "effective": null,
+      "id": "reg-eu-supp-cd-seaweed",
+      "jurisdiction": "European Union",
+      "notes": "",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 3.0
+    },
+    {
+      "adopted": "2023-04-25",
+      "analyte": "Mercury",
+      "benchmarkType": "maximum-level",
+      "category": "Food supplements",
+      "effective": null,
+      "id": "reg-eu-supp-hg",
+      "jurisdiction": "European Union",
+      "notes": "",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 0.1
+    },
+    {
+      "adopted": "2023-04-25",
+      "analyte": "Cadmium",
+      "benchmarkType": "maximum-level",
+      "category": "Baby food; processed infant cereals",
+      "effective": null,
+      "id": "reg-eu-baby-cd",
+      "jurisdiction": "European Union",
+      "notes": "As marketed.",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 0.04
+    },
+    {
+      "adopted": "2023-04-25",
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "benchmarkType": "maximum-level",
+      "category": "Baby food",
+      "effective": null,
+      "id": "reg-eu-baby-ias",
+      "jurisdiction": "European Union",
+      "notes": "As marketed.",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 0.02
+    },
+    {
+      "adopted": "2023-04-25",
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "benchmarkType": "maximum-level",
+      "category": "Non-parboiled milled white rice",
+      "effective": null,
+      "id": "reg-eu-rice-ias",
+      "jurisdiction": "European Union",
+      "notes": "",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 0.15
+    },
+    {
+      "adopted": "2023-04-25",
+      "analyte": "Inorganic tin",
+      "benchmarkType": "maximum-level",
+      "category": "Canned food, general",
+      "effective": null,
+      "id": "reg-eu-tin-food",
+      "jurisdiction": "European Union",
+      "notes": "Wet weight; specified exceptions.",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 200
+    },
+    {
+      "adopted": "2023-04-25",
+      "analyte": "Inorganic tin",
+      "benchmarkType": "maximum-level",
+      "category": "Canned beverages, general",
+      "effective": null,
+      "id": "reg-eu-tin-drink",
+      "jurisdiction": "European Union",
+      "notes": "Wet weight; specified exceptions.",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 100
+    },
+    {
+      "adopted": "2023-04-25",
+      "analyte": "Inorganic tin",
+      "benchmarkType": "maximum-level",
+      "category": "Canned baby food and infant cereals",
+      "effective": null,
+      "id": "reg-eu-tin-baby",
+      "jurisdiction": "European Union",
+      "notes": "Excludes dried/powdered; as marketed.",
+      "sourceIds": [
+        "reg-eu-2023-915"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 50
+    },
+    {
+      "adopted": null,
+      "analyte": "Cadmium",
+      "benchmarkType": "maximum-level",
+      "category": "Milk chocolate <30% dry cocoa solids",
+      "effective": null,
+      "id": "reg-eu-cd-chocolate-low",
+      "jurisdiction": "European Union",
+      "notes": "",
+      "sourceIds": [
+        "reg-eu-consolidated-2026"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 0.1
+    },
+    {
+      "adopted": null,
+      "analyte": "Cadmium",
+      "benchmarkType": "maximum-level",
+      "category": "Chocolate <50% cocoa solids; milk chocolate ≥30%",
+      "effective": null,
+      "id": "reg-eu-cd-chocolate-mid",
+      "jurisdiction": "European Union",
+      "notes": "",
+      "sourceIds": [
+        "reg-eu-consolidated-2026"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 0.3
+    },
+    {
+      "adopted": null,
+      "analyte": "Cadmium",
+      "benchmarkType": "maximum-level",
+      "category": "Chocolate ≥50% cocoa solids",
+      "effective": null,
+      "id": "reg-eu-cd-chocolate-high",
+      "jurisdiction": "European Union",
+      "notes": "",
+      "sourceIds": [
+        "reg-eu-consolidated-2026"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 0.8
+    },
+    {
+      "adopted": null,
+      "analyte": "Cadmium",
+      "benchmarkType": "maximum-level",
+      "category": "Consumer cocoa powder, specified uses",
+      "effective": null,
+      "id": "reg-eu-cd-cocoa-powder",
+      "jurisdiction": "European Union",
+      "notes": "",
+      "sourceIds": [
+        "reg-eu-consolidated-2026"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 0.6
+    },
+    {
+      "adopted": "2024-07-30",
+      "analyte": "Nickel",
+      "benchmarkType": "maximum-level",
+      "category": "Cereals, general",
+      "effective": "2026-07-01",
+      "id": "reg-eu-nickel-cereal",
+      "jurisdiction": "European Union",
+      "notes": "Annex category exclusions and transition provision apply.",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 0.8
+    },
+    {
+      "adopted": "2024-07-30",
+      "analyte": "Nickel",
+      "benchmarkType": "maximum-level",
+      "category": "Oat grains without inedible husk",
+      "effective": "2026-07-01",
+      "id": "reg-eu-nickel-oats",
+      "jurisdiction": "European Union",
+      "notes": "Annex category exclusions and transition provision apply.",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 5.0
+    },
+    {
+      "adopted": "2024-07-30",
+      "analyte": "Nickel",
+      "benchmarkType": "maximum-level",
+      "category": "Consumer cocoa powder, specified uses",
+      "effective": "2025-07-01",
+      "id": "reg-eu-nickel-cocoa",
+      "jurisdiction": "European Union",
+      "notes": "Annex category exclusions and transition provision apply.",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 15
+    },
+    {
+      "adopted": "2024-07-30",
+      "analyte": "Nickel",
+      "benchmarkType": "maximum-level",
+      "category": "Baby food, except specified juices",
+      "effective": "2025-07-01",
+      "id": "reg-eu-nickel-baby",
+      "jurisdiction": "European Union",
+      "notes": "Annex category exclusions and transition provision apply.",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 0.5
+    },
+    {
+      "adopted": "2024-07-30",
+      "analyte": "Nickel",
+      "benchmarkType": "maximum-level",
+      "category": "Processed cereal-based infant food",
+      "effective": "2025-07-01",
+      "id": "reg-eu-nickel-infant-cereal",
+      "jurisdiction": "European Union",
+      "notes": "Annex category exclusions and transition provision apply.",
+      "sourceIds": [
+        "reg-eu-2024-1987"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 3.0
+    },
+    {
+      "adopted": null,
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "benchmarkType": "maximum-level",
+      "category": "Polished white rice",
+      "effective": null,
+      "id": "reg-canada-white-rice",
+      "jurisdiction": "Canada",
+      "notes": "",
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "status": "in-force",
+      "unit": "ppm",
+      "value": 0.2
+    },
+    {
+      "adopted": null,
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "benchmarkType": "maximum-level",
+      "category": "Husked brown rice",
+      "effective": null,
+      "id": "reg-canada-brown-rice",
+      "jurisdiction": "Canada",
+      "notes": "",
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "status": "in-force",
+      "unit": "ppm",
+      "value": 0.35
+    },
+    {
+      "adopted": null,
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "benchmarkType": "maximum-level",
+      "category": "Rice-based foods for infants/young children",
+      "effective": null,
+      "id": "reg-canada-infant-rice",
+      "jurisdiction": "Canada",
+      "notes": "",
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "status": "in-force",
+      "unit": "ppm",
+      "value": 0.1
+    },
+    {
+      "adopted": null,
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "benchmarkType": "maximum-level",
+      "category": "Fruit juice/nectar except grape",
+      "effective": null,
+      "id": "reg-canada-juice",
+      "jurisdiction": "Canada",
+      "notes": "As consumed.",
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "status": "in-force",
+      "unit": "ppm",
+      "value": 0.01
+    },
+    {
+      "adopted": null,
+      "analyte": "Inorganic arsenic As(III)+As(V)",
+      "benchmarkType": "maximum-level",
+      "category": "Grape juice/nectar",
+      "effective": null,
+      "id": "reg-canada-grape",
+      "jurisdiction": "Canada",
+      "notes": "As consumed.",
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "status": "in-force",
+      "unit": "ppm",
+      "value": 0.03
+    },
+    {
+      "adopted": null,
+      "analyte": "Lead",
+      "benchmarkType": "maximum-level",
+      "category": "Infant formula",
+      "effective": null,
+      "id": "reg-canada-formula-pb",
+      "jurisdiction": "Canada",
+      "notes": "As consumed.",
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "status": "in-force",
+      "unit": "ppm",
+      "value": 0.01
+    },
+    {
+      "adopted": null,
+      "analyte": "Lead",
+      "benchmarkType": "maximum-level",
+      "category": "Fruit juice/nectar",
+      "effective": null,
+      "id": "reg-canada-juice-pb",
+      "jurisdiction": "Canada",
+      "notes": "As consumed.",
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "status": "in-force",
+      "unit": "ppm",
+      "value": 0.05
+    },
+    {
+      "adopted": null,
+      "analyte": "Tin",
+      "benchmarkType": "maximum-level",
+      "category": "Canned foods",
+      "effective": null,
+      "id": "reg-canada-tin",
+      "jurisdiction": "Canada",
+      "notes": "Species not narrowed by this list.",
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "status": "in-force",
+      "unit": "ppm",
+      "value": 250
+    },
+    {
+      "adopted": null,
+      "analyte": "Aflatoxin",
+      "benchmarkType": "maximum-level",
+      "category": "Nuts/nut products",
+      "effective": null,
+      "id": "reg-canada-aflatoxin",
+      "jurisdiction": "Canada",
+      "notes": "Nut meat portion.",
+      "sourceIds": [
+        "reg-canada-list-2026"
+      ],
+      "status": "in-force",
+      "unit": "ppb",
+      "value": 15
+    },
+    {
+      "adopted": null,
+      "analyte": "Mercury",
+      "benchmarkType": "maximum-level",
+      "category": "Retail fish, general edible portion",
+      "effective": null,
+      "id": "reg-canada-fish-hg",
+      "jurisdiction": "Canada",
+      "notes": "Six listed exceptions; species not narrowed to methylmercury.",
+      "sourceIds": [
+        "reg-canada-ml-2026"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 0.5
+    },
+    {
+      "adopted": null,
+      "analyte": "Mercury",
+      "benchmarkType": "maximum-level",
+      "category": "Escolar, orange roughy, marlin, fresh/frozen tuna, shark, swordfish",
+      "effective": null,
+      "id": "reg-canada-fish-hg-exceptions",
+      "jurisdiction": "Canada",
+      "notes": "Edible portion; advisory consumption guidance is separate.",
+      "sourceIds": [
+        "reg-canada-ml-2026"
+      ],
+      "status": "in-force",
+      "unit": "mg/kg",
+      "value": 1
+    },
+    {
+      "adopted": "2015-05-01",
+      "analyte": "Lead",
+      "benchmarkType": "daily-intake-acceptance",
+      "category": "Adult natural health products",
+      "effective": null,
+      "id": "reg-canada-nhp-lead",
+      "jurisdiction": "Canada",
+      "notes": "Strictly less than; Table 1 also gives <0.14 µg/kg body weight/day.",
+      "sourceIds": [
+        "reg-canada-nhp-2015"
+      ],
+      "status": "guidance",
+      "unit": "µg/day",
+      "value": 10
+    },
+    {
+      "adopted": "2015-05-01",
+      "analyte": "Cadmium",
+      "benchmarkType": "daily-intake-acceptance",
+      "category": "Adult natural health products",
+      "effective": null,
+      "id": "reg-canada-nhp-cadmium",
+      "jurisdiction": "Canada",
+      "notes": "Strictly less than; Table 1 also gives <0.09 µg/kg body weight/day.",
+      "sourceIds": [
+        "reg-canada-nhp-2015"
+      ],
+      "status": "guidance",
+      "unit": "µg/day",
+      "value": 6
+    },
+    {
+      "adopted": "2015-05-01",
+      "analyte": "Inorganic arsenic",
+      "benchmarkType": "daily-intake-acceptance",
+      "category": "Adult natural health products",
+      "effective": null,
+      "id": "reg-canada-nhp-ias",
+      "jurisdiction": "Canada",
+      "notes": "Strictly less than; alternative total-As pathway <10 µg/day and organic-As <1.4 mg/day.",
+      "sourceIds": [
+        "reg-canada-nhp-2015"
+      ],
+      "status": "guidance",
+      "unit": "µg/day",
+      "value": 2.1
+    },
+    {
+      "adopted": null,
+      "analyte": "Lead",
+      "benchmarkType": "proposed-daily-intake",
+      "category": "Natural health products",
+      "effective": null,
+      "id": "reg-canada-nhp-draft-lead",
+      "jurisdiction": "Canada",
+      "notes": "Strictly less than; consultation draft, not a final replacement.",
+      "sourceIds": [
+        "reg-canada-nhp-draft-2026"
+      ],
+      "status": "draft",
+      "unit": "µg/day",
+      "value": 5
+    },
+    {
+      "adopted": null,
+      "analyte": "Deoxynivalenol",
+      "benchmarkType": "maximum-level",
+      "category": "Specified infant foods",
+      "effective": null,
+      "id": "reg-gb-don-baby",
+      "jurisdiction": "Great Britain",
+      "notes": "Regulator comparison dated May 2026; full food-category legal text controls.",
+      "sourceIds": [
+        "reg-scotland-pbpp-2026"
+      ],
+      "status": "in-force",
+      "unit": "µg/kg",
+      "value": 200
+    },
+    {
+      "adopted": null,
+      "analyte": "Deoxynivalenol",
+      "benchmarkType": "maximum-level",
+      "category": "Specified infant foods",
+      "effective": null,
+      "id": "reg-eu-don-baby",
+      "jurisdiction": "European Union and Northern Ireland",
+      "notes": "Regulator comparison dated May 2026; full food-category legal text controls.",
+      "sourceIds": [
+        "reg-scotland-pbpp-2026"
+      ],
+      "status": "in-force",
+      "unit": "µg/kg",
+      "value": 150
+    }
+  ],
+  "sources": [
+    {
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Institute of Contaminant Standards"
+      },
+      "href": "https://contaminantstandards.com/",
+      "id": "eco-ics-home",
+      "label": "Institute of Contaminant Standards. (n.d.). Institute of Contaminant Standards."
+    },
+    {
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Governance"
+      },
+      "href": "https://contaminantstandards.com/governance",
+      "id": "eco-ics-governance",
+      "label": "Institute of Contaminant Standards. (n.d.). Governance."
+    },
+    {
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "2026, April 24",
+        "italicTitle": true,
+        "title": "About"
+      },
+      "href": "https://heavymetalindex.com/about",
+      "id": "eco-hmi-about",
+      "label": "Pendergrass, K.. (2026, April 24). About."
+    },
+    {
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "2026, April 24",
+        "italicTitle": true,
+        "title": "Methodology"
+      },
+      "href": "https://heavymetalindex.com/methodology",
+      "id": "eco-hmi-methodology",
+      "label": "Pendergrass, K.. (2026, April 24). Methodology."
+    },
+    {
+      "apa": {
+        "authors": "Heavy Metal Tested & Certified",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "HMTc standards"
+      },
+      "href": "https://heavymetalcertified.com/standards",
+      "id": "eco-hmtc-standards",
+      "label": "Heavy Metal Tested & Certified. (n.d.). HMTc standards."
+    },
+    {
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Program structure"
+      },
+      "href": "https://heavymetalcertified.com/program/structure",
+      "id": "eco-hmtc-structure",
+      "label": "Pendergrass, K.. (n.d.). Program structure."
+    },
+    {
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "2026, August 20",
+        "italicTitle": true,
+        "title": "The readiness pathway"
+      },
+      "href": "https://heavymetalcertified.com/program/readiness",
+      "id": "eco-hmtc-readiness",
+      "label": "Pendergrass, K.. (2026, August 20). The readiness pathway."
+    },
+    {
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "2026, August 20",
+        "italicTitle": true,
+        "title": "Corrective action"
+      },
+      "href": "https://heavymetalcertified.com/program/corrective-action",
+      "id": "eco-hmtc-corrective",
+      "label": "Pendergrass, K.. (2026, August 20). Corrective action."
+    },
+    {
+      "apa": {
+        "authors": "Pendergrass, K.",
+        "date": "2026, August 20",
+        "italicTitle": true,
+        "title": "Testing should create a plan, not a trap"
+      },
+      "href": "https://heavymetalcertified.com/for-brands",
+      "id": "eco-hmtc-brands",
+      "label": "Pendergrass, K.. (2026, August 20). Testing should create a plan, not a trap."
+    },
+    {
+      "apa": {
+        "authors": "Heavy Metal Tested & Certified",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Verify a certificate"
+      },
+      "href": "https://heavymetalcertified.com/verify",
+      "id": "eco-hmtc-verify",
+      "label": "Heavy Metal Tested & Certified. (n.d.). Verify a certificate."
+    },
+    {
+      "apa": {
+        "authors": "Heavy Metal Tested & Certified",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Apply for certification"
+      },
+      "href": "https://heavymetalcertified.com/apply",
+      "id": "eco-hmtc-apply",
+      "label": "Heavy Metal Tested & Certified. (n.d.). Apply for certification."
+    },
+    {
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "2026, August 29",
+        "italicTitle": true,
+        "title": "What is a TECRID?"
+      },
+      "href": "https://tecrid.com/what-is-a-tecrid",
+      "id": "eco-tecrid-explained",
+      "label": "Institute of Contaminant Standards. (2026, August 29). What is a TECRID?."
+    },
+    {
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "TECRID for laboratories: Issue verifiable laboratory reports"
+      },
+      "href": "https://tecrid.com/for-laboratories",
+      "id": "eco-tecrid-labs",
+      "label": "Institute of Contaminant Standards. (n.d.). TECRID for laboratories: Issue verifiable laboratory reports."
+    },
+    {
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "TECRID for brands and ingredient suppliers: Verifiable COA portfolios"
+      },
+      "href": "https://tecrid.com/for-brands",
+      "id": "eco-tecrid-brands",
+      "label": "Institute of Contaminant Standards. (n.d.). TECRID for brands and ingredient suppliers: Verifiable COA portfolios."
+    },
+    {
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "TECRID for certifiers, retailers and regulators: Structured laboratory evidence"
+      },
+      "href": "https://tecrid.com/for-certifiers-retailers",
+      "id": "eco-tecrid-recipients",
+      "label": "Institute of Contaminant Standards. (n.d.). TECRID for certifiers, retailers and regulators: Structured laboratory evidence."
+    },
+    {
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "TEC Registry API: Canonicalize, sign, issue, resolve"
+      },
+      "href": "https://tecrid.com/developers",
+      "id": "eco-tecrid-api",
+      "label": "Institute of Contaminant Standards. (n.d.). TEC Registry API: Canonicalize, sign, issue, resolve."
+    },
+    {
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Join TECRID"
+      },
+      "href": "https://tecrid.com/join",
+      "id": "eco-tecrid-join",
+      "label": "Institute of Contaminant Standards. (n.d.). Join TECRID."
+    },
+    {
+      "apa": {
+        "authors": "Institute of Contaminant Standards",
+        "date": "2026, August 29",
+        "italicTitle": true,
+        "title": "TECRID privacy and data governance"
+      },
+      "href": "https://tecrid.com/privacy",
+      "id": "eco-tecrid-privacy",
+      "label": "Institute of Contaminant Standards. (2026, August 29). TECRID privacy and data governance."
+    },
+    {
+      "apa": {
+        "authors": "Verified Lot Exchange",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Know what is in the lot before you buy it"
+      },
+      "href": "https://vle.exchange/",
+      "id": "eco-vle-home",
+      "label": "Verified Lot Exchange. (n.d.). Know what is in the lot before you buy it."
+    },
+    {
+      "apa": {
+        "authors": "Verified Lot Exchange",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "How does this work?"
+      },
+      "href": "https://vle.exchange/how-it-works",
+      "id": "eco-vle-how",
+      "label": "Verified Lot Exchange. (n.d.). How does this work?."
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2024, March 6",
+        "italicTitle": true,
+        "title": "FDA alert concerning certain cinnamon products due to presence of elevated levels of lead"
+      },
+      "href": "https://www.fda.gov/food/alerts-advisories-safety-information/fda-alert-concerning-certain-cinnamon-products-due-presence-elevated-levels-lead",
+      "id": "fda-cinnamon-2024-initial",
+      "label": "FDA: first ground cinnamon alert"
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2026, November 4",
+        "italicTitle": true,
+        "title": "More ground cinnamon products added to FDA public health alert due to presence of elevated levels of lead"
+      },
+      "href": "https://www.fda.gov/food/alerts-advisories-safety-information/more-ground-cinnamon-products-added-fda-public-health-alert-due-presence-elevated-levels-lead",
+      "id": "fda-cinnamon-combined",
+      "label": "FDA: combined cinnamon alert, updated November 4, 2026"
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Investigation of elevated lead & chromium levels: Cinnamon applesauce pouches (November 2023)"
+      },
+      "href": "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-elevated-lead-chromium-levels-cinnamon-applesauce-pouches-november-2023",
+      "id": "fda-applesauce-investigation",
+      "label": "FDA: cinnamon applesauce investigation"
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Post-incident response activities: Elevated lead and chromium levels in cinnamon applesauce pouches"
+      },
+      "href": "https://www.fda.gov/food/outbreaks-foodborne-illness/post-incident-response-activities-elevated-lead-and-chromium-levels-cinnamon-applesauce-pouches",
+      "id": "fda-applesauce-post-incident",
+      "label": "FDA: applesauce post-incident response"
+    },
+    {
+      "apa": {
+        "authors": "Centers for Disease Control and Prevention",
+        "date": "2025, April 17",
+        "italicTitle": true,
+        "title": "Investigation of lead and chromium exposure after consumption of contaminated cinnamon-containing applesauce — United States, November 2023–April 2024"
+      },
+      "href": "https://www.cdc.gov/mmwr/volumes/74/wr/mm7414a2.htm",
+      "id": "cdc-applesauce-mmwr-2025",
+      "label": "CDC: investigation of the applesauce exposure event"
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2024, June 11",
+        "italicTitle": true,
+        "title": "Dollar Tree Inc. — 674301 — 06/11/2024"
+      },
+      "href": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dollar-tree-inc-674301-06112024",
+      "id": "fda-dollar-tree-warning-2024",
+      "label": "FDA: Dollar Tree recall execution warning"
+    },
+    {
+      "apa": {
+        "authors": "U.S. Court of Appeals for the Fifth Circuit",
+        "date": "2024, May 28",
+        "italicTitle": true,
+        "title": "Palmquist v. Hain Celestial Group, Inc., No. 23-40197, 103 F.4th 294"
+      },
+      "href": "https://www.ca5.uscourts.gov/opinions/pub/23/23-40197-CV0.pdf",
+      "id": "palmquist-ca5-2024",
+      "label": "Fifth Circuit: Palmquist, No. 23-40197"
+    },
+    {
+      "apa": {
+        "authors": "Supreme Court of the United States",
+        "date": "2026, February 24",
+        "italicTitle": true,
+        "title": "The Hain Celestial Group, Inc. v. Palmquist, No. 24-724, 607 U.S. ___"
+      },
+      "href": "https://www.supremecourt.gov/opinions/25pdf/24-724_igdj.pdf",
+      "id": "palmquist-scotus-2026",
+      "label": "Supreme Court: Hain Celestial v. Palmquist"
+    },
+    {
+      "apa": {
+        "authors": "Supreme Court of the United States",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Docket for 24-724: The Hain Celestial Group, Inc. v. Palmquist"
+      },
+      "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-724.html",
+      "id": "palmquist-scotus-docket",
+      "label": "Supreme Court docket 24-724"
+    },
+    {
+      "apa": {
+        "authors": "The Hain Celestial Group, Inc.",
+        "date": "2026, September 14",
+        "italicTitle": true,
+        "title": "Annual report on Form 10-K for the fiscal year ended June 30, 2026"
+      },
+      "href": "https://www.sec.gov/Archives/edgar/data/910406/000119312526390505/hain-20260630.htm",
+      "id": "hain-2026-10k",
+      "label": "Hain: FY2026 SEC Form 10-K"
+    },
+    {
+      "apa": {
+        "authors": "U.S. Securities and Exchange Commission",
+        "date": "2026, September 14",
+        "italicTitle": true,
+        "title": "Filing detail: Hain Celestial Group Inc., accession 0001193125-26-390505"
+      },
+      "href": "https://www.sec.gov/Archives/edgar/data/910406/000119312526390505/0001193125-26-390505-index.htm",
+      "id": "hain-2026-edgar-index",
+      "label": "SEC: Hain FY2026 filing record"
+    },
+    {
+      "apa": {
+        "authors": "Martineau, P.",
+        "date": "2025, October 14",
+        "italicTitle": true,
+        "title": "Protein powders and shakes contain high levels of lead"
+      },
+      "href": "https://www.consumerreports.org/lead/protein-powders-and-shakes-contain-high-levels-of-lead-a4206364640/",
+      "id": "cr-protein-2025",
+      "label": "Consumer Reports: 2025 protein investigation"
+    },
+    {
+      "apa": {
+        "authors": "Consumer Reports",
+        "date": "2025, October",
+        "italicTitle": true,
+        "title": "Test methodology: Heavy metals in protein supplements"
+      },
+      "href": "https://article.images.consumerreports.org/image/upload/v1761140939/prod/content/dam/CRO-Images-2025/Special%20Projects/Consumer-Reports-Protein-Powders-and-Shakes-Contain-High-Levels-of-Lead-Methodology-Test-Results-v2.pdf",
+      "id": "cr-protein-methods-2025",
+      "label": "Consumer Reports: protein methods and numerical results"
+    },
+    {
+      "apa": {
+        "authors": "Healthy Babies Bright Futures",
+        "date": "2025, May 27",
+        "italicTitle": true,
+        "title": "What’s in your family’s rice?"
+      },
+      "href": "https://hbbf.org/sites/default/files/2025-05/Arsenic-in-Rice-Report_May2025_R6_SECURED.pdf",
+      "id": "hbbf-rice-2025",
+      "label": "HBBF: rice report and full sample appendix"
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2026",
+        "italicTitle": true,
+        "title": "FDA’s infant formula product testing results"
+      },
+      "href": "https://www.fda.gov/food/infant-formula-homepage/fdas-infant-formula-product-testing-results",
+      "id": "fda-formula-market-basket-2026",
+      "label": "FDA: 2023–2025 infant formula results"
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2026",
+        "italicTitle": true,
+        "title": "FDA’s testing of infant formula"
+      },
+      "href": "https://www.fda.gov/food/infant-formula-homepage/fdas-testing-infant-formula",
+      "id": "fda-formula-testing-2026",
+      "label": "FDA: formula testing and newer surveys"
+    },
+    {
+      "apa": {
+        "authors": "Publix Super Markets, Inc.",
+        "date": "2025, May 9",
+        "italicTitle": true,
+        "title": "Publix voluntarily recalls GreenWise Pear, Kiwi, Spinach & Pea baby food pouches due to lead"
+      },
+      "href": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/publix-voluntarily-recalls-greenwise-pear-kiwi-spinach-pea-baby-food-pouches-due-lead",
+      "id": "publix-greenwise-recall-2025",
+      "label": "Publix: GreenWise baby food recall"
+    },
+    {
+      "apa": {
+        "authors": "New York Wholesale Group",
+        "date": "2025, March 10",
+        "italicTitle": true,
+        "title": "New York Wholesale Group recalls Zaarah Herbals Rasayan Churan, Gurmar Powder, Vasaka Powder and Bhringraj Powder because of possible health risk"
+      },
+      "href": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/new-york-wholesale-group-recalls-zaarah-herbals-rasayan-churan-zaarah-herbals-gurmar-powder-zaarah",
+      "id": "zaarah-recall-2025",
+      "label": "New York Wholesale Group: Zaarah herbal powder recall"
+    },
+    {
+      "apa": {
+        "authors": "Connecticut Department of Consumer Protection",
+        "date": "2025, March",
+        "italicTitle": true,
+        "title": "Consumer Protection, CAES investigation sparks FDA recall for Zaarah Herbals powders"
+      },
+      "href": "https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2025-news-releases/investigation-sparks-fda-recall-for-zaarah-herbals-powders",
+      "id": "ct-zaarah-investigation-2025",
+      "label": "Connecticut: original Zaarah investigation"
+    },
+    {
+      "apa": {
+        "authors": "CVS Pharmacy, Inc.",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Dropship terms and conditions, Appendix 3: Tested to Be Trusted program"
+      },
+      "href": "https://cvssuppliers.com/sites/launch/files/2025-07/CVS%20Dropship%20T%26C%20FINAL.pdf",
+      "id": "cvs-supplier-ttbt-2025",
+      "label": "CVS supplier terms: testing requirements and limits"
+    },
+    {
+      "apa": {
+        "authors": "CVS Health",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Healthy business: Product integrity"
+      },
+      "href": "https://www.cvshealth.com/impact/healthy-business.html",
+      "id": "cvs-program-current",
+      "label": "CVS Health: current testing program description"
+    },
+    {
+      "apa": {
+        "authors": "CVS Pharmacy",
+        "date": "2024, July 12",
+        "italicTitle": true,
+        "title": "CVS Health Natural Fiber Supplement 100% Psyllium: Product information"
+      },
+      "href": "https://www.cvs.com/content/dam/enterprise/cvsretail/help-assets/recall_pdf/Final-CVS%20Health%20Psyllium%20Fiber%20Supplement%20SKU%20689581.pdf",
+      "id": "cvs-psyllium-withdrawal-2024",
+      "label": "CVS: withdrawal for failure to meet testing program"
+    },
+    {
+      "apa": {
+        "authors": "Amazon Seller Central",
+        "date": "2024",
+        "italicTitle": true,
+        "title": "Listings Lounge: New requirements for dietary supplements"
+      },
+      "href": "https://sellercentral.amazon.com/seller-forums/discussions/t/3c89099d-06aa-453f-95a6-a2eea54260ab",
+      "id": "amazon-supplement-rollout-2024",
+      "label": "Amazon: supplement TIC policy rollout"
+    },
+    {
+      "apa": {
+        "authors": "Amazon Seller Central",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Dietary supplements"
+      },
+      "href": "https://sellercentral.amazon.com/help/hub/reference/external/G201829010",
+      "id": "amazon-supplement-policy-current",
+      "label": "Amazon: dietary supplement seller policy"
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2024, July 9",
+        "italicTitle": true,
+        "title": "Formulation Technology, Inc. — 672905 — 07/09/2024"
+      },
+      "href": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/formulation-technology-inc-672905-07092024",
+      "id": "fda-formulation-warning-2024",
+      "label": "FDA: supplement manufacturer specification deficiencies"
+    },
+    {
+      "apa": {
+        "authors": "Hands, J. M., Anderson, M. L., Cooperman, T., Balsky, J. E., & Frame, L. A.",
+        "date": "2024, July 31",
+        "italicTitle": true,
+        "title": "A multi-year heavy metal analysis of 72 dark chocolate and cocoa products in the USA"
+      },
+      "href": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1366231/pdf",
+      "id": "hands-cocoa-study-2024",
+      "label": "Original cocoa research: selection and benchmark limitations"
+    },
+    {
+      "apa": {
+        "authors": "U.S. District Court for the Southern District of California",
+        "date": "2024, August 15",
+        "italicTitle": true,
+        "title": "Grausz v. The Hershey Company, No. 3:23-cv-00028-AJB-SBC, Document51"
+      },
+      "href": "https://law.justia.com/cases/federal/district-courts/california/casdce/3:2023cv00028/750139/51/",
+      "id": "grausz-hershey-order-2024",
+      "label": "Hershey litigation: actual August2024 order"
+    },
+    {
+      "apa": {
+        "authors": "Superior Court of California, County of Marin",
+        "date": "2026, February 6",
+        "italicTitle": true,
+        "title": "Keep America Safe and Beautiful v. Ancestral Supplements, LLC, No. CV0005181: Filed judgment and consent-judgment document"
+      },
+      "href": "https://oag.ca.gov/system/files/prop65/judgments/2024-04858J5731.pdf",
+      "id": "ancestral-prop65-filed-2026",
+      "label": "Supplement litigation: filed consent-judgment document"
+    },
+    {
+      "apa": {
+        "authors": "Canadian Food Inspection Agency",
+        "date": "2026",
+        "italicTitle": true,
+        "title": "Toxic metals in selected foods — April1, 2023, to March31, 2024"
+      },
+      "href": "https://publications.gc.ca/collections/collection_2026/acia-cfia/A104-247-1-2026-eng.pdf",
+      "id": "cfia-cassava-2026",
+      "label": "Canada comparison: cassava surveillance"
+    },
+    {
+      "apa": {
+        "authors": "Loria, K.",
+        "date": "2025, May 8",
+        "italicTitle": true,
+        "title": "Cassava flour, chips, bread, and more contain high levels of lead"
+      },
+      "href": "https://www.consumerreports.org/health/food-contaminants/cassava-flour-chips-bread-more-contain-high-levels-of-lead-a7817220954/",
+      "id": "cr-cassava-2025",
+      "label": "Consumer Reports: U.S. cassava-product investigation"
+    },
+    {
+      "apa": {
+        "authors": "Consumer Reports",
+        "date": "2023, October 25",
+        "italicTitle": true,
+        "title": "Consumer Reports urges Hershey’s to get heavy metals out of chocolate products"
+      },
+      "href": "https://www.consumerreports.org/media-room/press-releases/2023/10/consumer-reports-urges-hersheys-to-get-heavy-metals-out-of-chocolate-products/",
+      "id": "cr-chocolate-2023",
+      "label": "Consumer Reports: October2023 chocolate testing announcement"
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2025, January 6",
+        "italicTitle": true,
+        "title": "FDA issues final guidance for industry on action levels for lead in processed food intended for babies and young children"
+      },
+      "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-guidance-industry-action-levels-lead-processed-food-intended-babies-and-young",
+      "id": "reg-fda-lead-2025",
+      "label": "U.S. Food and Drug Administration. (2025, January 6). FDA issues final guidance for industry on action levels for lead in processed food intended for babies and young children."
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2026, October",
+        "italicTitle": true,
+        "title": "Action levels for cadmium in processed food intended for babies and young children: Draft guidance for industry"
+      },
+      "href": "https://www.fda.gov/media/195793/download",
+      "id": "reg-fda-cadmium-draft-2026",
+      "label": "U.S. Food and Drug Administration. (2026, October). Action levels for cadmium in processed food intended for babies and young children: Draft guidance for industry."
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2026, October 22",
+        "italicTitle": true,
+        "title": "FDA advances Closer to Zero initiative to safeguard food for children"
+      },
+      "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-advances-closer-zero-initiative-safeguard-food-children",
+      "id": "reg-fda-ctz-2026",
+      "label": "U.S. Food and Drug Administration. (2026, October 22). FDA advances Closer to Zero initiative to safeguard food for children."
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2020, August 5",
+        "italicTitle": true,
+        "title": "FDA issues final guidance for industry on action level for inorganic arsenic in infant rice cereals"
+      },
+      "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-guidance-industry-action-level-inorganic-arsenic-infant-rice-cereals",
+      "id": "reg-fda-arsenic-rice-2020",
+      "label": "U.S. Food and Drug Administration. (2020, August 5). FDA issues final guidance for industry on action level for inorganic arsenic in infant rice cereals."
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2023, June 1",
+        "italicTitle": true,
+        "title": "FDA issues final guidance to industry on action level for inorganic arsenic in apple juice"
+      },
+      "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-guidance-industry-action-level-inorganic-arsenic-apple-juice",
+      "id": "reg-fda-arsenic-juice-2023",
+      "label": "U.S. Food and Drug Administration. (2023, June 1). FDA issues final guidance to industry on action level for inorganic arsenic in apple juice."
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2007, February 16",
+        "italicTitle": true,
+        "title": "CPG Sec. 540.600: Fish, shellfish, crustaceans and other aquatic animals—Fresh, frozen or processed—Methyl mercury"
+      },
+      "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-540600-fish-shellfish-crustaceans-and-other-aquatic-animals-fresh-frozen-or-processed-methyl",
+      "id": "reg-fda-mercury-cpg",
+      "label": "U.S. Food and Drug Administration. (2007, February 16). CPG Sec. 540.600: Fish, shellfish, crustaceans and other aquatic animals—Fresh, frozen or processed—Methyl mercury."
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2010, December",
+        "italicTitle": true,
+        "title": "Small entity compliance guide: Current good manufacturing practice in manufacturing, packaging, labeling, or holding operations for dietary supplements"
+      },
+      "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-current-good-manufacturing-practice-manufacturing-packaging-labeling",
+      "id": "reg-fda-supplement-cgmp",
+      "label": "U.S. Food and Drug Administration. (2010, December). Small entity compliance guide: Current good manufacturing practice in manufacturing, packaging, labeling, or holding operations for dietary supplements."
+    },
+    {
+      "apa": {
+        "authors": "Office of the Federal Register",
+        "date": "2025, April 1",
+        "italicTitle": true,
+        "title": "21 C.F.R. § 165.110: Bottled water"
+      },
+      "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/pdf/CFR-2025-title21-vol2-sec165-110.pdf",
+      "id": "reg-us-bottled-water-cfr-2025",
+      "label": "Office of the Federal Register. (2025, April 1). 21 C.F.R. § 165.110: Bottled water."
+    },
+    {
+      "apa": {
+        "authors": "California Department of Public Health",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Assembly Bill (AB) 899: Food safety—Baby food: Frequently asked questions"
+      },
+      "href": "https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/AB899FAQ.aspx",
+      "id": "reg-ca-ab899-faq",
+      "label": "California Department of Public Health. (n.d.). Assembly Bill (AB) 899: Food safety—Baby food: Frequently asked questions."
+    },
+    {
+      "apa": {
+        "authors": "Office of Environmental Health Hazard Assessment",
+        "date": "2019, May 2",
+        "italicTitle": true,
+        "title": "Proposition 65 definition of nickel (soluble compounds)"
+      },
+      "href": "https://oehha.ca.gov/proposition-65/crnr/proposition-65-definition-nickel-soluble-compounds",
+      "id": "reg-oehha-soluble-nickel",
+      "label": "Office of Environmental Health Hazard Assessment. (2019, May 2). Proposition 65 definition of nickel (soluble compounds)."
+    },
+    {
+      "apa": {
+        "authors": "Office of Environmental Health Hazard Assessment",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Proposition 65 no significant risk levels (NSRLs) and maximum allowable dose levels (MADLs)"
+      },
+      "href": "https://oehha.ca.gov/proposition-65/general-info/proposition-65-no-significant-risk-levels-nsrls-and-maximum-allowable-dose-levels-madls",
+      "id": "reg-oehha-safe-harbors",
+      "label": "Office of Environmental Health Hazard Assessment. (n.d.). Proposition 65 no significant risk levels (NSRLs) and maximum allowable dose levels (MADLs)."
+    },
+    {
+      "apa": {
+        "authors": "European Commission",
+        "date": "2023, April 25",
+        "italicTitle": true,
+        "title": "Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food and repealing Regulation (EC) No 1881/2006"
+      },
+      "href": "https://eur-lex.europa.eu/eli/reg/2023/915/oj/eng/pdf",
+      "id": "reg-eu-2023-915",
+      "label": "European Commission. (2023, April 25). Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food and repealing Regulation (EC) No 1881/2006."
+    },
+    {
+      "apa": {
+        "authors": "European Commission",
+        "date": "2024, July 30",
+        "italicTitle": true,
+        "title": "Commission Regulation (EU) 2024/1987 amending Regulation (EU) 2023/915 as regards maximum levels of nickel in certain foodstuffs"
+      },
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?qid=1787104334037&uri=OJ%3AL_202401987",
+      "id": "reg-eu-2024-1987",
+      "label": "European Commission. (2024, July 30). Commission Regulation (EU) 2024/1987 amending Regulation (EU) 2023/915 as regards maximum levels of nickel in certain foodstuffs."
+    },
+    {
+      "apa": {
+        "authors": "European Commission",
+        "date": "2026, August 19",
+        "italicTitle": true,
+        "title": "Consolidated text: Commission Regulation (EU) 2023/915"
+      },
+      "href": "https://eur-lex.europa.eu/eli/reg/2023/915/eng",
+      "id": "reg-eu-consolidated-2026",
+      "label": "European Commission. (2026, August 19). Consolidated text: Commission Regulation (EU) 2023/915."
+    },
+    {
+      "apa": {
+        "authors": "Health Canada",
+        "date": "2026, July 24",
+        "italicTitle": true,
+        "title": "List of contaminants and other adulterating substances in foods"
+      },
+      "href": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/contaminants-adulterating-substances-foods.html",
+      "id": "reg-canada-list-2026",
+      "label": "Health Canada. (2026, July 24). List of contaminants and other adulterating substances in foods."
+    },
+    {
+      "apa": {
+        "authors": "Health Canada",
+        "date": "2026, July 24",
+        "italicTitle": true,
+        "title": "Health Canada's maximum levels for chemical contaminants in foods"
+      },
+      "href": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/maximum-levels-chemical-contaminants-foods.html",
+      "id": "reg-canada-ml-2026",
+      "label": "Health Canada. (2026, July 24). Health Canada's maximum levels for chemical contaminants in foods."
+    },
+    {
+      "apa": {
+        "authors": "Food Standards Agency",
+        "date": "2018, January 30",
+        "italicTitle": true,
+        "title": "Chemical contaminants"
+      },
+      "href": "https://www.gov.uk/government/publications/chemical-contaminants/chemical-contaminants",
+      "id": "reg-uk-fsa-framework",
+      "label": "Food Standards Agency. (2018, January 30). Chemical contaminants."
+    },
+    {
+      "apa": {
+        "authors": "Fera Science Ltd",
+        "date": "2026, May 25",
+        "italicTitle": true,
+        "title": "Chemical contaminants in plant based protein survey: Section 2"
+      },
+      "href": "https://www.foodstandards.gov.scot/science-and-evidence/chemical-contaminants-in-plant-based-protein-survey/section-2",
+      "id": "reg-scotland-pbpp-2026",
+      "label": "Fera Science Ltd. (2026, May 25). Chemical contaminants in plant based protein survey: Section 2."
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Per- and polyfluoroalkyl substances (PFAS)"
+      },
+      "href": "https://www.fda.gov/food/environmental-contaminants-food/and-polyfluoroalkyl-substances-pfas",
+      "id": "reg-fda-pfas",
+      "label": "U.S. Food and Drug Administration. (n.d.). Per- and polyfluoroalkyl substances (PFAS)."
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "n.d.",
+        "italicTitle": true,
+        "title": "Microplastics and nanoplastics in foods"
+      },
+      "href": "https://www.fda.gov/food/environmental-contaminants-food/microplastics-and-nanoplastics-foods",
+      "id": "reg-fda-microplastics",
+      "label": "U.S. Food and Drug Administration. (n.d.). Microplastics and nanoplastics in foods."
+    },
+    {
+      "apa": {
+        "authors": "European Food Safety Authority",
+        "date": "2026, October 21",
+        "italicTitle": true,
+        "title": "Microplastics and nanoplastics in food"
+      },
+      "href": "https://www.efsa.europa.eu/en/topics/microplastics-and-nanoplastics-food",
+      "id": "reg-efsa-microplastics-2026",
+      "label": "European Food Safety Authority. (2026, October 21). Microplastics and nanoplastics in food."
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2021, June 1",
+        "italicTitle": true,
+        "title": "Compliance Policy Guide: Section 555.400—Aflatoxins in human food"
+      },
+      "href": "https://www.fda.gov/media/149666/download",
+      "id": "reg-fda-aflatoxin-2021",
+      "label": "U.S. Food and Drug Administration. (2021, June 1). Compliance Policy Guide: Section 555.400—Aflatoxins in human food."
+    },
+    {
+      "apa": {
+        "authors": "U.S. Food and Drug Administration",
+        "date": "2010, July",
+        "italicTitle": true,
+        "title": "Guidance for industry and FDA: Advisory levels for deoxynivalenol (DON) in finished wheat products for human consumption and grains and grain by-products used for animal feed"
+      },
+      "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-and-fda-advisory-levels-deoxynivalenol-don-finished-wheat-products-human",
+      "id": "reg-fda-don-2010",
+      "label": "U.S. Food and Drug Administration. (2010, July). Guidance for industry and FDA: Advisory levels for deoxynivalenol (DON) in finished wheat products for human consumption and grains and grain by-products used for animal feed."
+    },
+    {
+      "apa": {
+        "authors": "Health Canada",
+        "date": "2015, May 1",
+        "italicTitle": true,
+        "title": "Quality of natural health products guide (Version 3.1)"
+      },
+      "href": "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/dhp-mps/alt_formats/pdf/prodnatur/legislation/docs/eq-paq-eng.pdf",
+      "id": "reg-canada-nhp-2015",
+      "label": "Health Canada. (2015, May 1). Quality of natural health products guide (Version 3.1)."
+    },
+    {
+      "apa": {
+        "authors": "Health Canada",
+        "date": "2026, July 17",
+        "italicTitle": true,
+        "title": "Draft for consultation: Quality of natural health products guide: Quality and controls: Purity, stability"
+      },
+      "href": "https://www.canada.ca/en/health-canada/services/drugs-health-products/public-involvement-consultations/natural-health-products/draft-consultation-quality-natural-health-products-guide/purity-stability.html",
+      "id": "reg-canada-nhp-draft-2026",
+      "label": "Health Canada. (2026, July 17). Draft for consultation: Quality of natural health products guide: Quality and controls: Purity, stability."
+    }
+  ]
+}

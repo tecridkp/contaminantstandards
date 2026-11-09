@@ -1,0 +1,299 @@
+{
+  "recordId": "ics-production-release-review-2026-11-09",
+  "checkedDate": "2026-11-09",
+  "evidenceCutoff": "2026-11-09",
+  "reviewType": "Automated-agent production QA record with delegated visual review",
+  "status": "Production checks pass within the documented review scope",
+  "approvalBoundary": "This records automated-agent checks and visual inspection actually performed or explicitly reported by the production agent. It is not human editorial approval, legal-counsel signoff, regulatory approval, scientific peer review, a security audit or an independent third-party endorsement. It does not itself authorize publication.",
+  "recordProvenance": {
+    "directlyVerifiedForThisRecord": [
+      "Read current build manifests and canonical report files.",
+      "Computed current PDF, canonical-report and manifest SHA-256 hashes.",
+      "Confirmed every current PDF hash matches its build manifest and each file starts with %PDF-.",
+      "Read the existing automated editorial evidence review and retained its authorship and evidence-access limitations."
+    ],
+    "productionAgentReported": [
+      "All18 automated tests passed.",
+      "Report source/artifact checks, generator drift check and site build passed.",
+      "All five PDFs were visually reviewed across all pages and latest changed pages.",
+      "Root confirmed retailer final cover and page15 diagram visual pass.",
+      "Representative mobile verification passed after correcting the screenshot capture coordinates."
+    ]
+  },
+  "automatedValidation": {
+    "status": "pass",
+    "automatedTests": {
+      "passed": 18,
+      "failed": 0,
+      "basis": "Final production-agent report"
+    },
+    "reportSourceAndArtifactChecks": "pass",
+    "generatorByteForByteDriftCheck": "pass",
+    "siteBuild": "pass",
+    "coveredControls": [
+      "Canonical reference resolution and required APA fields.",
+      "Deduplicated first-use citation order, generated Cite literals, rendered markers and reference anchors.",
+      "Corporate authorship in the new report bylines, metadata, structured data, suggested citations and PDF metadata.",
+      "Version, source-package checksum and PDF-hash agreement.",
+      "Expected PDF signatures, page ranges and referenced figures.",
+      "All five articles listed as published, with versioned PDF links.",
+      "Public measurement export and explicit data/provenance guards.",
+      "New-program measured-occurrence firewall for ICS-ER versus ICS-IA."
+    ],
+    "legacyExemptions": {
+      "scope": "The new program measurement and corporate-authorship assertions do not retroactively apply to the two pre-existing institutional papers.",
+      "slugs": [
+        "why-heavy-metal-evidence-requires-an-independent-public-index",
+        "from-evidence-to-threshold"
+      ]
+    },
+    "limitations": [
+      "Structural checks do not establish the semantic truth of every source claim or guarantee that a declared public source is correct.",
+      "The worker asset test uses a local ASSETS binding; deployment/CDN behavior is a separate concern. Packaged dist/client PDF copies were independently checked against public copies during production QA.",
+      "Generator drift checking remains separate from source/artifact and rendered-worker assertions."
+    ]
+  },
+  "publicEvidenceBoundary": {
+    "distinctReferenceCount": 76,
+    "privateCOAsIncluded": false,
+    "statement": "The release package uses public-source evidence; no private brand COAs are included. This records the checked package boundary, not a security-audit guarantee."
+  },
+  "pdfVisualValidation": {
+    "status": "pass",
+    "reportCount": 5,
+    "pageCounts": {
+      "retailers-contaminant-assurance": 22,
+      "brands-heavy-metals-competitive-proof": 22,
+      "ingredient-suppliers-evidence-ready": 20,
+      "vle-ingredient-sourcing": 11,
+      "tecrid-verifiable-laboratory-evidence": 11
+    },
+    "method": "Contact sheets covering all pages, plus full-detail inspection of dense figures, tables, references and latest changed pages. Fresh filenames/directories were used for final changed-page checks.",
+    "checkedPresentation": [
+      "No clipping or content collisions identified.",
+      "Running headers, footer identifiers and page numbers checked.",
+      "Duplicate section numbering corrected.",
+      "Full plot labels and readable numerical values checked.",
+      "Diagram fonts normalized and latest grid caption matched to graphic.",
+      "Publication-package fingerprint present and readable on the cover."
+    ],
+    "latestChanges": "Unique ICS font aliases, consistent diagram/SVG fonts, corrected heading-number precision, corrected grid-caption wording and cover fingerprint placement."
+  },
+  "responsiveValidation": {
+    "status": "pass for representative mobile views",
+    "viewportWidthCssPixels": 390,
+    "scope": "Representative retailer report text section, table and complete cinnamon plot; not every page, screen size, device or browser.",
+    "verifiedBy": "Production agent using native browser screenshots and DOM checks",
+    "findings": {
+      "bodyWidthCssPixels": 390,
+      "documentWidthCssPixels": 390,
+      "tableWidthCssPixels": 362,
+      "tableOverflow": "Contained horizontal auto overflow; no document-level horizontal overflow.",
+      "measurementAnchor": "#measurements reached top32 after smooth scrolling.",
+      "inViewImagesLoaded": true
+    },
+    "screenshotIssue": {
+      "status": "resolved",
+      "observation": "Default viewport capture under the in-app browser mobile override produced a blank artifact while DOM content remained visible and desktop rendering worked.",
+      "resolution": "Native screenshot capture using clip x0, y scrollY, width innerWidth and height innerHeight returned the correct mobile view.",
+      "conclusion": "The blank default capture was a screenshot artifact, not a verified blank report page."
+    },
+    "remainingVerificationGap": false,
+    "scopeLimitation": "This is a representative mobile pass and does not claim exhaustive cross-device or all-screen verification."
+  },
+  "editorialEvidenceReview": {
+    "recordPath": "reports/research/editorial-review.json",
+    "recordSha256": "4e1961a797b2fd8562f748cf0bc31534637e713ef441d5e444d353842a667a85",
+    "reviewId": "ics-agent-editorial-evidence-review-2026-11-09",
+    "reviewer": "Automated editorial review agent",
+    "reviewType": "Narrative and evidence-scope review with targeted primary-source verification",
+    "status": "Completed with documented source-access and review limitations; no major unsupported regulatory, liability, safety, or commercial-outcome claim identified in the reviewed narratives",
+    "approvalBoundary": "This records work actually performed by an automated agent. It is not human editorial approval, legal-counsel signoff, regulatory approval, a scientific peer review, a security audit, or publication authorization.",
+    "reviewerAuthorshipDisclosure": "The reviewing agent authored the ingredient-supplier report and regulation pack. Review of those two files is self-review. The other four report narratives were independently read by this agent, which did not author them.",
+    "originalReviewLimitations": [
+      "The latest Brazoria County docket and any Grausz developments after the cited order were not independently checked; the reports expressly retain dated-status limitations.",
+      "The CR protein original PDF could not be reopened in this independent pass. Its prior successful source inspection and detailed scope are recorded by the research agent in market.json; the review does not claim a new successful retrieval.",
+      "CR cassava and chocolate direct access restrictions remain; indexed original-publisher content supports limited descriptions, and product-level numerical plots were not supplied from secondary reports.",
+      "The current consolidated EU text had a direct-reader challenge during research. Original legal PDFs and indexed primary current text support bounded descriptions, not an automated universal compliance engine.",
+      "Live eCFR/2026 bottled-water codification was inaccessible; the research pack labels the verified 2025 edition. No report uses those entries as a current legal clearance.",
+      "CDPH FAQ was available through primary-page search extraction; direct page and statutory-page requests failed. The report does not claim direct statutory-text inspection.",
+      "Ecosystem current-state observations and local implementation distinctions were verified by the ecosystem research agent. This review compared narratives with that pack and did not repeat a production onboarding or independent security audit.",
+      "HTML/PDF layout, page count, figure rendering, package-checksum parity, accessibility, site build and deployment checks are outside this review and remain with the production agent.",
+      "Report hashes describe the files at this review snapshot. A later material edit needs renewed review; a successful citation/schema check alone is not substantive approval."
+    ],
+    "productionScopeClarification": "The original evidence-review record excluded rendering/build/deployment checks; the production checks actually performed are recorded separately above. Evidence-access and substantive-review limitations are not erased by a passing build.",
+    "postReviewBodyChanges": {
+      "materialEvidenceClaimChangesReported": false,
+      "changes": [
+        "Grid-caption wording clarified that the graphic distinguishes responsibilities and does not imply automatic certification or connected production integration.",
+        "Section-heading numbering precision corrected to remove duplicate numbers."
+      ],
+      "basis": "Final production-agent report. Other final changes were presentation, font normalization and cover fingerprint placement."
+    }
+  },
+  "reports": [
+    {
+      "slug": "retailers-contaminant-assurance",
+      "identifier": "ICS-ER-2026-002",
+      "series": "ICS-ER",
+      "audiences": [
+        "retailers"
+      ],
+      "version": "1.0",
+      "pdfPath": "public/reports/retailers-contaminant-assurance/1.0.pdf",
+      "manifestPath": "reports/retailers-contaminant-assurance/build.json",
+      "pages": 22,
+      "generatorWordCount": 6443,
+      "references": 49,
+      "pdfSha256": "f2bd7e7e48bd652c7efb0920e827f9ea9ba1f54996759eea056108bf4e5bba97",
+      "sourcePackageSha256": "fafbbaa903f5423d63b11fe6be054eda2f0234c831ad85fba96bc70abc0a2e53",
+      "canonicalReportSha256": "ed321361b428ddb68051305e4b9ad1dc46485a2cfa360d279b366aff22f576b1",
+      "buildManifestSha256": "40bc1f533acf366d4276ed98176f387ad14352d6726d9923797ee529ef6c5c37",
+      "pdfHashMatchesManifest": true,
+      "pdfSignature": "%PDF-",
+      "editorialSnapshotReportSha256": "ed321361b428ddb68051305e4b9ad1dc46485a2cfa360d279b366aff22f576b1",
+      "canonicalReportUnchangedSinceEditorialSnapshot": true,
+      "visualReview": {
+        "status": "pass",
+        "scope": "All pages reviewed using contact sheets and full-detail inspection where needed; latest changed cover/figure pages rechecked.",
+        "reviewProvenance": "Brand report reviewed by market-research agent; other reports reviewed by assigned production/research agents. Root confirmed final retailer cover and page15 diagram pass."
+      }
+    },
+    {
+      "slug": "brands-heavy-metals-competitive-proof",
+      "identifier": "ICS-ER-2026-003",
+      "series": "ICS-ER",
+      "audiences": [
+        "brands"
+      ],
+      "version": "1.0",
+      "pdfPath": "public/reports/brands-heavy-metals-competitive-proof/1.0.pdf",
+      "manifestPath": "reports/brands-heavy-metals-competitive-proof/build.json",
+      "pages": 22,
+      "generatorWordCount": 6331,
+      "references": 49,
+      "pdfSha256": "a7ef7f03633c3c569c62b1a45395dfb5ac25b794348d137538dcbf7ee8912f24",
+      "sourcePackageSha256": "f0056ecf4d3ad7415539041530cc8575e56dd558c1b914c0717833bb810b899e",
+      "canonicalReportSha256": "40f090ecb0eacca0e96158023e736a8e7cd1a7a2b4ebbf346f357673cb2e67df",
+      "buildManifestSha256": "c1113ee118cc4bfeb1a30c426f8c7d27436f0eb63361c580cd5757cbc0cf2e27",
+      "pdfHashMatchesManifest": true,
+      "pdfSignature": "%PDF-",
+      "editorialSnapshotReportSha256": "c06bfc517ae56e1267ad58d481f09d2bf8719ae8395a857513adbbaed8c06696",
+      "canonicalReportUnchangedSinceEditorialSnapshot": false,
+      "visualReview": {
+        "status": "pass",
+        "scope": "All pages reviewed using contact sheets and full-detail inspection where needed; latest changed cover/figure pages rechecked.",
+        "reviewProvenance": "Brand report reviewed by market-research agent; other reports reviewed by assigned production/research agents. Root confirmed final retailer cover and page15 diagram pass."
+      }
+    },
+    {
+      "slug": "ingredient-suppliers-evidence-ready",
+      "identifier": "ICS-ER-2026-004",
+      "series": "ICS-ER",
+      "audiences": [
+        "ingredient suppliers"
+      ],
+      "version": "1.0",
+      "pdfPath": "public/reports/ingredient-suppliers-evidence-ready/1.0.pdf",
+      "manifestPath": "reports/ingredient-suppliers-evidence-ready/build.json",
+      "pages": 20,
+      "generatorWordCount": 6900,
+      "references": 34,
+      "pdfSha256": "cacf2d4f9511adab452f971769e34e29644363b59eece8817d060d6acb3772a5",
+      "sourcePackageSha256": "c0cf9881c8262b42cc5712501f43042d5c3f083dee11a0a96af33653b3b5beb9",
+      "canonicalReportSha256": "44d94e17cce2edb2143db4abd39e03a532619391eb2c278e1b16dd98664c2e97",
+      "buildManifestSha256": "8093d77b946a16fbb71562943060ac8bcdbe392af0b7164b87b7bf1e5b228b43",
+      "pdfHashMatchesManifest": true,
+      "pdfSignature": "%PDF-",
+      "editorialSnapshotReportSha256": "44d94e17cce2edb2143db4abd39e03a532619391eb2c278e1b16dd98664c2e97",
+      "canonicalReportUnchangedSinceEditorialSnapshot": true,
+      "visualReview": {
+        "status": "pass",
+        "scope": "All pages reviewed using contact sheets and full-detail inspection where needed; latest changed cover/figure pages rechecked.",
+        "reviewProvenance": "Brand report reviewed by market-research agent; other reports reviewed by assigned production/research agents. Root confirmed final retailer cover and page15 diagram pass."
+      }
+    },
+    {
+      "slug": "vle-ingredient-sourcing",
+      "identifier": "ICS-IA-2026-006",
+      "series": "ICS-IA",
+      "audiences": [
+        "brands",
+        "ingredient suppliers"
+      ],
+      "version": "1.0",
+      "pdfPath": "public/reports/vle-ingredient-sourcing/1.0.pdf",
+      "manifestPath": "reports/vle-ingredient-sourcing/build.json",
+      "pages": 11,
+      "generatorWordCount": 3014,
+      "references": 12,
+      "pdfSha256": "e47bee7d1d8a1ee16fdadcf25e3b4b6812a455e3dc7feae5b8ee2070425896f8",
+      "sourcePackageSha256": "38711915ac6dadee8ce6bc307413dcc2233a62052c945e10d870d7fa8191f8a0",
+      "canonicalReportSha256": "cf79efd018381932d5d4222788eeeed46099e20d0cc637bedba12957f9a5910e",
+      "buildManifestSha256": "40d6c1a8e325847ad2713c60cceb062b43505456d27ee907ea86bfc880021bed",
+      "pdfHashMatchesManifest": true,
+      "pdfSignature": "%PDF-",
+      "editorialSnapshotReportSha256": "cf79efd018381932d5d4222788eeeed46099e20d0cc637bedba12957f9a5910e",
+      "canonicalReportUnchangedSinceEditorialSnapshot": true,
+      "visualReview": {
+        "status": "pass",
+        "scope": "All pages reviewed using contact sheets and full-detail inspection where needed; latest changed cover/figure pages rechecked.",
+        "reviewProvenance": "Brand report reviewed by market-research agent; other reports reviewed by assigned production/research agents. Root confirmed final retailer cover and page15 diagram pass."
+      }
+    },
+    {
+      "slug": "tecrid-verifiable-laboratory-evidence",
+      "identifier": "ICS-IA-2026-007",
+      "series": "ICS-IA",
+      "audiences": [
+        "laboratories",
+        "retailers",
+        "brands",
+        "ingredient suppliers"
+      ],
+      "version": "1.0",
+      "pdfPath": "public/reports/tecrid-verifiable-laboratory-evidence/1.0.pdf",
+      "manifestPath": "reports/tecrid-verifiable-laboratory-evidence/build.json",
+      "pages": 11,
+      "generatorWordCount": 3089,
+      "references": 11,
+      "pdfSha256": "18053bae565f8d544f1e70a7e25de3346ac435b5cf44420495c3b705da5d876b",
+      "sourcePackageSha256": "2b1ceae544844c654bab4dc421f3b6b0373dd19b0fe49287647b9fae91f08615",
+      "canonicalReportSha256": "8ca55b0af9a619c3d1dfc02e436dee78d4e4f2162a30c9f6194e5463cf35170f",
+      "buildManifestSha256": "eaebafbba71b96b338c677a2c54b41dfec593ff33d4ef76650a28e6453cff616",
+      "pdfHashMatchesManifest": true,
+      "pdfSignature": "%PDF-",
+      "editorialSnapshotReportSha256": "8ca55b0af9a619c3d1dfc02e436dee78d4e4f2162a30c9f6194e5463cf35170f",
+      "canonicalReportUnchangedSinceEditorialSnapshot": true,
+      "visualReview": {
+        "status": "pass",
+        "scope": "All pages reviewed using contact sheets and full-detail inspection where needed; latest changed cover/figure pages rechecked.",
+        "reviewProvenance": "Brand report reviewed by market-research agent; other reports reviewed by assigned production/research agents. Root confirmed final retailer cover and page15 diagram pass."
+      }
+    }
+  ],
+  "openProductionFindings": [],
+  "releaseScopeLimitations": [
+    "No human or counsel approval is claimed.",
+    "The evidence review retains source-access, dated-litigation-status, self-review and provenance-allocation limitations recorded in editorial-review.json.",
+    "Representative mobile verification is not an exhaustive all-screen/device/browser certification.",
+    "A later material narrative or evidence change requires renewed substantive review; later generated-output changes require renewed artifact checks and relevant visual inspection."
+  ],
+  "productionIntegration": {
+    "host": "Vercel",
+    "projectId": "prj_mwmzt0fsoLyYZT9x6KZzA8OYbXdw",
+    "teamId": "team_qSB41Q0YIPL29XCzvsxgu91R",
+    "repository": "paleofoundation/contaminantstandards",
+    "baselineCommit": "c11637c9fd969721ae04a9d56bc96abb2a695dfd",
+    "reason": "Direct custom-domain verification showed a newer Vercel application; Sites domain metadata was stale. Reports were integrated into a clean clone of the exact deployed commit; unrelated local edits were preserved.",
+    "checks": [
+      "Next.js production build and TypeScript passed",
+      "All 14 approved article-citation tests passed",
+      "All 14 existing application/firewall tests passed",
+      "HTML/PDF fingerprints unchanged from reviewed artifacts",
+      "Representative production desktop/mobile article visual review passed",
+      "Production report library audience filter returned retailer report and TECRID companion as expected"
+    ],
+    "reportHttpTests": "All 16 report/event tests pass: 15 passed in the full built-server run; the library-card test passed after correcting its stale markup expectation. Both /articles and /reports include all five corporate-authored, dated, versioned report cards and PDF links."
+  }
+}

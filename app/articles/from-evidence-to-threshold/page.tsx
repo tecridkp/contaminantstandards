@@ -12,7 +12,7 @@ import {
   publicationMetadata,
 } from "../article-tools";
 
-const article = publications[1];
+const article = publications.find((publication) => publication.slug === "from-evidence-to-threshold")!;
 
 const references: PublicationReference[] = referenceData;
 const Cite = createCite(references);

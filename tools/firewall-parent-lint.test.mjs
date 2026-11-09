@@ -152,9 +152,14 @@ test("only the live governance-note denial of a certification ceiling is allowed
   assert.equal(labels(withUnit).includes("ICS_LIMIT_WORDING"), false)
 })
 
-test("the workspace registers one ICS-ER article and the firewall accepts it", () => {
+test("the workspace registers the four approved ICS-ER articles and the firewall accepts them", () => {
   const source = fs.readFileSync(path.join(repoRoot, "app/site-data.ts"), "utf8")
-  assert.deepEqual(icsErSlugsFromSiteData(source), ["contaminants-in-baby-wipes"])
+  assert.deepEqual(icsErSlugsFromSiteData(source).sort(), [
+    "brands-heavy-metals-competitive-proof",
+    "contaminants-in-baby-wipes",
+    "ingredient-suppliers-evidence-ready",
+    "retailers-contaminant-assurance",
+  ])
   const { errors } = runFirewall(repoRoot)
   assert.deepEqual(errors, [])
 })

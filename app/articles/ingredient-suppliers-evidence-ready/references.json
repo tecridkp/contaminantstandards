@@ -1,0 +1,376 @@
+[
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2025, January 6",
+      "italicTitle": true,
+      "title": "FDA issues final guidance for industry on action levels for lead in processed food intended for babies and young children"
+    },
+    "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-guidance-industry-action-levels-lead-processed-food-intended-babies-and-young",
+    "id": "reg-fda-lead-2025",
+    "label": "U.S. Food and Drug Administration. (2025, January 6). FDA issues final guidance for industry on action levels for lead in processed food intended for babies and young children."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2026, October 22",
+      "italicTitle": true,
+      "title": "FDA advances Closer to Zero initiative to safeguard food for children"
+    },
+    "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-advances-closer-zero-initiative-safeguard-food-children",
+    "id": "reg-fda-ctz-2026",
+    "label": "U.S. Food and Drug Administration. (2026, October 22). FDA advances Closer to Zero initiative to safeguard food for children."
+  },
+  {
+    "apa": {
+      "authors": "California Department of Public Health",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Assembly Bill (AB) 899: Food safety—Baby food: Frequently asked questions"
+    },
+    "href": "https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/AB899FAQ.aspx",
+    "id": "reg-ca-ab899-faq",
+    "label": "California Department of Public Health. (n.d.). Assembly Bill (AB) 899: Food safety—Baby food: Frequently asked questions."
+  },
+  {
+    "apa": {
+      "authors": "European Commission",
+      "date": "2024, July 30",
+      "italicTitle": true,
+      "title": "Commission Regulation (EU) 2024/1987 amending Regulation (EU) 2023/915 as regards maximum levels of nickel in certain foodstuffs"
+    },
+    "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?qid=1787104334037&uri=OJ%3AL_202401987",
+    "id": "reg-eu-2024-1987",
+    "label": "European Commission. (2024, July 30). Commission Regulation (EU) 2024/1987 amending Regulation (EU) 2023/915 as regards maximum levels of nickel in certain foodstuffs."
+  },
+  {
+    "apa": {
+      "authors": "Health Canada",
+      "date": "2026, July 24",
+      "italicTitle": true,
+      "title": "Health Canada's maximum levels for chemical contaminants in foods"
+    },
+    "href": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/maximum-levels-chemical-contaminants-foods.html",
+    "id": "reg-canada-ml-2026",
+    "label": "Health Canada. (2026, July 24). Health Canada's maximum levels for chemical contaminants in foods."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2026, October",
+      "italicTitle": true,
+      "title": "Action levels for cadmium in processed food intended for babies and young children: Draft guidance for industry"
+    },
+    "href": "https://www.fda.gov/media/195793/download",
+    "id": "reg-fda-cadmium-draft-2026",
+    "label": "U.S. Food and Drug Administration. (2026, October). Action levels for cadmium in processed food intended for babies and young children: Draft guidance for industry."
+  },
+  {
+    "apa": {
+      "authors": "Health Canada",
+      "date": "2015, May 1",
+      "italicTitle": true,
+      "title": "Quality of natural health products guide (Version 3.1)"
+    },
+    "href": "https://www.canada.ca/content/dam/hc-sc/migration/hc-sc/dhp-mps/alt_formats/pdf/prodnatur/legislation/docs/eq-paq-eng.pdf",
+    "id": "reg-canada-nhp-2015",
+    "label": "Health Canada. (2015, May 1). Quality of natural health products guide (Version 3.1)."
+  },
+  {
+    "apa": {
+      "authors": "Health Canada",
+      "date": "2026, July 17",
+      "italicTitle": true,
+      "title": "Draft for consultation: Quality of natural health products guide: Quality and controls: Purity, stability"
+    },
+    "href": "https://www.canada.ca/en/health-canada/services/drugs-health-products/public-involvement-consultations/natural-health-products/draft-consultation-quality-natural-health-products-guide/purity-stability.html",
+    "id": "reg-canada-nhp-draft-2026",
+    "label": "Health Canada. (2026, July 17). Draft for consultation: Quality of natural health products guide: Quality and controls: Purity, stability."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2020, August 5",
+      "italicTitle": true,
+      "title": "FDA issues final guidance for industry on action level for inorganic arsenic in infant rice cereals"
+    },
+    "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-guidance-industry-action-level-inorganic-arsenic-infant-rice-cereals",
+    "id": "reg-fda-arsenic-rice-2020",
+    "label": "U.S. Food and Drug Administration. (2020, August 5). FDA issues final guidance for industry on action level for inorganic arsenic in infant rice cereals."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2023, June 1",
+      "italicTitle": true,
+      "title": "FDA issues final guidance to industry on action level for inorganic arsenic in apple juice"
+    },
+    "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-guidance-industry-action-level-inorganic-arsenic-apple-juice",
+    "id": "reg-fda-arsenic-juice-2023",
+    "label": "U.S. Food and Drug Administration. (2023, June 1). FDA issues final guidance to industry on action level for inorganic arsenic in apple juice."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2010, December",
+      "italicTitle": true,
+      "title": "Small entity compliance guide: Current good manufacturing practice in manufacturing, packaging, labeling, or holding operations for dietary supplements"
+    },
+    "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-current-good-manufacturing-practice-manufacturing-packaging-labeling",
+    "id": "reg-fda-supplement-cgmp",
+    "label": "U.S. Food and Drug Administration. (2010, December). Small entity compliance guide: Current good manufacturing practice in manufacturing, packaging, labeling, or holding operations for dietary supplements."
+  },
+  {
+    "apa": {
+      "authors": "European Commission",
+      "date": "2026, August 19",
+      "italicTitle": true,
+      "title": "Consolidated text: Commission Regulation (EU) 2023/915"
+    },
+    "href": "https://eur-lex.europa.eu/eli/reg/2023/915/eng",
+    "id": "reg-eu-consolidated-2026",
+    "label": "European Commission. (2026, August 19). Consolidated text: Commission Regulation (EU) 2023/915."
+  },
+  {
+    "apa": {
+      "authors": "European Commission",
+      "date": "2023, April 25",
+      "italicTitle": true,
+      "title": "Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food and repealing Regulation (EC) No 1881/2006"
+    },
+    "href": "https://eur-lex.europa.eu/eli/reg/2023/915/oj/eng/pdf",
+    "id": "reg-eu-2023-915",
+    "label": "European Commission. (2023, April 25). Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food and repealing Regulation (EC) No 1881/2006."
+  },
+  {
+    "apa": {
+      "authors": "Office of Environmental Health Hazard Assessment",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Proposition 65 no significant risk levels (NSRLs) and maximum allowable dose levels (MADLs)"
+    },
+    "href": "https://oehha.ca.gov/proposition-65/general-info/proposition-65-no-significant-risk-levels-nsrls-and-maximum-allowable-dose-levels-madls",
+    "id": "reg-oehha-safe-harbors",
+    "label": "Office of Environmental Health Hazard Assessment. (n.d.). Proposition 65 no significant risk levels (NSRLs) and maximum allowable dose levels (MADLs)."
+  },
+  {
+    "apa": {
+      "authors": "Office of Environmental Health Hazard Assessment",
+      "date": "2019, May 2",
+      "italicTitle": true,
+      "title": "Proposition 65 definition of nickel (soluble compounds)"
+    },
+    "href": "https://oehha.ca.gov/proposition-65/crnr/proposition-65-definition-nickel-soluble-compounds",
+    "id": "reg-oehha-soluble-nickel",
+    "label": "Office of Environmental Health Hazard Assessment. (2019, May 2). Proposition 65 definition of nickel (soluble compounds)."
+  },
+  {
+    "apa": {
+      "authors": "Health Canada",
+      "date": "2026, July 24",
+      "italicTitle": true,
+      "title": "List of contaminants and other adulterating substances in foods"
+    },
+    "href": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/contaminants-adulterating-substances-foods.html",
+    "id": "reg-canada-list-2026",
+    "label": "Health Canada. (2026, July 24). List of contaminants and other adulterating substances in foods."
+  },
+  {
+    "apa": {
+      "authors": "Food Standards Agency",
+      "date": "2018, January 30",
+      "italicTitle": true,
+      "title": "Chemical contaminants"
+    },
+    "href": "https://www.gov.uk/government/publications/chemical-contaminants/chemical-contaminants",
+    "id": "reg-uk-fsa-framework",
+    "label": "Food Standards Agency. (2018, January 30). Chemical contaminants."
+  },
+  {
+    "apa": {
+      "authors": "Fera Science Ltd",
+      "date": "2026, May 25",
+      "italicTitle": true,
+      "title": "Chemical contaminants in plant based protein survey: Section 2"
+    },
+    "href": "https://www.foodstandards.gov.scot/science-and-evidence/chemical-contaminants-in-plant-based-protein-survey/section-2",
+    "id": "reg-scotland-pbpp-2026",
+    "label": "Fera Science Ltd. (2026, May 25). Chemical contaminants in plant based protein survey: Section 2."
+  },
+  {
+    "apa": {
+      "authors": "Pendergrass, K.",
+      "date": "2026, August 20",
+      "italicTitle": true,
+      "title": "The readiness pathway"
+    },
+    "href": "https://heavymetalcertified.com/program/readiness",
+    "id": "eco-hmtc-readiness",
+    "label": "Pendergrass, K.. (2026, August 20). The readiness pathway."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "2026, August 29",
+      "italicTitle": true,
+      "title": "What is a TECRID?"
+    },
+    "href": "https://tecrid.com/what-is-a-tecrid",
+    "id": "eco-tecrid-explained",
+    "label": "Institute of Contaminant Standards. (2026, August 29). What is a TECRID?."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "TECRID for brands and ingredient suppliers: Verifiable COA portfolios"
+    },
+    "href": "https://tecrid.com/for-brands",
+    "id": "eco-tecrid-brands",
+    "label": "Institute of Contaminant Standards. (n.d.). TECRID for brands and ingredient suppliers: Verifiable COA portfolios."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "TECRID for certifiers, retailers and regulators: Structured laboratory evidence"
+    },
+    "href": "https://tecrid.com/for-certifiers-retailers",
+    "id": "eco-tecrid-recipients",
+    "label": "Institute of Contaminant Standards. (n.d.). TECRID for certifiers, retailers and regulators: Structured laboratory evidence."
+  },
+  {
+    "apa": {
+      "authors": "Verified Lot Exchange",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Know what is in the lot before you buy it"
+    },
+    "href": "https://vle.exchange/",
+    "id": "eco-vle-home",
+    "label": "Verified Lot Exchange. (n.d.). Know what is in the lot before you buy it."
+  },
+  {
+    "apa": {
+      "authors": "Verified Lot Exchange",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "How does this work?"
+    },
+    "href": "https://vle.exchange/how-it-works",
+    "id": "eco-vle-how",
+    "label": "Verified Lot Exchange. (n.d.). How does this work?."
+  },
+  {
+    "apa": {
+      "authors": "Heavy Metal Tested & Certified",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Verify a certificate"
+    },
+    "href": "https://heavymetalcertified.com/verify",
+    "id": "eco-hmtc-verify",
+    "label": "Heavy Metal Tested & Certified. (n.d.). Verify a certificate."
+  },
+  {
+    "apa": {
+      "authors": "Heavy Metal Tested & Certified",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "HMTc standards"
+    },
+    "href": "https://heavymetalcertified.com/standards",
+    "id": "eco-hmtc-standards",
+    "label": "Heavy Metal Tested & Certified. (n.d.). HMTc standards."
+  },
+  {
+    "apa": {
+      "authors": "Pendergrass, K.",
+      "date": "2026, April 24",
+      "italicTitle": true,
+      "title": "About"
+    },
+    "href": "https://heavymetalindex.com/about",
+    "id": "eco-hmi-about",
+    "label": "Pendergrass, K.. (2026, April 24). About."
+  },
+  {
+    "apa": {
+      "authors": "Pendergrass, K.",
+      "date": "2026, August 20",
+      "italicTitle": true,
+      "title": "Testing should create a plan, not a trap"
+    },
+    "href": "https://heavymetalcertified.com/for-brands",
+    "id": "eco-hmtc-brands",
+    "label": "Pendergrass, K.. (2026, August 20). Testing should create a plan, not a trap."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Per- and polyfluoroalkyl substances (PFAS)"
+    },
+    "href": "https://www.fda.gov/food/environmental-contaminants-food/and-polyfluoroalkyl-substances-pfas",
+    "id": "reg-fda-pfas",
+    "label": "U.S. Food and Drug Administration. (n.d.). Per- and polyfluoroalkyl substances (PFAS)."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Microplastics and nanoplastics in foods"
+    },
+    "href": "https://www.fda.gov/food/environmental-contaminants-food/microplastics-and-nanoplastics-foods",
+    "id": "reg-fda-microplastics",
+    "label": "U.S. Food and Drug Administration. (n.d.). Microplastics and nanoplastics in foods."
+  },
+  {
+    "apa": {
+      "authors": "European Food Safety Authority",
+      "date": "2026, October 21",
+      "italicTitle": true,
+      "title": "Microplastics and nanoplastics in food"
+    },
+    "href": "https://www.efsa.europa.eu/en/topics/microplastics-and-nanoplastics-food",
+    "id": "reg-efsa-microplastics-2026",
+    "label": "European Food Safety Authority. (2026, October 21). Microplastics and nanoplastics in food."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2021, June 1",
+      "italicTitle": true,
+      "title": "Compliance Policy Guide: Section 555.400—Aflatoxins in human food"
+    },
+    "href": "https://www.fda.gov/media/149666/download",
+    "id": "reg-fda-aflatoxin-2021",
+    "label": "U.S. Food and Drug Administration. (2021, June 1). Compliance Policy Guide: Section 555.400—Aflatoxins in human food."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2010, July",
+      "italicTitle": true,
+      "title": "Guidance for industry and FDA: Advisory levels for deoxynivalenol (DON) in finished wheat products for human consumption and grains and grain by-products used for animal feed"
+    },
+    "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-and-fda-advisory-levels-deoxynivalenol-don-finished-wheat-products-human",
+    "id": "reg-fda-don-2010",
+    "label": "U.S. Food and Drug Administration. (2010, July). Guidance for industry and FDA: Advisory levels for deoxynivalenol (DON) in finished wheat products for human consumption and grains and grain by-products used for animal feed."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Governance"
+    },
+    "href": "https://contaminantstandards.com/governance",
+    "id": "eco-ics-governance",
+    "label": "Institute of Contaminant Standards. (n.d.). Governance."
+  }
+]

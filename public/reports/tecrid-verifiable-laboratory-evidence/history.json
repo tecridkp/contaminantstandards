@@ -1,0 +1,11 @@
+[
+  {
+    "description": "Initial public edition.",
+    "evidenceCutoff": "2026-11-09",
+    "pdfHref": "/reports/tecrid-verifiable-laboratory-evidence/1.0.pdf",
+    "pdfSha256": "18053bae565f8d544f1e70a7e25de3346ac435b5cf44420495c3b705da5d876b",
+    "published": "2026-11-09",
+    "sourceChecksum": "2b1ceae544844c654bab4dc421f3b6b0373dd19b0fe49287647b9fae91f08615",
+    "version": "1.0"
+  }
+]

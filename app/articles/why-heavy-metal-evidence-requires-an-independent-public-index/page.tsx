@@ -12,7 +12,7 @@ import {
   publicationMetadata,
 } from "../article-tools";
 
-const article = publications[0];
+const article = publications.find((publication) => publication.slug === "why-heavy-metal-evidence-requires-an-independent-public-index")!;
 
 const references: PublicationReference[] = referenceData;
 const Cite = createCite(references);

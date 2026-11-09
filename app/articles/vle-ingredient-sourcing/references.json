@@ -1,0 +1,134 @@
+[
+  {
+    "apa": {
+      "authors": "Verified Lot Exchange",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Know what is in the lot before you buy it"
+    },
+    "href": "https://vle.exchange/",
+    "id": "eco-vle-home",
+    "label": "Verified Lot Exchange. (n.d.). Know what is in the lot before you buy it."
+  },
+  {
+    "apa": {
+      "authors": "Verified Lot Exchange",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "How does this work?"
+    },
+    "href": "https://vle.exchange/how-it-works",
+    "id": "eco-vle-how",
+    "label": "Verified Lot Exchange. (n.d.). How does this work?."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Governance"
+    },
+    "href": "https://contaminantstandards.com/governance",
+    "id": "eco-ics-governance",
+    "label": "Institute of Contaminant Standards. (n.d.). Governance."
+  },
+  {
+    "apa": {
+      "authors": "Pendergrass, K.",
+      "date": "2026, April 24",
+      "italicTitle": true,
+      "title": "About"
+    },
+    "href": "https://heavymetalindex.com/about",
+    "id": "eco-hmi-about",
+    "label": "Pendergrass, K.. (2026, April 24). About."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "2026, August 29",
+      "italicTitle": true,
+      "title": "What is a TECRID?"
+    },
+    "href": "https://tecrid.com/what-is-a-tecrid",
+    "id": "eco-tecrid-explained",
+    "label": "Institute of Contaminant Standards. (2026, August 29). What is a TECRID?."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "TECRID for certifiers, retailers and regulators: Structured laboratory evidence"
+    },
+    "href": "https://tecrid.com/for-certifiers-retailers",
+    "id": "eco-tecrid-recipients",
+    "label": "Institute of Contaminant Standards. (n.d.). TECRID for certifiers, retailers and regulators: Structured laboratory evidence."
+  },
+  {
+    "apa": {
+      "authors": "Pendergrass, K.",
+      "date": "2026, August 20",
+      "italicTitle": true,
+      "title": "Testing should create a plan, not a trap"
+    },
+    "href": "https://heavymetalcertified.com/for-brands",
+    "id": "eco-hmtc-brands",
+    "label": "Pendergrass, K.. (2026, August 20). Testing should create a plan, not a trap."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "TECRID for brands and ingredient suppliers: Verifiable COA portfolios"
+    },
+    "href": "https://tecrid.com/for-brands",
+    "id": "eco-tecrid-brands",
+    "label": "Institute of Contaminant Standards. (n.d.). TECRID for brands and ingredient suppliers: Verifiable COA portfolios."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "2026, August 29",
+      "italicTitle": true,
+      "title": "TECRID privacy and data governance"
+    },
+    "href": "https://tecrid.com/privacy",
+    "id": "eco-tecrid-privacy",
+    "label": "Institute of Contaminant Standards. (2026, August 29). TECRID privacy and data governance."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "TECRID for laboratories: Issue verifiable laboratory reports"
+    },
+    "href": "https://tecrid.com/for-laboratories",
+    "id": "eco-tecrid-labs",
+    "label": "Institute of Contaminant Standards. (n.d.). TECRID for laboratories: Issue verifiable laboratory reports."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "TEC Registry API: Canonicalize, sign, issue, resolve"
+    },
+    "href": "https://tecrid.com/developers",
+    "id": "eco-tecrid-api",
+    "label": "Institute of Contaminant Standards. (n.d.). TEC Registry API: Canonicalize, sign, issue, resolve."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Join TECRID"
+    },
+    "href": "https://tecrid.com/join",
+    "id": "eco-tecrid-join",
+    "label": "Institute of Contaminant Standards. (n.d.). Join TECRID."
+  }
+]

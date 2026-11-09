@@ -8,3 +8,8 @@ out/
 .env*.local
 next-env.d.ts
 tsconfig.tsbuildinfo
+
+# Report production QA
+/tmp/
+/tools/__pycache__/
+/reports/**/__pycache__/

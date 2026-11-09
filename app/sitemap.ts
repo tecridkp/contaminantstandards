@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/governance/notes", priority: 0.9, changeFrequency: "monthly" as const },
     { path: "/about", priority: 0.8, changeFrequency: "monthly" as const },
     { path: "/people/karen-pendergrass", priority: 0.95, changeFrequency: "monthly" as const },
+    { path: "/reports", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/articles", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/registry", priority: 0.7, changeFrequency: "weekly" as const },
     { path: "/apply", priority: 0.5, changeFrequency: "monthly" as const },

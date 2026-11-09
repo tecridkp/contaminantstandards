@@ -1,0 +1,541 @@
+[
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Post-incident response activities: Elevated lead and chromium levels in cinnamon applesauce pouches"
+    },
+    "href": "https://www.fda.gov/food/outbreaks-foodborne-illness/post-incident-response-activities-elevated-lead-and-chromium-levels-cinnamon-applesauce-pouches",
+    "id": "fda-applesauce-post-incident",
+    "label": "FDA: applesauce post-incident response"
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2024, June 11",
+      "italicTitle": true,
+      "title": "Dollar Tree Inc. — 674301 — 06/11/2024"
+    },
+    "href": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dollar-tree-inc-674301-06112024",
+    "id": "fda-dollar-tree-warning-2024",
+    "label": "FDA: Dollar Tree recall execution warning"
+  },
+  {
+    "apa": {
+      "authors": "Consumer Reports",
+      "date": "2025, October",
+      "italicTitle": true,
+      "title": "Test methodology: Heavy metals in protein supplements"
+    },
+    "href": "https://article.images.consumerreports.org/image/upload/v1761140939/prod/content/dam/CRO-Images-2025/Special%20Projects/Consumer-Reports-Protein-Powders-and-Shakes-Contain-High-Levels-of-Lead-Methodology-Test-Results-v2.pdf",
+    "id": "cr-protein-methods-2025",
+    "label": "Consumer Reports: protein methods and numerical results"
+  },
+  {
+    "apa": {
+      "authors": "Healthy Babies Bright Futures",
+      "date": "2025, May 27",
+      "italicTitle": true,
+      "title": "What’s in your family’s rice?"
+    },
+    "href": "https://hbbf.org/sites/default/files/2025-05/Arsenic-in-Rice-Report_May2025_R6_SECURED.pdf",
+    "id": "hbbf-rice-2025",
+    "label": "HBBF: rice report and full sample appendix"
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2026",
+      "italicTitle": true,
+      "title": "FDA’s infant formula product testing results"
+    },
+    "href": "https://www.fda.gov/food/infant-formula-homepage/fdas-infant-formula-product-testing-results",
+    "id": "fda-formula-market-basket-2026",
+    "label": "FDA: 2023–2025 infant formula results"
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Join TECRID"
+    },
+    "href": "https://tecrid.com/join",
+    "id": "eco-tecrid-join",
+    "label": "Institute of Contaminant Standards. (n.d.). Join TECRID."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "TECRID for certifiers, retailers and regulators: Structured laboratory evidence"
+    },
+    "href": "https://tecrid.com/for-certifiers-retailers",
+    "id": "eco-tecrid-recipients",
+    "label": "Institute of Contaminant Standards. (n.d.). TECRID for certifiers, retailers and regulators: Structured laboratory evidence."
+  },
+  {
+    "apa": {
+      "authors": "Heavy Metal Tested & Certified",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "HMTc standards"
+    },
+    "href": "https://heavymetalcertified.com/standards",
+    "id": "eco-hmtc-standards",
+    "label": "Heavy Metal Tested & Certified. (n.d.). HMTc standards."
+  },
+  {
+    "apa": {
+      "authors": "Verified Lot Exchange",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Know what is in the lot before you buy it"
+    },
+    "href": "https://vle.exchange/",
+    "id": "eco-vle-home",
+    "label": "Verified Lot Exchange. (n.d.). Know what is in the lot before you buy it."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Investigation of elevated lead & chromium levels: Cinnamon applesauce pouches (November 2023)"
+    },
+    "href": "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-elevated-lead-chromium-levels-cinnamon-applesauce-pouches-november-2023",
+    "id": "fda-applesauce-investigation",
+    "label": "FDA: cinnamon applesauce investigation"
+  },
+  {
+    "apa": {
+      "authors": "Canadian Food Inspection Agency",
+      "date": "2026",
+      "italicTitle": true,
+      "title": "Toxic metals in selected foods — April1, 2023, to March31, 2024"
+    },
+    "href": "https://publications.gc.ca/collections/collection_2026/acia-cfia/A104-247-1-2026-eng.pdf",
+    "id": "cfia-cassava-2026",
+    "label": "Canada comparison: cassava surveillance"
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2026, November 4",
+      "italicTitle": true,
+      "title": "More ground cinnamon products added to FDA public health alert due to presence of elevated levels of lead"
+    },
+    "href": "https://www.fda.gov/food/alerts-advisories-safety-information/more-ground-cinnamon-products-added-fda-public-health-alert-due-presence-elevated-levels-lead",
+    "id": "fda-cinnamon-combined",
+    "label": "FDA: combined cinnamon alert, updated November 4, 2026"
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2026, October 22",
+      "italicTitle": true,
+      "title": "FDA advances Closer to Zero initiative to safeguard food for children"
+    },
+    "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-advances-closer-zero-initiative-safeguard-food-children",
+    "id": "reg-fda-ctz-2026",
+    "label": "U.S. Food and Drug Administration. (2026, October 22). FDA advances Closer to Zero initiative to safeguard food for children."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2026",
+      "italicTitle": true,
+      "title": "FDA’s testing of infant formula"
+    },
+    "href": "https://www.fda.gov/food/infant-formula-homepage/fdas-testing-infant-formula",
+    "id": "fda-formula-testing-2026",
+    "label": "FDA: formula testing and newer surveys"
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2025, January 6",
+      "italicTitle": true,
+      "title": "FDA issues final guidance for industry on action levels for lead in processed food intended for babies and young children"
+    },
+    "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-guidance-industry-action-levels-lead-processed-food-intended-babies-and-young",
+    "id": "reg-fda-lead-2025",
+    "label": "U.S. Food and Drug Administration. (2025, January 6). FDA issues final guidance for industry on action levels for lead in processed food intended for babies and young children."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2026, October",
+      "italicTitle": true,
+      "title": "Action levels for cadmium in processed food intended for babies and young children: Draft guidance for industry"
+    },
+    "href": "https://www.fda.gov/media/195793/download",
+    "id": "reg-fda-cadmium-draft-2026",
+    "label": "U.S. Food and Drug Administration. (2026, October). Action levels for cadmium in processed food intended for babies and young children: Draft guidance for industry."
+  },
+  {
+    "apa": {
+      "authors": "California Department of Public Health",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Assembly Bill (AB) 899: Food safety—Baby food: Frequently asked questions"
+    },
+    "href": "https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/AB899FAQ.aspx",
+    "id": "reg-ca-ab899-faq",
+    "label": "California Department of Public Health. (n.d.). Assembly Bill (AB) 899: Food safety—Baby food: Frequently asked questions."
+  },
+  {
+    "apa": {
+      "authors": "European Commission",
+      "date": "2024, July 30",
+      "italicTitle": true,
+      "title": "Commission Regulation (EU) 2024/1987 amending Regulation (EU) 2023/915 as regards maximum levels of nickel in certain foodstuffs"
+    },
+    "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?qid=1787104334037&uri=OJ%3AL_202401987",
+    "id": "reg-eu-2024-1987",
+    "label": "European Commission. (2024, July 30). Commission Regulation (EU) 2024/1987 amending Regulation (EU) 2023/915 as regards maximum levels of nickel in certain foodstuffs."
+  },
+  {
+    "apa": {
+      "authors": "Office of Environmental Health Hazard Assessment",
+      "date": "2019, May 2",
+      "italicTitle": true,
+      "title": "Proposition 65 definition of nickel (soluble compounds)"
+    },
+    "href": "https://oehha.ca.gov/proposition-65/crnr/proposition-65-definition-nickel-soluble-compounds",
+    "id": "reg-oehha-soluble-nickel",
+    "label": "Office of Environmental Health Hazard Assessment. (2019, May 2). Proposition 65 definition of nickel (soluble compounds)."
+  },
+  {
+    "apa": {
+      "authors": "Health Canada",
+      "date": "2026, July 24",
+      "italicTitle": true,
+      "title": "List of contaminants and other adulterating substances in foods"
+    },
+    "href": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/contaminants-adulterating-substances-foods.html",
+    "id": "reg-canada-list-2026",
+    "label": "Health Canada. (2026, July 24). List of contaminants and other adulterating substances in foods."
+  },
+  {
+    "apa": {
+      "authors": "Health Canada",
+      "date": "2026, July 24",
+      "italicTitle": true,
+      "title": "Health Canada's maximum levels for chemical contaminants in foods"
+    },
+    "href": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/maximum-levels-chemical-contaminants-foods.html",
+    "id": "reg-canada-ml-2026",
+    "label": "Health Canada. (2026, July 24). Health Canada's maximum levels for chemical contaminants in foods."
+  },
+  {
+    "apa": {
+      "authors": "Food Standards Agency",
+      "date": "2018, January 30",
+      "italicTitle": true,
+      "title": "Chemical contaminants"
+    },
+    "href": "https://www.gov.uk/government/publications/chemical-contaminants/chemical-contaminants",
+    "id": "reg-uk-fsa-framework",
+    "label": "Food Standards Agency. (2018, January 30). Chemical contaminants."
+  },
+  {
+    "apa": {
+      "authors": "Fera Science Ltd",
+      "date": "2026, May 25",
+      "italicTitle": true,
+      "title": "Chemical contaminants in plant based protein survey: Section 2"
+    },
+    "href": "https://www.foodstandards.gov.scot/science-and-evidence/chemical-contaminants-in-plant-based-protein-survey/section-2",
+    "id": "reg-scotland-pbpp-2026",
+    "label": "Fera Science Ltd. (2026, May 25). Chemical contaminants in plant based protein survey: Section 2."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2023, June 1",
+      "italicTitle": true,
+      "title": "FDA issues final guidance to industry on action level for inorganic arsenic in apple juice"
+    },
+    "href": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-guidance-industry-action-level-inorganic-arsenic-apple-juice",
+    "id": "reg-fda-arsenic-juice-2023",
+    "label": "U.S. Food and Drug Administration. (2023, June 1). FDA issues final guidance to industry on action level for inorganic arsenic in apple juice."
+  },
+  {
+    "apa": {
+      "authors": "CVS Pharmacy, Inc.",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Dropship terms and conditions, Appendix 3: Tested to Be Trusted program"
+    },
+    "href": "https://cvssuppliers.com/sites/launch/files/2025-07/CVS%20Dropship%20T%26C%20FINAL.pdf",
+    "id": "cvs-supplier-ttbt-2025",
+    "label": "CVS supplier terms: testing requirements and limits"
+  },
+  {
+    "apa": {
+      "authors": "Amazon Seller Central",
+      "date": "2024",
+      "italicTitle": true,
+      "title": "Listings Lounge: New requirements for dietary supplements"
+    },
+    "href": "https://sellercentral.amazon.com/seller-forums/discussions/t/3c89099d-06aa-453f-95a6-a2eea54260ab",
+    "id": "amazon-supplement-rollout-2024",
+    "label": "Amazon: supplement TIC policy rollout"
+  },
+  {
+    "apa": {
+      "authors": "CVS Pharmacy",
+      "date": "2024, July 12",
+      "italicTitle": true,
+      "title": "CVS Health Natural Fiber Supplement 100% Psyllium: Product information"
+    },
+    "href": "https://www.cvs.com/content/dam/enterprise/cvsretail/help-assets/recall_pdf/Final-CVS%20Health%20Psyllium%20Fiber%20Supplement%20SKU%20689581.pdf",
+    "id": "cvs-psyllium-withdrawal-2024",
+    "label": "CVS: withdrawal for failure to meet testing program"
+  },
+  {
+    "apa": {
+      "authors": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2024, May 28",
+      "italicTitle": true,
+      "title": "Palmquist v. Hain Celestial Group, Inc., No. 23-40197, 103 F.4th 294"
+    },
+    "href": "https://www.ca5.uscourts.gov/opinions/pub/23/23-40197-CV0.pdf",
+    "id": "palmquist-ca5-2024",
+    "label": "Fifth Circuit: Palmquist, No. 23-40197"
+  },
+  {
+    "apa": {
+      "authors": "Supreme Court of the United States",
+      "date": "2026, February 24",
+      "italicTitle": true,
+      "title": "The Hain Celestial Group, Inc. v. Palmquist, No. 24-724, 607 U.S. ___"
+    },
+    "href": "https://www.supremecourt.gov/opinions/25pdf/24-724_igdj.pdf",
+    "id": "palmquist-scotus-2026",
+    "label": "Supreme Court: Hain Celestial v. Palmquist"
+  },
+  {
+    "apa": {
+      "authors": "The Hain Celestial Group, Inc.",
+      "date": "2026, September 14",
+      "italicTitle": true,
+      "title": "Annual report on Form 10-K for the fiscal year ended June 30, 2026"
+    },
+    "href": "https://www.sec.gov/Archives/edgar/data/910406/000119312526390505/hain-20260630.htm",
+    "id": "hain-2026-10k",
+    "label": "Hain: FY2026 SEC Form 10-K"
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "TEC Registry API: Canonicalize, sign, issue, resolve"
+    },
+    "href": "https://tecrid.com/developers",
+    "id": "eco-tecrid-api",
+    "label": "Institute of Contaminant Standards. (n.d.). TEC Registry API: Canonicalize, sign, issue, resolve."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "TECRID for brands and ingredient suppliers: Verifiable COA portfolios"
+    },
+    "href": "https://tecrid.com/for-brands",
+    "id": "eco-tecrid-brands",
+    "label": "Institute of Contaminant Standards. (n.d.). TECRID for brands and ingredient suppliers: Verifiable COA portfolios."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "2026, August 29",
+      "italicTitle": true,
+      "title": "TECRID privacy and data governance"
+    },
+    "href": "https://tecrid.com/privacy",
+    "id": "eco-tecrid-privacy",
+    "label": "Institute of Contaminant Standards. (2026, August 29). TECRID privacy and data governance."
+  },
+  {
+    "apa": {
+      "authors": "Pendergrass, K.",
+      "date": "2026, August 20",
+      "italicTitle": true,
+      "title": "The readiness pathway"
+    },
+    "href": "https://heavymetalcertified.com/program/readiness",
+    "id": "eco-hmtc-readiness",
+    "label": "Pendergrass, K.. (2026, August 20). The readiness pathway."
+  },
+  {
+    "apa": {
+      "authors": "Pendergrass, K.",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Program structure"
+    },
+    "href": "https://heavymetalcertified.com/program/structure",
+    "id": "eco-hmtc-structure",
+    "label": "Pendergrass, K.. (n.d.). Program structure."
+  },
+  {
+    "apa": {
+      "authors": "Pendergrass, K.",
+      "date": "2026, August 20",
+      "italicTitle": true,
+      "title": "Corrective action"
+    },
+    "href": "https://heavymetalcertified.com/program/corrective-action",
+    "id": "eco-hmtc-corrective",
+    "label": "Pendergrass, K.. (2026, August 20). Corrective action."
+  },
+  {
+    "apa": {
+      "authors": "Verified Lot Exchange",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "How does this work?"
+    },
+    "href": "https://vle.exchange/how-it-works",
+    "id": "eco-vle-how",
+    "label": "Verified Lot Exchange. (n.d.). How does this work?."
+  },
+  {
+    "apa": {
+      "authors": "Pendergrass, K.",
+      "date": "2026, April 24",
+      "italicTitle": true,
+      "title": "About"
+    },
+    "href": "https://heavymetalindex.com/about",
+    "id": "eco-hmi-about",
+    "label": "Pendergrass, K.. (2026, April 24). About."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "2026, August 29",
+      "italicTitle": true,
+      "title": "What is a TECRID?"
+    },
+    "href": "https://tecrid.com/what-is-a-tecrid",
+    "id": "eco-tecrid-explained",
+    "label": "Institute of Contaminant Standards. (2026, August 29). What is a TECRID?."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Governance"
+    },
+    "href": "https://contaminantstandards.com/governance",
+    "id": "eco-ics-governance",
+    "label": "Institute of Contaminant Standards. (n.d.). Governance."
+  },
+  {
+    "apa": {
+      "authors": "Institute of Contaminant Standards",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "TECRID for laboratories: Issue verifiable laboratory reports"
+    },
+    "href": "https://tecrid.com/for-laboratories",
+    "id": "eco-tecrid-labs",
+    "label": "Institute of Contaminant Standards. (n.d.). TECRID for laboratories: Issue verifiable laboratory reports."
+  },
+  {
+    "apa": {
+      "authors": "Heavy Metal Tested & Certified",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Verify a certificate"
+    },
+    "href": "https://heavymetalcertified.com/verify",
+    "id": "eco-hmtc-verify",
+    "label": "Heavy Metal Tested & Certified. (n.d.). Verify a certificate."
+  },
+  {
+    "apa": {
+      "authors": "Publix Super Markets, Inc.",
+      "date": "2025, May 9",
+      "italicTitle": true,
+      "title": "Publix voluntarily recalls GreenWise Pear, Kiwi, Spinach & Pea baby food pouches due to lead"
+    },
+    "href": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/publix-voluntarily-recalls-greenwise-pear-kiwi-spinach-pea-baby-food-pouches-due-lead",
+    "id": "publix-greenwise-recall-2025",
+    "label": "Publix: GreenWise baby food recall"
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Per- and polyfluoroalkyl substances (PFAS)"
+    },
+    "href": "https://www.fda.gov/food/environmental-contaminants-food/and-polyfluoroalkyl-substances-pfas",
+    "id": "reg-fda-pfas",
+    "label": "U.S. Food and Drug Administration. (n.d.). Per- and polyfluoroalkyl substances (PFAS)."
+  },
+  {
+    "apa": {
+      "authors": "European Commission",
+      "date": "2023, April 25",
+      "italicTitle": true,
+      "title": "Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food and repealing Regulation (EC) No 1881/2006"
+    },
+    "href": "https://eur-lex.europa.eu/eli/reg/2023/915/oj/eng/pdf",
+    "id": "reg-eu-2023-915",
+    "label": "European Commission. (2023, April 25). Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food and repealing Regulation (EC) No 1881/2006."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "n.d.",
+      "italicTitle": true,
+      "title": "Microplastics and nanoplastics in foods"
+    },
+    "href": "https://www.fda.gov/food/environmental-contaminants-food/microplastics-and-nanoplastics-foods",
+    "id": "reg-fda-microplastics",
+    "label": "U.S. Food and Drug Administration. (n.d.). Microplastics and nanoplastics in foods."
+  },
+  {
+    "apa": {
+      "authors": "European Food Safety Authority",
+      "date": "2026, October 21",
+      "italicTitle": true,
+      "title": "Microplastics and nanoplastics in food"
+    },
+    "href": "https://www.efsa.europa.eu/en/topics/microplastics-and-nanoplastics-food",
+    "id": "reg-efsa-microplastics-2026",
+    "label": "European Food Safety Authority. (2026, October 21). Microplastics and nanoplastics in food."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2021, June 1",
+      "italicTitle": true,
+      "title": "Compliance Policy Guide: Section 555.400—Aflatoxins in human food"
+    },
+    "href": "https://www.fda.gov/media/149666/download",
+    "id": "reg-fda-aflatoxin-2021",
+    "label": "U.S. Food and Drug Administration. (2021, June 1). Compliance Policy Guide: Section 555.400—Aflatoxins in human food."
+  },
+  {
+    "apa": {
+      "authors": "U.S. Food and Drug Administration",
+      "date": "2010, July",
+      "italicTitle": true,
+      "title": "Guidance for industry and FDA: Advisory levels for deoxynivalenol (DON) in finished wheat products for human consumption and grains and grain by-products used for animal feed"
+    },
+    "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-and-fda-advisory-levels-deoxynivalenol-don-finished-wheat-products-human",
+    "id": "reg-fda-don-2010",
+    "label": "U.S. Food and Drug Administration. (2010, July). Guidance for industry and FDA: Advisory levels for deoxynivalenol (DON) in finished wheat products for human consumption and grains and grain by-products used for animal feed."
+  }
+]

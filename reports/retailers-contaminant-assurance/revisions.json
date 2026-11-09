@@ -1,0 +1,11 @@
+[
+  {
+    "description": "Initial public edition.",
+    "evidenceCutoff": "2026-11-09",
+    "pdfHref": "/reports/retailers-contaminant-assurance/1.0.pdf",
+    "pdfSha256": "f2bd7e7e48bd652c7efb0920e827f9ea9ba1f54996759eea056108bf4e5bba97",
+    "published": "2026-11-09",
+    "sourceChecksum": "fafbbaa903f5423d63b11fe6be054eda2f0234c831ad85fba96bc70abc0a2e53",
+    "version": "1.0"
+  }
+]
