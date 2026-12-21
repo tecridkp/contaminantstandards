@@ -6,7 +6,7 @@ import {
   InteriorClosing,
   MaterialMark,
 } from "../interior";
-import { PORTAL, httpsUrl } from "../../lib/site-registry";
+import { PORTAL, httpsUrl, siblingLinkAttrs } from "../../lib/site-registry";
 import { SiteFrame, Status } from "../site-chrome";
 
 export const metadata: Metadata = {
@@ -75,6 +75,49 @@ export default function ApplyPage() {
               Your ICS account brings the application work together.
             </p>
           </SectionIntro>
+          <aside
+            className="inside-note"
+            aria-label="Canonical CPG certification hub"
+            style={{ marginTop: 0, marginBottom: "28px" }}
+          >
+            <p className="inside-label">CANONICAL CPG CERTIFICATION HUB</p>
+            <p>
+              The Institute of Contaminant Standards (contaminantstandards.com) is
+              the institutional certifying body for governance, independence
+              policies, conflict-of-interest policies, and standard-setting method
+              DOIs. For CPG product certification applications, step-by-step
+              process details, and transparent pricing, use the canonical Heavy
+              Metal Tested &amp; Certified hub at{" "}
+              <a
+                href="https://heavymetalcertified.com/apply"
+                {...siblingLinkAttrs("Apply for Heavy Metal Tested & Certified")}
+              >
+                heavymetalcertified.com/apply
+              </a>
+              ,{" "}
+              <a
+                href="https://heavymetalcertified.com/how-to-get-certified"
+                {...siblingLinkAttrs("How to get Heavy Metal Tested & Certified")}
+              >
+                /how-to-get-certified
+              </a>
+              , and{" "}
+              <a
+                href="https://heavymetalcertified.com/pricing"
+                {...siblingLinkAttrs("Heavy Metal Tested & Certified pricing")}
+              >
+                /pricing
+              </a>
+              . To verify a certified brand or lot, visit{" "}
+              <a
+                href="https://heavymetalcertified.com/verify"
+                {...siblingLinkAttrs("Verify an HMTc certified brand or lot")}
+              >
+                heavymetalcertified.com/verify
+              </a>
+              .
+            </p>
+          </aside>
           <article className="cert-feature">
             <div className="cert-feature-art">
               <MaterialMark kind="metals" />
@@ -94,15 +137,25 @@ export default function ApplyPage() {
               <div className="inside-actions">
                 <a
                   className="inside-button dark"
-                  href={`${portal}/hmt/get-started`}
+                  href="https://heavymetalcertified.com/apply"
+                  {...siblingLinkAttrs("Apply for Heavy Metal Tested & Certified")}
                 >
-                  Start your application <span aria-hidden="true">↗</span>
+                  Apply on heavymetalcertified.com{" "}
+                  <span aria-hidden="true">↗</span>
                 </a>
                 <a
                   className="inside-sub-link"
-                  href="https://heavymetalcertified.com"
+                  href="https://heavymetalcertified.com/how-to-get-certified"
+                  {...siblingLinkAttrs("How to get Heavy Metal Tested & Certified")}
                 >
-                  Explore the program ↗
+                  How to get certified ↗
+                </a>
+                <a
+                  className="inside-sub-link"
+                  href="https://heavymetalcertified.com/pricing"
+                  {...siblingLinkAttrs("Heavy Metal Tested & Certified pricing")}
+                >
+                  View pricing ↗
                 </a>
               </div>
               <a
