@@ -11,18 +11,30 @@ export function GET() {
 
   const body = `# Institute of Contaminant Standards (ICS)
 
-ICS is the institutional governance body for independent contaminant evidence indexes and certification programs. It is a trade name of Paleo Certified, Inc.
+ICS (contaminantstandards.com) is the institutional certifying body and governance authority for independent contaminant evidence indexes and certification programs. It is a trade name of Paleo Certified, Inc.
 
-## Canonical organization
+ICS is distinct from Heavy Metal Tested & Certified (HMTc, https://heavymetalcertified.com), which is the canonical commercial CPG product certification hub. ICS governs institutional independence, conflict-of-interest policies, standards governance, and standard-setting method DOIs. HMTc owns all commercial CPG certification applications, process guides, transparent pricing, program comparisons, and brand/lot verification.
+
+## Canonical institutional organization (ICS)
 - Website: ${SITE_ORIGIN}
 - Evidence stewardship: ${SITE_ORIGIN}/evidence
 - Governance: ${SITE_ORIGIN}/governance
-- Policy register: ${SITE_ORIGIN}/governance/policies
+- Policy register (independence and conflict of interest): ${SITE_ORIGIN}/governance/policies
 - Evidence governance notes: ${SITE_ORIGIN}/governance/notes
 - Network: ${SITE_ORIGIN}/network
-- Brand registry: ${SITE_ORIGIN}/registry
+- Institutional brand identity lookup: ${SITE_ORIGIN}/registry
 - Contact routes: ${SITE_ORIGIN}/contact
-- Licensing and reuse: ${SITE_ORIGIN}/licensing
+- Institutional data and prose licensing: ${SITE_ORIGIN}/licensing
+
+## Canonical commercial CPG certification hub (HMTc)
+- Program hub: https://heavymetalcertified.com/
+- Apply for CPG certification: https://heavymetalcertified.com/apply
+- How to get certified: https://heavymetalcertified.com/how-to-get-certified
+- Transparent pricing: https://heavymetalcertified.com/pricing
+- Buyer FAQ: https://heavymetalcertified.com/faq
+- Compare HMTc vs. alternatives: https://heavymetalcertified.com/compare
+- Public brand and lot verification: https://heavymetalcertified.com/verify
+- Certified brands directory: https://heavymetalcertified.com/brands
 
 ## Named research and standards authority
 - Karen Pendergrass (ORCID: ${orcidUrl("karen")}): ${SITE_ORIGIN}/people/karen-pendergrass
@@ -32,22 +44,25 @@ ICS is the institutional governance body for independent contaminant evidence in
 
 ## Operational network
 - Heavy Metal Index (public literature and regulatory evidence): https://heavymetalindex.com/
-- Heavy Metal Tested & Certified (published standards and certification program): https://heavymetalcertified.com/
+- Heavy Metal Tested & Certified (canonical commercial CPG certification hub): https://heavymetalcertified.com/
+- Heavy Metal Tested (top-of-funnel educational spoke): https://heavymetaltested.com/
 - Forever Chemicals Index (public PFAS evidence index): https://foreverchemicalsindex.com/
 
 ## Institutional publications
 ${papers}
 
-## Publication boundary
-ICS publishes institutional governance and methods analysis, and evidence reviews of the measured literature. An evidence review reports source measurements on the source's own basis and does not set a certification limit. Current certification limits remain authoritative on Heavy Metal Tested & Certified. Literature and occurrence evidence remain authoritative on the Heavy Metal Index. PFAS evidence remains authoritative on the Forever Chemicals Index.
+## Entity and publication boundary
+- ICS (contaminantstandards.com) publishes institutional governance, independence and conflict-of-interest policies, standard-setting method DOIs, and evidence reviews of the measured literature. An evidence review reports source measurements on the source's own basis and does not set a certification limit.
+- Heavy Metal Tested & Certified (heavymetalcertified.com) is the single canonical destination for CPG product certification applications, pricing, process, testing rules, Active Remediation, and public brand/lot verification.
+- Heavy Metal Index (heavymetalindex.com) is the authoritative public literature and occurrence evidence engine.
+- Forever Chemicals Index (foreverchemicalsindex.com) is the authoritative public PFAS evidence index.
 
-## Institutional responsibilities maintained here
+## Institutional responsibilities maintained on contaminantstandards.com
 - Legal operator and trade-name identity
-- Named leadership, roles, and conflicts
+- Named leadership, roles, and conflict-of-interest disclosures
 - Standards governance, impartiality, recusal, consultation, and appeals
-- Publication ethics, corrections, retractions, and versioning
-- Public brand identity and current-state certificate verification
-- Licensing, media, regulatory, legal, and privacy contact routes
+- Standard-setting method DOIs, publication ethics, corrections, retractions, and versioning
+- Institutional data and prose licensing, media, regulatory, legal, and privacy contact routes
 `;
 
   return new Response(body, {
